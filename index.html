@@ -25,6 +25,7 @@ a{color:var(--accent-text)}
 [data-skin="gold"]{--bg:#0D0D0D;--panel:#1C1C1E;--ink:#EFE6D8;--label:#C9B79A;--sub:#A39F98;--accent:#B08D57;--on-accent:#0D0D0D;--accent-text:#C4A06A;--soft:rgba(176,141,87,.16);--well:rgba(58,47,42,.6);--tint:rgba(176,141,87,.18)}
 [data-skin="sand"]{--bg:#D9C4A1;--panel:#E8D9BE;--ink:#10141F;--label:#3A3222;--sub:#4A4030;--accent:#10141F;--on-accent:#E6CFA0;--accent-text:#10141F;--soft:rgba(16,20,31,.1);--well:rgba(16,20,31,.07);--tint:rgba(16,20,31,.12)}
 [data-skin="glass"]{--bg:#18212E;--panel:rgba(255,255,255,.1);--ink:#FFFFFF;--label:rgba(255,255,255,.82);--sub:rgba(255,255,255,.62);--accent:#FFFFFF;--on-accent:#18212E;--accent-text:#FFFFFF;--soft:rgba(255,255,255,.14);--well:rgba(255,255,255,.08);--tint:rgba(255,255,255,.16)}
+[data-skin="gta"]{--bg:#0D0B26;--panel:#1E1547;--ink:#FFF2F8;--label:#F4C9E4;--sub:#6FE6F2;--accent:#FF3F9E;--on-accent:#0D0B26;--accent-text:#FF6BB5;--soft:rgba(255,63,158,.16);--well:rgba(13,11,38,.55);--tint:rgba(255,63,158,.2)}
 [data-skin]{--sheen:rgba(255,255,255,.1);--line:rgba(255,255,255,.035);--edge:rgba(255,255,255,.16);
 --grain:repeating-linear-gradient(115deg,var(--line) 0 1px,transparent 1px 3px);
 --weave:repeating-linear-gradient(0deg,var(--line) 0 1px,transparent 1px 4px),repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 4px);
@@ -35,6 +36,8 @@ a{color:var(--accent-text)}
 [data-skin="ember"]{--accent-fill:linear-gradient(180deg,#F2A24A 0%,#E07A1F 36%,#C8661E 62%,#E58A2E 100%)}
 [data-skin="glass"]{--edge:rgba(255,255,255,.34);--panel-fill:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.04) 45%),var(--panel);
 --bg-fill:radial-gradient(70% 40% at 15% 8%,rgba(120,170,255,.55),transparent 70%),radial-gradient(60% 40% at 90% 30%,rgba(255,140,190,.4),transparent 70%),radial-gradient(80% 50% at 40% 100%,rgba(110,230,200,.35),transparent 70%),var(--bg)}
+[data-skin="gta"]{--edge:rgba(255,107,181,.34);--accent-fill:linear-gradient(180deg,#FF6BB5 0%,#FF3F9E 55%,#FF8A3D 100%);
+--bg-fill:linear-gradient(180deg,rgba(91,43,217,.55),rgba(255,63,158,.36) 55%,rgba(255,138,61,.44)),var(--weave),var(--bg)}
 [data-skin="glass"] section{-webkit-backdrop-filter:blur(22px) saturate(1.4);backdrop-filter:blur(22px) saturate(1.4)}
 #app{max-width:480px;height:100%;height:100dvh;margin:0 auto;display:flex;flex-direction:column;overflow:hidden;background:var(--bg-fill);color:var(--label);font-family:'Space Grotesk',system-ui,sans-serif}
 header{display:flex;align-items:center;gap:10px;padding:calc(18px + env(safe-area-inset-top)) 20px 12px}
@@ -290,7 +293,7 @@ function vDetail(i){
   return h;
 }
 function vSet(){
-  var SK=[['navy','MIDNIGHT','#16263A'],['cherry','CHERRY','#721D35'],['copper','COPPER','#C4855C'],['ember','TIGER EYE','#E07A1F'],['gold',L('GOLD','GOUD'),'#B08D57'],['sand','CHAMPAGNE','#D9C4A1'],['glass',L('GLASS','GLAS'),'linear-gradient(135deg,#8FB4FF,#FF9CC4 55%,#7FE6CC)']];
+  var SK=[['navy','MIDNIGHT','#16263A'],['cherry','CHERRY','#721D35'],['copper','COPPER','#C4855C'],['ember','TIGER EYE','#E07A1F'],['gold',L('GOLD','GOUD'),'#B08D57'],['sand','CHAMPAGNE','#D9C4A1'],['glass',L('GLASS','GLAS'),'linear-gradient(135deg,#8FB4FF,#FF9CC4 55%,#7FE6CC)'],['gta','GTA','linear-gradient(180deg,#5B2BD9,#FF3F9E 55%,#FF8A3D)']];
   return '<section style="gap:14px"><h2>'+L('SKIN','THEMA')+'</h2><div class="grid3">'+SK.map(function(k){var on=S.skin===k[0];return '<button class="sk'+(on?' on':'')+'" data-act="skin" data-id="'+k[0]+'" aria-pressed="'+on+'"><span aria-hidden="true" style="background:'+k[2]+'"></span>'+k[1]+'</button>';}).join('')+'</div></section><section style="gap:14px"><h2>'+L('LANGUAGE','TAAL')+'</h2>'+seg('lang',S.lang,[['nl','NEDERLANDS'],['en','ENGLISH']])+'</section><section><h2>'+L('ABOUT THE DATA','OVER DE GEGEVENS')+'</h2><div class="note">'+L('IPO details, prices and news are refreshed by a daily update and come from public reporting; each company lists its sources. Dates, price ranges and valuations for upcoming listings are plans or press reports and can change. Prices are not live. Nothing here is investment advice.','IPO-gegevens, koersen en nieuws worden dagelijks bijgewerkt en komen uit openbare berichtgeving; elk bedrijf toont zijn bronnen. Data, prijsranges en waarderingen van komende beursgangen zijn plannen of persberichten en kunnen wijzigen. Koersen zijn niet live. Niets hier is beleggingsadvies.')+'</div>'+(uid?'':'<div class="note" style="color:var(--sub)">'+L('Your lists are kept on this device only for now.','Je lijsten worden voorlopig alleen op dit apparaat bewaard.')+'</div>')+'</section>';
 }
 var ICON={radar:'M12 21a9 9 0 1 1 9-9M12 16a4 4 0 1 1 4-4M12 12l7-7',pipe:'M5 6h14v14H5zM5 10h14M9 3v4M15 3v4',listed:'M4 20V10M10 20V4M16 20v-7M21 20H3',news:'M5 5h11v14H5zM16 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5',mine:'M12 4l2.5 5.2l5.5.8l-4 4l1 5.6L12 17l-5 2.6l1-5.6l-4-4l5.5-.8z'};
