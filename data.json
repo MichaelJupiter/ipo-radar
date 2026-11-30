@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-11-30",
-  "brief": "No new trading since Friday's close: Anthropic $91.88 (about 11% above its $83 IPO price), SpaceX $133.59 (just under $135) and SK hynix $119.50. No US IPOs are scheduled this week; in Europe, Croatian grocer Tommy's share offer in Zagreb closes on 4 Dec. SpaceX's lock-up ends 8 Dec (up to 797.6m shares) and Anthropic releases about 303m shares on 15 Dec."
+  "brief": "Microchip plans to float its data center unit as PMC Solutions within 12–18 months, and PhonePe is reported to be restarting a $12–15bn Indian IPO for early 2027. No US IPOs are scheduled this week; Tommy's Zagreb offer closes 4 Dec, Dangote Refinery may start trading in Lagos around 8 Dec, and SpaceX's lock-up ends 8 Dec."
  },
  "ipos": [
   {
@@ -1464,9 +1464,83 @@
    "valText": "Not disclosed",
    "when": "No date set; eligible to launch, none scheduled for the week of 30 Nov (Renaissance Capital)",
    "window": "2026"
+  },
+  {
+   "id": "pmc-solutions",
+   "name": "PMC Solutions (Microchip data center unit)",
+   "ticker": "PMCS (planned)",
+   "exchange": "Not announced",
+   "sector": "Data center chips",
+   "country": "US",
+   "region": "us",
+   "stage": "prep",
+   "window": "later",
+   "when": "IPO intended within 12–18 months of 29 Nov 2026, subject to market conditions; standalone operations from 1 Apr 2027",
+   "valB": 0,
+   "valText": "Not disclosed",
+   "raise": "Not disclosed (Microchip to keep at least 80%)",
+   "range": "Not set",
+   "facts": [
+    "Microchip plans to separate its Data Center Solutions unit into a standalone company called PMC Solutions, led by Brian McCarson, and take it public.",
+    "Microchip intends to keep at least 80% of the shares after the IPO, so only a minority stake would be floated.",
+    "No exchange, size or valuation has been given, and the company says timing depends on stock market conditions."
+   ],
+   "sources": [
+    {
+     "t": "Microchip — intention to separate Data Center Solutions unit (29 Nov 2026)",
+     "u": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter"
+    }
+   ],
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "phonepe",
+   "name": "PhonePe",
+   "ticker": "",
+   "exchange": "NSE · BSE (planned)",
+   "sector": "Payments / fintech",
+   "country": "India",
+   "region": "other",
+   "stage": "prep",
+   "window": "2027",
+   "when": "Reported target: Q1 2027; updated papers to SEBI expected in the coming weeks",
+   "valB": 13.5,
+   "valText": "$12bn–$15bn (reported target)",
+   "raise": "$1.2bn–$1.5bn, all secondary (reported)",
+   "range": "Not set",
+   "facts": [
+    "Walmart-backed Indian digital payments company; Reuters reported on 25 Nov 2026 that its IPO process has restarted.",
+    "The reported deal would be entirely a sale of existing shares, so the company would receive no new money; another report cited a different structure with a fresh issue.",
+    "Figures are press reports rather than a filed offer document and may change."
+   ],
+   "sources": [
+    {
+     "t": "Heygotrade — upcoming IPOs roundup citing Reuters (30 Nov 2026)",
+     "u": "https://www.heygotrade.com/en/news/upcoming-ipos-microchip-pmc-solutions-phonepe-dangote/"
+    }
+   ],
+   "updated": "2026-11-30"
   }
  ],
  "news": [
+  {
+   "id": "2026-11-30-dangote-listing",
+   "date": "2026-11-30",
+   "title": "Dangote Refinery shares could start trading around 8 Dec",
+   "summary": "After its N525-per-share offer closed on 27 Oct, Dangote Refinery could begin trading on the Nigerian Exchange around 8 Dec, pending regulatory approval.",
+   "ipo": "",
+   "source": "Heygotrade",
+   "url": "https://www.heygotrade.com/en/news/upcoming-ipos-microchip-pmc-solutions-phonepe-dangote/"
+  },
+  {
+   "id": "2026-11-30-us-calendar-empty",
+   "date": "2026-11-30",
+   "title": "No US IPOs scheduled for the first week of December",
+   "summary": "Renaissance Capital's calendar shows no US listings set to price this week, with only three small new filings from 25 Nov in the pipeline.",
+   "ipo": "",
+   "source": "Renaissance Capital",
+   "url": "https://www.renaissancecapital.com/IPO-Center/Calendar"
+  },
   {
    "id": "2026-11-30-shein-below-ipo",
    "date": "2026-11-30",
@@ -1475,6 +1549,15 @@
    "summary": "SHEIN closed at HK$34.52 in Hong Kong on 30 Nov, against an IPO price of HK$48.56.",
    "title": "SHEIN trades about 29% below its IPO price",
    "url": "https://longbridge.com/en/quote/625.HK"
+  },
+  {
+   "id": "2026-11-30-microchip-pmc-ipo",
+   "date": "2026-11-29",
+   "title": "Microchip plans IPO of data center unit as PMC Solutions",
+   "summary": "Microchip said it will separate its Data Center Solutions unit into PMC Solutions and aims to list it within 12 to 18 months while keeping at least 80%.",
+   "ipo": "pmc-solutions",
+   "source": "Microchip",
+   "url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter"
   },
   {
    "id": "2026-11-28-sebi-pre-ipo-platform",
@@ -1601,6 +1684,15 @@
    "summary": "The Metlen unit began trading as METK with an initial market value of about €1.25bn after raising €300m.",
    "title": "METKA returns to the Athens exchange as METK",
    "url": "https://www.bankingnews.gr/epixeiriseis/articles/913436/metka-group-rings-the-opening-bell-on-euronext-athens-mytilineos-we-welcome-our-new-shareholders"
+  },
+  {
+   "id": "2026-11-30-phonepe-restart",
+   "date": "2026-11-25",
+   "title": "PhonePe restarts IPO plans for early 2027",
+   "summary": "PhonePe is reported to be targeting a Q1 2027 listing in India at a $12bn–$15bn valuation, with a $1.2bn–$1.5bn share sale by existing holders.",
+   "ipo": "phonepe",
+   "source": "Heygotrade (citing Reuters)",
+   "url": "https://www.heygotrade.com/en/news/upcoming-ipos-microchip-pmc-solutions-phonepe-dangote/"
   },
   {
    "id": "2026-11-25-us-small-filings",
