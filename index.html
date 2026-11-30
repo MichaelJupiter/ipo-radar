@@ -69,8 +69,8 @@ h2{margin:0;flex:1;font-size:11px;font-weight:500;letter-spacing:.12em;color:var
 .note{font-size:12px;line-height:1.5;color:var(--ink)}
 textarea{width:100%;min-height:76px;border-radius:14px;padding:12px 16px;background:var(--well);color:var(--ink);font-size:13px;line-height:1.45;resize:vertical;cursor:text}
 textarea::placeholder{color:var(--sub)}
-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:8px 12px calc(14px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--soft)}
-nav button{position:relative;height:52px;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10.5px;font-weight:500;letter-spacing:.06em;border-radius:16px;background:transparent;color:var(--label)}
+nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px;padding:8px 12px calc(14px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--soft)}
+nav button{position:relative;height:52px;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:9.5px;font-weight:500;letter-spacing:.03em;border-radius:16px;background:transparent;color:var(--label);white-space:nowrap;overflow:hidden}
 nav button.on{background:var(--tint);color:var(--accent-text)}
 nav svg,header svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 nav i{position:absolute;top:7px;right:calc(50% - 18px);width:7px;height:7px;border-radius:50%;background:var(--accent)}
@@ -83,6 +83,7 @@ input.in,select.in{height:44px;border-radius:22px;padding:0 16px;background:var(
 select.in{cursor:pointer;font-size:11px;letter-spacing:.08em}
 select.in option{color:#111;background:#fff}
 input.in::placeholder{color:var(--sub)}
+.grid5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
 .grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
 .cal span{height:44px;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:13px;color:var(--ink);background:var(--well)}
@@ -97,6 +98,9 @@ input.in::placeholder{color:var(--sub)}
 .cmp div{padding:10px;border-radius:12px;background:var(--well);font-size:12px;line-height:1.35;color:var(--ink);overflow-wrap:anywhere}
 .cmp div.l{background:none;padding:10px 2px;font-size:10px;letter-spacing:.08em;color:var(--label)}
 .cmp div.h{font-weight:500;color:var(--accent-text)}
+.rk{flex:none;padding:3px 8px;border-radius:10px;font-size:10px;font-weight:500;letter-spacing:.08em}
+.rk.hi{background:#C0392B;color:#fff}.rk.md{background:#D68910;color:#111}.rk.lo{background:var(--tint);color:var(--accent-text)}
+.cimg{flex:none;width:30px;height:30px;border-radius:50%;background:var(--soft);object-fit:cover}
 .x{flex:none;width:44px;height:44px;border-radius:22px;background:var(--soft);color:var(--accent-text);font-size:15px;font-weight:500}
 </style>
 </head>
@@ -105,8 +109,8 @@ input.in::placeholder{color:var(--sub)}
 <script>
 (function(){
 var app=document.getElementById('app');
-var S={tab:'radar',detail:null,skin:'navy',lang:'en',fav:{},trk:{},alerts:{},paper:[],cmp:[],newsSeen:'',newsF:'all',pipeV:'list',listV:'prices',q:'',region:'all',sector:'',stageF:'',calM:0};
-var PK=['skin','lang','fav','trk','alerts','paper','cmp','newsSeen'];
+var S={tab:'radar',detail:null,skin:'navy',lang:'en',fav:{},trk:{},alerts:{},paper:[],cmp:[],newsSeen:'',newsF:'all',pipeV:'list',listV:'prices',q:'',region:'all',sector:'',stageF:'',calM:0,cv:'new',cnet:'all',cmin:25000,cw:{},cdet:null};
+var PK=['skin','lang','fav','trk','alerts','paper','cmp','newsSeen','cw','cnet','cmin'];
 var IPOS=[],NEWS=[],META=null,ready=false,slow=false,db=null,uid=null,userDoc=null,refocus=false;
 var KEY='ipo-radar-state';
 try{var ls=JSON.parse(localStorage.getItem(KEY)||'null');if(ls)PK.forEach(function(k){if(ls[k]!=null)S[k]=ls[k];});}catch(e){}
@@ -296,15 +300,162 @@ function vSet(){
   var SK=[['navy','MIDNIGHT','#16263A'],['cherry','CHERRY','#721D35'],['copper','COPPER','#C4855C'],['ember','TIGER EYE','#E07A1F'],['gold',L('GOLD','GOUD'),'#B08D57'],['sand','CHAMPAGNE','#D9C4A1'],['glass',L('GLASS','GLAS'),'linear-gradient(135deg,#8FB4FF,#FF9CC4 55%,#7FE6CC)'],['gta','GTA','linear-gradient(180deg,#5B2BD9,#FF3F9E 55%,#FF8A3D)']];
   return '<section style="gap:14px"><h2>'+L('SKIN','THEMA')+'</h2><div class="grid3">'+SK.map(function(k){var on=S.skin===k[0];return '<button class="sk'+(on?' on':'')+'" data-act="skin" data-id="'+k[0]+'" aria-pressed="'+on+'"><span aria-hidden="true" style="background:'+k[2]+'"></span>'+k[1]+'</button>';}).join('')+'</div></section><section style="gap:14px"><h2>'+L('LANGUAGE','TAAL')+'</h2>'+seg('lang',S.lang,[['nl','NEDERLANDS'],['en','ENGLISH']])+'</section><section><h2>'+L('ABOUT THE DATA','OVER DE GEGEVENS')+'</h2><div class="note">'+L('IPO details, prices and news are refreshed by a daily update and come from public reporting; each company lists its sources. Dates, price ranges and valuations for upcoming listings are plans or press reports and can change. Prices are not live. Nothing here is investment advice.','IPO-gegevens, koersen en nieuws worden dagelijks bijgewerkt en komen uit openbare berichtgeving; elk bedrijf toont zijn bronnen. Data, prijsranges en waarderingen van komende beursgangen zijn plannen of persberichten en kunnen wijzigen. Koersen zijn niet live. Niets hier is beleggingsadvies.')+'</div>'+(uid?'':'<div class="note" style="color:var(--sub)">'+L('Your lists are kept on this device only for now.','Je lijsten worden voorlopig alleen op dit apparaat bewaard.')+'</div>')+'</section>';
 }
-var ICON={radar:'M12 21a9 9 0 1 1 9-9M12 16a4 4 0 1 1 4-4M12 12l7-7',pipe:'M5 6h14v14H5zM5 10h14M9 3v4M15 3v4',listed:'M4 20V10M10 20V4M16 20v-7M21 20H3',news:'M5 5h11v14H5zM16 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5',mine:'M12 4l2.5 5.2l5.5.8l-4 4l1 5.6L12 17l-5 2.6l1-5.6l-4-4l5.5-.8z'};
+/* ---------- CRYPTO RADAR ---------- */
+var GT='https://api.geckoterminal.com/api/v2',CG='https://api.coingecko.com/api/v3',GP='https://api.gopluslabs.io/api/v1';
+var CNET={solana:['SOLANA','solana'],base:['BASE','8453'],eth:['ETHEREUM','1'],bsc:['BNB CHAIN','56']};
+var C={pools:[],trend:[],live:{},sec:{},at:0,busy:false,err:false,tAt:0};
+function cj(u){return fetch(u,{headers:{accept:'application/json'}}).then(function(r){if(!r.ok)throw r.status;return r.json();});}
+function cn(v){var n=Number(v);return isFinite(n)?n:null;}
+function usd(n){if(n==null)return '—';var a=Math.abs(n);if(a>=1e9)return '$'+(n/1e9).toFixed(2)+'B';if(a>=1e6)return '$'+(n/1e6).toFixed(2)+'M';if(a>=1e3)return '$'+(n/1e3).toFixed(1)+'K';if(a>=1)return '$'+n.toFixed(2);if(a===0)return '$0';return '$'+Number(n.toPrecision(3)).toString().replace(/^(-?)0\.(0{4,})/,function(m,sg,z){return sg+'0.0('+z.length+')';});}
+function ago(t){var m=Math.max(0,Math.round((Date.now()-new Date(t).getTime())/6e4));if(!isFinite(m))return '—';return m<60?m+L('m','m'):m<1440?Math.round(m/60)+L('h','u'):Math.round(m/1440)+'d';}
+function cPool(p,inc){
+  var a=p.attributes||{},r=p.relationships||{},bt=(r.base_token&&r.base_token.data&&r.base_token.data.id)||'',net=(r.network&&r.network.data&&r.network.data.id)||bt.split('_')[0];
+  var tk=inc[bt]||{},tx=a.transactions||{},h1=tx.h1||{},h24=tx.h24||{},v=a.volume_usd||{},pc=a.price_change_percentage||{};
+  var addr=tk.address||bt.slice(bt.indexOf('_')+1);
+  return{k:net+':'+a.address,src:'pool',net:net,pool:a.address,addr:addr,sym:tk.symbol||String(a.name||'').split(' / ')[0],name:tk.name||a.name||'',img:tk.image_url&&tk.image_url!=='missing.png'?tk.image_url:'',
+    price:cn(a.base_token_price_usd),liq:cn(a.reserve_in_usd),fdv:cn(a.fdv_usd),mc:cn(a.market_cap_usd),born:a.pool_created_at,
+    v1:cn(v.h1),v24:cn(v.h24),c5:cn(pc.m5),c1:cn(pc.h1),c24:cn(pc.h24),b1:cn(h1.buys)||0,s1:cn(h1.sells)||0,u1:cn(h1.buyers)||0,b24:cn(h24.buys)||0,s24:cn(h24.sells)||0,
+    dex:(r.dex&&r.dex.data&&r.dex.data.id)||''};
+}
+function cInc(d){var m={};(d.included||[]).forEach(function(x){if(x.type==='token')m[x.id]=x.attributes||{};});return m;}
+function cFlags(c){var f=[],age=(Date.now()-new Date(c.born).getTime())/36e5;
+  if(c.liq==null||c.liq<10000)f.push(L('TINY LIQUIDITY','MINI-LIQUIDITEIT'));else if(c.liq<50000)f.push(L('LOW LIQUIDITY','LAGE LIQUIDITEIT'));
+  if(age<1)f.push(L('UNDER 1 HOUR OLD','JONGER DAN 1 UUR'));
+  if(c.b1+c.s1<20)f.push(L('FEW TRADES','WEINIG TRADES'));
+  if(c.s1>c.b1*1.3&&c.s1>10)f.push(L('SELLERS DOMINATE','VERKOPERS DOMINEREN'));
+  if(c.fdv&&c.liq&&c.fdv/c.liq>40)f.push(L('FDV ≫ LIQUIDITY','FDV ≫ LIQUIDITEIT'));
+  if(c.c1!=null&&c.c1>300)f.push(L('VERTICAL PUMP','VERTICALE PUMP'));
+  var s=C.sec[c.k];if(s&&s.bad&&s.bad.length)f=s.bad.concat(f);
+  return f;}
+function cRisk(c){var f=cFlags(c),s=C.sec[c.k];if(s&&s.fatal)return 'hi';return f.length>=3?'hi':f.length>=1?'md':'lo';}
+function rkLbl(r){return{hi:L('HIGH RISK','HOOG RISICO'),md:L('RISKY','RISKANT'),lo:L('FEWER FLAGS','MINDER VLAGGEN')}[r];}
+function cScore(c){if(c.src!=='pool')return null;
+  var liq=Math.max(0,Math.min(25,(Math.log((c.liq||1))/Math.LN10-3)*10)),turn=c.liq?Math.min(25,(c.v1||0)/c.liq*50):0,
+  buyers=Math.min(25,c.u1/4),bias=c.b1+c.s1?Math.max(0,Math.min(25,(c.b1/(c.b1+c.s1)-.4)*80)):0;
+  return Math.round(liq+turn+buyers+bias);}
+function cLoad(force){
+  if(C.busy||(!force&&Date.now()-C.at<60000))return;
+  C.busy=true;C.err=false;render();
+  var base=S.cnet==='all'?GT+'/networks/new_pools':GT+'/networks/'+S.cnet+'/new_pools';
+  var reqs=[1,2,3].map(function(pg){return cj(base+'?include=base_token,network,dex&page='+pg).catch(function(){return null;});});
+  Promise.all(reqs).then(function(rs){
+    var out=[],seen={};rs.forEach(function(d){if(!d)return;var inc=cInc(d);(d.data||[]).forEach(function(p){var c=cPool(p,inc);if(!seen[c.k]&&(S.cnet!=='all'||CNET[c.net])){seen[c.k]=1;out.push(c);}});});
+    if(!out.length&&rs.every(function(x){return !x;}))C.err=true;else{C.pools=out;out.forEach(function(c){C.live[c.k]=c;});}
+    C.at=Date.now();
+  }).then(function(){
+    if(Date.now()-C.tAt<300000&&C.trend.length)return;
+    return cj(CG+'/search/trending').then(function(d){C.tAt=Date.now();C.trend=((d&&d.coins)||[]).map(function(x){var i=x.item||{},dd=i.data||{},ch=dd.price_change_percentage_24h||{};
+      return{k:'cg:'+i.id,src:'cg',id:i.id,sym:i.symbol,name:i.name,img:i.small||i.thumb||'',rank:i.market_cap_rank,price:cn(dd.price),c24:cn(ch.usd),mc:cn(String(dd.market_cap||'').replace(/[$,]/g,'')),v24:cn(String(dd.total_volume||'').replace(/[$,]/g,''))};});
+      C.trend.forEach(function(c){C.live[c.k]=c;});}).catch(function(){});
+  }).then(cWatchRefresh).then(function(){C.busy=false;render();},function(){C.busy=false;C.err=true;render();});
+}
+function cWatchRefresh(){
+  var ks=Object.keys(S.cw),byNet={},cg=[];
+  ks.forEach(function(k){var w=S.cw[k];if(w.src==='cg')cg.push(w.id);else{(byNet[w.net]=byNet[w.net]||[]).push(w.pool);}});
+  var jobs=Object.keys(byNet).map(function(n){return cj(GT+'/networks/'+n+'/pools/multi/'+byNet[n].slice(0,30).join(',')+'?include=base_token').then(function(d){var inc=cInc(d);(d.data||[]).forEach(function(p){var c=cPool(p,inc);c.net=n;c.k=n+':'+c.pool;C.live[c.k]=c;});}).catch(function(){});});
+  if(cg.length)jobs.push(cj(CG+'/simple/price?vs_currencies=usd&include_24hr_change=true&ids='+encodeURIComponent(cg.join(','))).then(function(d){cg.forEach(function(id){var x=d[id];if(!x)return;var k='cg:'+id,o=C.live[k]||Object.assign({},S.cw[k]);o.price=cn(x.usd);o.c24=cn(x.usd_24h_change);C.live[k]=o;});}).catch(function(){}));
+  return Promise.all(jobs);
+}
+function cSecurity(c){
+  if(c.src!=='pool'||C.sec[c.k]||!CNET[c.net])return;
+  C.sec[c.k]={loading:true};
+  var sol=c.net==='solana',u=sol?GP+'/solana/token_security?contract_addresses='+c.addr:GP+'/token_security/'+CNET[c.net][1]+'?contract_addresses='+c.addr;
+  cj(u).then(function(d){var r=d&&d.result||{},x=r[c.addr]||r[String(c.addr).toLowerCase()];if(!x)throw 0;
+    var bad=[],good=[],fatal=false,yes=function(v){return String(v&&v.status!=null?v.status:v)==='1';};
+    if(sol){
+      if(yes(x.mintable)){bad.push(L('DEV CAN MINT MORE','DEV KAN BIJMUNTEN'));}else good.push(L('Mint authority off','Bijmunten uit'));
+      if(yes(x.freezable)){bad.push(L('DEV CAN FREEZE WALLETS','DEV KAN WALLETS BEVRIEZEN'));fatal=true;}else good.push(L('Freeze authority off','Bevriezen uit'));
+      if(yes(x.closable)){bad.push(L('CLOSABLE','AFSLUITBAAR'));}
+      if(yes(x.balance_mutable_authority)){bad.push(L('BALANCES CHANGEABLE','SALDI AANPASBAAR'));fatal=true;}
+    }else{
+      if(yes(x.is_honeypot)){bad.push(L('HONEYPOT — CAN’T SELL','HONEYPOT — NIET VERKOOPBAAR'));fatal=true;}
+      if(yes(x.cannot_sell_all)){bad.push(L('CAN’T SELL ALL','NIET ALLES VERKOOPBAAR'));fatal=true;}
+      var bt=cn(x.buy_tax),st=cn(x.sell_tax);if((bt||0)>.1||(st||0)>.1){bad.push(L('TAX ','BELASTING ')+Math.round((bt||0)*100)+'/'+Math.round((st||0)*100)+'%');if((st||0)>.3)fatal=true;}else if(bt!=null||st!=null)good.push(L('Buy/sell tax ','Koop/verkoopbelasting ')+Math.round((bt||0)*100)+'/'+Math.round((st||0)*100)+'%');
+      if(yes(x.is_mintable))bad.push(L('MINTABLE','BIJMUNTBAAR'));
+      if(yes(x.hidden_owner)||yes(x.can_take_back_ownership))bad.push(L('HIDDEN/RECLAIMABLE OWNER','VERBORGEN EIGENAAR'));
+      if(yes(x.transfer_pausable))bad.push(L('TRADING CAN BE PAUSED','HANDEL PAUZEERBAAR'));
+      if(String(x.is_open_source)==='0')bad.push(L('CODE NOT VERIFIED','CODE NIET GEVERIFIEERD'));else if(String(x.is_open_source)==='1')good.push(L('Contract code verified','Contractcode geverifieerd'));
+      var lp=(x.lp_holders||[]).reduce(function(s,h){return s+(String(h.is_locked)==='1'?cn(h.percent)||0:0);},0);
+      if(x.lp_holders){if(lp<.5)bad.push(L('LIQUIDITY NOT LOCKED','LIQUIDITEIT NIET VERGRENDELD'));else good.push(Math.round(lp*100)+'% '+L('of liquidity locked','van liquiditeit vergrendeld'));}
+    }
+    var top=(x.holders||[]).slice(0,10).reduce(function(s,h){return s+(String(h.is_locked)==='1'?0:cn(h.percent)||0);},0);
+    if(x.holders&&x.holders.length){if(top>.5)bad.push(L('TOP 10 HOLD ','TOP 10 BEZIT ')+Math.round(top*100)+'%');else good.push(L('Top 10 wallets hold ','Top 10 wallets bezitten ')+Math.round(top*100)+'%');}
+    if(x.holder_count)good.push(Number(x.holder_count).toLocaleString('en-US')+L(' holders',' houders'));
+    C.sec[c.k]={bad:bad,good:good,fatal:fatal};
+  }).catch(function(){C.sec[c.k]={none:true};}).then(render);
+}
+function cRow(c,rank){
+  var w=!!S.cw[c.k],r=c.src==='pool'?cRisk(c):null,sc=cScore(c),p=c.src==='pool'?c.c1:c.c24;
+  var meta=c.src==='pool'?({solana:'SOL',base:'BASE',eth:'ETH',bsc:'BNB'}[c.net]||esc(c.net).toUpperCase())+' · '+ago(c.born)+' · LIQ '+usd(c.liq):(c.rank?'#'+c.rank+' · ':'')+'MC '+usd(c.mc);
+  return '<div class="row"><button class="open" data-act="copen" data-id="'+esc(c.k)+'">'+(c.img?'<img class="cimg" src="'+url(c.img)+'" alt="" loading="lazy">':'<span class="cimg"></span>')+'<span class="col"><span class="t" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(c.sym)+' <span style="color:var(--sub)">'+esc(c.name)+'</span></span><span class="m">'+(r?'<span class="rk '+r+'">'+rkLbl(r)+'</span> ':'')+meta+'</span></span><span style="display:flex;flex-direction:column;align-items:flex-end;gap:2px"><span class="num" style="font-size:13px;color:'+pcol(p)+'">'+fp(p)+'</span>'+(sc!=null?'<span class="cap">'+sc+'</span>':'<span class="cap">24H</span>')+'</span></button><button class="star'+(w?' on':'')+'" data-act="cwatch" data-id="'+esc(c.k)+'" aria-pressed="'+w+'" aria-label="'+L('Watch ','Volg ')+esc(c.sym)+'">'+(w?'★':'☆')+'</button></div>';
+}
+function cWarn(){return '<div class="well note" style="border:1px solid var(--accent)">'+L('<b>Read this first.</b> Most brand-new tokens are scams or collapse within days — rug pulls, honeypots you can’t sell, insiders dumping on the first buyers. Being early mostly means being the exit liquidity. Flags below catch some traps, never all. Only use money you can lose entirely. Not investment advice.','<b>Lees dit eerst.</b> De meeste gloednieuwe tokens zijn oplichting of storten binnen dagen in — rug pulls, honeypots die je niet kunt verkopen, insiders die dumpen op de eerste kopers. Vroeg zijn betekent meestal dat jij de uitstapliquiditeit bent. De vlaggen hieronder vangen sommige vallen, nooit alle. Gebruik alleen geld dat je volledig kwijt kunt. Geen beleggingsadvies.')+'</div>';}
+function vCrypto(){
+  var h='<section>'+seg('cv',S.cv,[['new',L('NEW','NIEUW')],['trend','TRENDING'],['watch',L('WATCHING','VOLGLIJST')+' · '+Object.keys(S.cw).length]])+'</section>';
+  var st=C.busy?L('Updating…','Bijwerken…'):C.at?L('Updated ','Bijgewerkt ')+ago(C.at)+L(' ago',' geleden'):'';
+  if(S.cv==='new'){
+    var nets=[['all',L('ALL','ALLES')]].concat(Object.keys(CNET).map(function(k){return[k,{solana:'SOL',base:'BASE',eth:'ETH',bsc:'BNB'}[k]];}));
+    var list=C.pools.filter(function(c){return (c.liq||0)>=S.cmin;});
+    list.sort(function(a,b){return cScore(b)-cScore(a);});
+    h+=cWarn();
+    h+='<section><div class="hd"><h2>'+L('FRESH POOLS','VERSE POOLS')+'</h2><span class="cap">'+st+'</span><button class="pill" data-act="crefresh">↻</button></div>'+seg('cnet',S.cnet,nets.slice(0,5));
+    h+='<select id="cmin" class="in" aria-label="'+L('Minimum liquidity','Minimale liquiditeit')+'">'+[[0,L('SHOW EVERYTHING (DANGER)','TOON ALLES (GEVAARLIJK)')],[10000,'LIQ ≥ $10K'],[25000,'LIQ ≥ $25K'],[100000,'LIQ ≥ $100K'],[500000,'LIQ ≥ $500K']].map(function(o){return '<option value="'+o[0]+'"'+(Number(S.cmin)===o[0]?' selected':'')+'>'+o[1]+'</option>';}).join('')+'</select>';
+    if(C.err&&!C.pools.length)h+=empty(L('GeckoTerminal can’t be reached right now. Try ↻ in a minute.','GeckoTerminal is nu niet bereikbaar. Probeer ↻ over een minuut.'));
+    else if(!C.at)h+=empty(L('Loading…','Laden…'));
+    else h+=list.length?list.slice(0,40).map(function(c,i){return cRow(c,i+1);}).join(''):empty(L('Nothing new above this liquidity floor right now.','Op dit moment niets nieuws boven deze liquiditeitsgrens.'));
+    h+='<div class="note" style="color:var(--sub)">'+L('Pools opened in the last hours on DEXes. Right-hand number = momentum (0–100): liquidity, trading vs. liquidity, unique buyers and buy/sell balance in the last hour. It ranks activity, not quality. % = last hour.','Pools die de afgelopen uren op DEX’en zijn geopend. Getal rechts = momentum (0–100): liquiditeit, handel t.o.v. liquiditeit, unieke kopers en koop/verkoopbalans in het laatste uur. Het rangschikt activiteit, geen kwaliteit. % = laatste uur.')+'</div></section>';
+  }else if(S.cv==='trend'){
+    h+='<section><div class="hd"><h2>'+L('MOST SEARCHED ON COINGECKO','MEEST GEZOCHT OP COINGECKO')+'</h2><span class="cap">'+st+'</span><button class="pill" data-act="crefresh">↻</button></div>'+(C.trend.length?C.trend.map(function(c){return cRow(c);}).join(''):empty(C.busy||!C.at?L('Loading…','Laden…'):L('Trending list unavailable right now.','Trendlijst nu niet beschikbaar.')))+'<div class="note" style="color:var(--sub)">'+L('Coins people are searching for most in the last 24h. Older, larger coins — less likely to be scams than fresh pools, but hype runs both ways.','Munten waar het meest naar gezocht wordt in de laatste 24u. Oudere, grotere munten — minder vaak oplichting dan verse pools, maar hype werkt twee kanten op.')+'</div></section>';
+  }else{
+    var ks=Object.keys(S.cw);
+    h+='<section><div class="hd"><h2>'+L('WATCHING','VOLGLIJST')+'</h2><span class="cap">'+st+'</span><button class="pill" data-act="crefresh">↻</button></div>';
+    h+=ks.length?ks.map(function(k){var w=S.cw[k],c=Object.assign({},w,C.live[k]||{}),r=w.p0&&c.price?(c.price/w.p0-1)*100:null;
+      return '<div class="row"><button class="open" data-act="copen" data-id="'+esc(k)+'">'+(c.img?'<img class="cimg" src="'+url(c.img)+'" alt="" loading="lazy">':'<span class="cimg"></span>')+'<span class="col"><span class="t">'+esc(c.sym)+' <span style="color:var(--sub)">'+esc(c.name)+'</span></span><span class="m">'+L('SINCE ','SINDS ')+fmtDate(w.on)+' · '+usd(w.p0)+' → '+usd(c.price)+'</span></span><span class="num" style="color:'+pcol(r)+'">'+fp(r)+'</span></button><button class="star on" data-act="cwatch" data-id="'+esc(k)+'" aria-label="'+L('Stop watching','Niet meer volgen')+'">★</button></div>';}).join(''):empty(L('Tap ☆ on a coin to watch it. You’ll see how it moved since you starred it — a free way to test your picks before risking money.','Tik ☆ bij een munt om hem te volgen. Je ziet hoe hij bewoog sinds je hem markeerde — een gratis manier om je keuzes te testen voordat je geld riskeert.'));
+    h+='</section>';
+  }
+  return h;
+}
+function vCDetail(){
+  var c=C.live[S.cdet]||S.cw[S.cdet];
+  if(!c){S.cdet=null;return vCrypto();}
+  var pool=c.src==='pool',w=!!S.cw[c.k],h='<button class="pill" data-act="cback" style="align-self:flex-start">← '+L('BACK','TERUG')+'</button>';
+  if(pool)cSecurity(c);
+  var r=pool?cRisk(c):null,sc=cScore(c);
+  h+='<section style="gap:14px"><div class="hd">'+(c.img?'<img class="cimg" style="width:44px;height:44px" src="'+url(c.img)+'" alt="">':'')+'<div class="col" style="gap:4px"><span style="font-size:22px;font-weight:500;color:var(--ink);line-height:1.2">'+esc(c.sym)+'</span><span class="m">'+esc(c.name)+(pool?' · '+(CNET[c.net]?CNET[c.net][0]:esc(c.net))+' · '+esc(c.dex):'')+'</span></div>'+(sc!=null?'<div style="display:flex;flex-direction:column;align-items:flex-end;gap:2px"><span style="font-size:34px;font-weight:500;line-height:1;color:var(--accent)">'+sc+'</span><span class="cap">MOMENTUM</span></div>':'')+'</div>';
+  if(r)h+='<div><span class="rk '+r+'">'+rkLbl(r)+'</span> <span class="cap" style="margin-left:6px">'+L('POOL AGE ','POOL-LEEFTIJD ')+ago(c.born)+'</span></div>';
+  h+='<div class="grid3">'+stat(usd(c.price),L('PRICE','PRIJS'))+(pool?stat(usd(c.liq),L('LIQUIDITY','LIQUIDITEIT'))+stat(usd(c.fdv),'FDV'):stat(usd(c.mc),'MARKET CAP')+stat(fp(c.c24),'24H'))+'</div>';
+  if(pool)h+='<div class="grid3">'+stat(fp(c.c5),'5M')+stat(fp(c.c1),'1H')+stat(fp(c.c24),'24H')+'</div><div class="grid3">'+stat(usd(c.v1),L('VOLUME 1H','VOLUME 1U'))+stat(c.b1+' / '+c.s1,L('BUYS / SELLS 1H','KOOP / VERKOOP 1U'))+stat(String(c.u1),L('BUYERS 1H','KOPERS 1U'))+'</div>';
+  h+='<button class="cta" data-act="cwatch" data-id="'+esc(c.k)+'" aria-pressed="'+w+'" style="'+(w?'':'background:var(--soft);color:var(--ink)')+'">'+(w?'★ '+L('WATCHING','VOLG IK'):'☆ '+L('WATCH','VOLGEN'))+'</button></section>';
+  if(pool){var s=C.sec[c.k]||{},f=cFlags(c);
+    h+='<section><div class="hd"><h2>'+L('SAFETY SCAN','VEILIGHEIDSSCAN')+'</h2><span class="cap">'+(s.loading?L('CHECKING…','CONTROLEREN…'):s.none?L('NO CONTRACT DATA','GEEN CONTRACTDATA'):'GOPLUS')+'</span></div>';
+    h+=f.length?f.map(function(x){return '<div class="well note" style="display:flex;gap:10px"><span style="color:#E74C3C">⚠</span><span>'+esc(x)+'</span></div>';}).join(''):'';
+    h+=(s.good||[]).map(function(x){return '<div class="well note" style="display:flex;gap:10px;color:var(--label)"><span>✓</span><span>'+esc(x)+'</span></div>';}).join('');
+    if(!f.length&&!(s.good||[]).length&&!s.loading)h+=empty(L('No automatic flags — that is not the same as safe.','Geen automatische vlaggen — dat is niet hetzelfde als veilig.'));
+    h+='<div class="note" style="color:var(--sub)">'+L('Automated checks miss many scams (e.g. coordinated insider wallets, fake volume). A clean scan is not a green light.','Automatische controles missen veel oplichting (bv. gecoördineerde insider-wallets, nepvolume). Een schone scan is geen groen licht.')+'</div></section>';}
+  var links=pool?[['GeckoTerminal','https://www.geckoterminal.com/'+c.net+'/pools/'+c.pool],['DEX Screener','https://dexscreener.com/'+(c.net==='eth'?'ethereum':c.net)+'/'+c.pool]].concat(c.net==='solana'?[['RugCheck','https://rugcheck.xyz/tokens/'+c.addr]]:[['Honeypot.is','https://honeypot.is/?address='+c.addr],['Token Sniffer','https://tokensniffer.com/token/'+(c.net==='eth'?'eth':c.net)+'/'+c.addr]]):[['CoinGecko','https://www.coingecko.com/en/coins/'+c.id]];
+  h+='<section><h2>'+L('CHECK IT YOURSELF','ZELF CONTROLEREN')+'</h2>'+links.map(function(x){return '<a class="well note" href="'+url(x[1])+'" target="_blank" rel="noopener" style="display:flex;gap:12px;text-decoration:none"><span class="col">'+esc(x[0])+'</span><span class="num" aria-hidden="true">↗</span></a>';}).join('')+(pool?'<div class="kv"><span>'+L('CONTRACT','CONTRACT')+'</span><span style="font-size:11px">'+esc(c.addr)+'</span></div>':'')+'</section>';
+  h+='<section><h2>'+L('CAN I BUY IT?','KAN IK HET KOPEN?')+'</h2><div class="well note">'+(pool?L('Not on Revolut or other regular apps — fresh tokens only trade on decentralised exchanges. That needs your own wallet (e.g. Phantom for Solana, a Base/Ethereum wallet), paying network fees, and copying the exact contract address above: scammers launch look-alike tokens with the same name. There is no support desk and no undo.','Niet via Revolut of andere gewone apps — verse tokens worden alleen op gedecentraliseerde beurzen verhandeld. Daarvoor heb je een eigen wallet nodig (bv. Phantom voor Solana, een Base/Ethereum-wallet), betaal je netwerkkosten, en moet je het exacte contractadres hierboven gebruiken: oplichters lanceren nep-tokens met dezelfde naam. Er is geen helpdesk en geen terugdraaiknop.'):L('Larger coins are often on Revolut and EU-licensed exchanges (MiCA). Check whether your app lists it; prices there can differ slightly.','Grotere munten staan vaak op Revolut en EU-gelicentieerde beurzen (MiCA). Kijk of je app hem aanbiedt; prijzen kunnen daar iets afwijken.'))+' '+L('General information, not advice.','Algemene informatie, geen advies.')+'</div></section>';
+  return h;
+}
+function cAct(a,id){
+  if(a==='cv'){S.cv=id;if(id==='watch')cWatchRefresh().then(render);render();return true;}
+  if(a==='cnet'){S.cnet=id;save();C.pools=[];C.at=0;cLoad(true);return true;}
+  if(a==='crefresh'){cLoad(true);return true;}
+  if(a==='copen'){S.cdet=id;render();return true;}
+  if(a==='cback'){S.cdet=null;render();return true;}
+  if(a==='cwatch'){var o=Object.assign({},S.cw);if(o[id])delete o[id];else{var c=C.live[id];if(!c)return true;o[id]={k:c.k,src:c.src,id:c.id||'',net:c.net||'',pool:c.pool||'',addr:c.addr||'',sym:c.sym,name:c.name,img:c.img,p0:c.price,on:today()};}S.cw=o;save();render();return true;}
+  return false;
+}
+
+var ICON={crypto:'M9 4v16M13 4v16M7 7h7.5a3 3 0 0 1 0 6H7h8.5a3 3 0 0 1 0 6H7',radar:'M12 21a9 9 0 1 1 9-9M12 16a4 4 0 1 1 4-4M12 12l7-7',pipe:'M5 6h14v14H5zM5 10h14M9 3v4M15 3v4',listed:'M4 20V10M10 20V4M16 20v-7M21 20H3',news:'M5 5h11v14H5zM16 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5',mine:'M12 4l2.5 5.2l5.5.8l-4 4l1 5.6L12 17l-5 2.6l1-5.6l-4-4l5.5-.8z'};
 function render(){
   app.setAttribute('data-skin',S.skin);document.documentElement.lang=S.lang;
   var det=S.detail&&byId(S.detail),setOn=S.tab==='set'&&!det;
-  var body=det?vDetail(det):({radar:vRadar,pipe:vPipe,listed:vListed,news:vNews,mine:vMine,set:vSet,cmp:vCmp}[S.tab]||vRadar)();
+  var body=det?vDetail(det):(S.tab==='crypto'&&S.cdet)?vCDetail():({radar:vRadar,pipe:vPipe,listed:vListed,news:vNews,mine:vMine,set:vSet,cmp:vCmp,crypto:vCrypto}[S.tab]||vRadar)();
   var d=new Date().toLocaleDateString(loc(),{weekday:'short',day:'numeric',month:'short'}).toUpperCase().replace(/\./g,'');
   var nn=newNews(),upd=IPOS.some(function(i){return changes(i).length||hit(i.id);});
-  var tabs=[['radar','RADAR'],['pipe',L('PIPELINE','PIJPLIJN')],['listed',L('LISTED','GENOTEERD')],['news',L('NEWS','NIEUWS')],['mine',L('MY LIST','MIJN LIJST')]];
-  var key=(S.detail||S.tab)+S.pipeV+S.listV,sc=(app.querySelector('main')||{}).scrollTop||0,keep=render.last===key;
+  var tabs=[['radar','RADAR'],['pipe',L('PIPELINE','PIJPLIJN')],['listed',L('LISTED','GENOTEERD')],['news',L('NEWS','NIEUWS')],['mine',L('MY LIST','MIJN LIJST')],['crypto','CRYPTO']];
+  var key=(S.detail||S.tab)+S.pipeV+S.listV+S.cv+(S.cdet||''),sc=(app.querySelector('main')||{}).scrollTop||0,keep=render.last===key;
   app.innerHTML='<header><div class="col" style="gap:3px"><b style="font-size:18px;letter-spacing:.14em"><span style="color:var(--accent)">I</span><span style="color:var(--label)">PO RADAR</span></b><small class="cap" style="font-weight:500">'+d+(META&&META.updated?' · DATA '+fmtDate(META.updated):'')+'</small></div><button class="pill" data-act="tab" data-id="'+(setOn?'radar':'set')+'" aria-label="'+L('Customize','Aanpassen')+'" style="display:flex;align-items:center;gap:8px;font-size:12px;'+(setOn?'background:var(--accent-fill);color:var(--on-accent)':'background:var(--well)')+'"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:18px;height:18px"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 5v4M6 15v4"></path></svg>'+L('CUSTOMIZE','AANPASSEN')+'</button></header><main>'+body+'</main><nav aria-label="'+L('Sections','Onderdelen')+'">'+tabs.map(function(t){var on=S.tab===t[0]&&!det,b=(t[0]==='news'&&nn)||(t[0]==='mine'&&upd);return '<button data-act="tab" data-id="'+t[0]+'" class="'+(on?'on':'')+'" aria-pressed="'+on+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+ICON[t[0]]+'"></path></svg>'+t[1]+(b?'<i aria-hidden="true"></i>':'')+'</button>';}).join('')+'</nav>';
   if(keep)app.querySelector('main').scrollTop=sc;
   render.last=key;
@@ -314,7 +465,8 @@ function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.
 app.addEventListener('click',function(e){
   var b=e.target.closest('[data-act]');if(!b)return;
   var a=b.getAttribute('data-act'),id=b.getAttribute('data-id'),cur=S.detail,o,i;
-  if(a==='tab'){if(S.tab==='news'&&NEWS.length){S.newsSeen=NEWS[0].date||S.newsSeen;save();}S.tab=id;S.detail=null;}
+  if(a==='tab'){if(S.tab==='news'&&NEWS.length){S.newsSeen=NEWS[0].date||S.newsSeen;save();}S.tab=id;S.detail=null;S.cdet=null;if(id==='crypto')cLoad(false);}
+  else if(cAct(a,id))return;
   else if(a==='open'){S.detail=id;}
   else if(a==='back'){S.detail=null;}
   else if(a==='cal'){S.tab='pipe';S.pipeV='cal';S.calM=0;S.detail=null;}
@@ -342,6 +494,7 @@ app.addEventListener('change',function(e){
   var t=e.target;
   if(t.id==='sector'){S.sector=t.value;render();}
   else if(t.id==='stageF'){S.stageF=t.value;render();}
+  else if(t.id==='cmin'){S.cmin=Number(t.value)||0;save();render();}
   else if(t.id==='note'){var id=t.getAttribute('data-id');if(!S.trk[id])return;var o=Object.assign({},S.trk);o[id]=Object.assign({},o[id],{note:String(t.value).slice(0,2000)});S.trk=o;save();}
 });
 render();
@@ -355,7 +508,8 @@ function load(){
 }
 try{var c=JSON.parse(localStorage.getItem(DK)||'null');if(apply(c))got();}catch(e){}
 load();
-document.addEventListener('visibilitychange',function(){if(!document.hidden)load();});
+document.addEventListener('visibilitychange',function(){if(!document.hidden){load();if(S.tab==='crypto')cLoad(false);}});
+if(S.tab==='crypto')cLoad(false);
 })();
 </script>
 </body>
