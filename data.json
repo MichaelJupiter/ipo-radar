@@ -1,63 +1,46 @@
 {
  "meta": {
-  "updated": "2026-11-17",
-  "brief": "Anthropic is due to price on Wed 18 Nov and start trading on Nasdaq as ANT on Thu 19 Nov, in what would be the second-largest IPO on record. Most other big names (OpenAI, Databricks, Kraken, Canva) have slipped to 2027; Nscale still targets a listing before year-end."
+  "updated": "2026-11-30",
+  "brief": "No new trading since Friday's close: Anthropic $91.88 (about 11% above its $83 IPO price), SpaceX $133.59 (just under $135) and SK hynix $119.50. No US IPOs are scheduled this week; in Europe, Croatian grocer Tommy's share offer in Zagreb closes on 4 Dec. SpaceX's lock-up ends 8 Dec (up to 797.6m shares) and Anthropic releases about 303m shares on 15 Dec."
  },
  "ipos": [
   {
    "id": "anthropic",
-   "name": "Anthropic",
-   "ticker": "ANT",
-   "exchange": "Nasdaq",
-   "sector": "AI models",
+   "asOf": "Close 27 Nov 2026",
+   "chg": 10.7,
    "country": "US",
-   "region": "us",
-   "stage": "pricing",
-   "window": "now",
-   "when": "Prices 18 Nov · trades 19 Nov",
-   "valB": 1000,
-   "valText": "$916bn–$1.02tn",
-   "raise": "$57.8bn–$64.4bn",
-   "range": "$70–$78",
-   "facts": [
-    "825 million Class A shares offered at $70–$78; pricing expected Wed 18 Nov, first trade Thu 19 Nov.",
-    "The range values the company at $916bn–$1.02tn on shares outstanding, or about $1.26tn–$1.4tn fully diluted.",
-    "Q3 2026 revenue was reported at $17.0bn (+1,127% year on year), with a nine-month net loss of $104.0bn.",
-    "Demand was reported at six to nearly seven times the shares on offer. The final price can still land outside the range."
-   ],
-   "sources": [
-    {
-     "t": "SEC — Anthropic S-1/A",
-     "u": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
-    },
-    {
-     "t": "CNBC — price range set at $70 to $78",
-     "u": "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html"
-    },
-    {
-     "t": "MLQ — what to know before pricing",
-     "u": "https://mlq.ai/news/anthropics-ipo-what-to-know-before-wednesdays-pricing/"
-    },
-    {
-     "t": "AlphaSense — primer on the S-1",
-     "u": "https://www.alpha-sense.com/api/html-embed/file-4c88b5685d7120f5cdcdc99545773cca679d25fd-html/"
-    },
-    {
-     "t": "TMGM — IPO key details and ownership",
-     "u": "https://www.tmgm.com/en/academy/trading-academy/when-is-anthropic-ipo-everything-you-need-to-know"
-    }
-   ],
-   "updated": "2026-11-17",
+   "cur": "$",
    "date": "2026-11-19",
-   "priceDate": "2026-11-18",
-   "lockupDate": "2027-05-17",
-   "lockNote": "Estimate: 180 days after pricing",
+   "day1Num": 97.17,
+   "exchange": "Nasdaq",
+   "facts": [
+    "Began trading on Nasdaq as ANT on 19 Nov 2026 after pricing at $83.00, above the $70–$78 range; the upsized deal raised about $81.3bn before the banks' option.",
+    "The first trade was $111.50, about 34% above the IPO price; the shares then faded and closed at $97.17, up 17.1%, on a day when the main US indices fell about 2%.",
+    "On 20 Nov the shares fell 8.5% to $88.91 and the banks exercised their over-allotment option, lifting IPO proceeds to about $93.5bn. On 24 Nov they closed at $81.91, the first close below the $83 IPO price. On 25 Nov they dropped about 8% early to a low of $73.85, briefly taking the market value below $1tn, then recovered to close at $82.79, still just under the IPO price, as several brokers started coverage with buy-equivalent ratings. On 27 Nov, in a shortened session, they rose 11.0% to $91.88, the highest close since the debut and about 11% above the IPO price.",
+    "Q3 2026 revenue was reported at $17.0bn with a nine-month net loss of $104.0bn. Locked-up shares are released in stages: about 303m more (174m Class A, 129m Class N) become eligible on 15 Dec 2026 and another 303m on 5 Jan 2027, per the prospectus schedule as summarised by The Motley Fool; later releases are tied to earnings dates and can shift."
+   ],
    "fin": {
-    "rev": "$17.0bn (Q3 2026)",
     "growth": "+1,127% YoY",
-    "net": "−$104.0bn (9 months)"
+    "net": "−$104.0bn (9 months)",
+    "rev": "$17.0bn (Q3 2026)"
    },
+   "ipoNum": 83,
+   "ipoPrice": "$83.00",
+   "last": "$91.88",
+   "lastNum": 91.88,
+   "lockNote": "Estimate: 180 days after pricing. Releases are staggered; the next is about 15 Dec 2026 (about 303m shares), then 5 Jan 2027",
+   "lockupDate": "2027-05-17",
+   "name": "Anthropic",
+   "priceDate": "2026-11-18",
+   "raise": "About $93.5bn gross including the over-allotment (Reuters)",
+   "range": "Priced at $83 (range was $70–$78)",
+   "region": "us",
+   "sector": "AI models",
    "sheet": {
+    "holders": "Google and Amazon are the largest outside shareholders; the co-founders control 50.1% of the votes",
+    "lockup": "180 days for most insiders, 365 days for founder-related holders, with an early release tied to Q1 results",
+    "offer": "980m shares at $83.00: 956.4m new shares plus 23.6m from existing holders; up to 147m extra for the banks; up to 20% set aside for retail; $26bn private placement alongside",
+    "proceeds": "General corporate purposes: computing and infrastructure, hiring, possible acquisitions, tax on employee share awards",
     "revenue": [
      {
       "p": "Q3 2026 REVENUE",
@@ -72,40 +55,166 @@
       "v": "−$104.0bn"
      }
     ],
-    "underwriters": "22 banks, led by Goldman Sachs and Morgan Stanley",
-    "holders": "Google and Amazon are the largest outside shareholders; the co-founders control 50.1% of the votes",
-    "proceeds": "General corporate purposes: computing and infrastructure, hiring, possible acquisitions, tax on employee share awards",
-    "lockup": "180 days for most insiders, 365 days for founder-related holders, with an early release tied to Q1 results",
-    "offer": "801.4m new shares plus 23.6m from existing holders; up to 123.75m extra for the banks; up to 20% set aside for retail; $26bn private placement alongside",
     "risks": [
      "Very large losses: a $104.0bn net loss over nine months.",
      "The co-founders keep voting control, so outside shareholders have limited say.",
      "About 15.5bn shares are under lock-up or standoff agreements and can come to market once those end.",
      "Computing and infrastructure spending is named as a main use of the money raised."
-    ]
-   }
+    ],
+    "underwriters": "22 banks, led by Goldman Sachs and Morgan Stanley"
+   },
+   "sources": [
+    {
+     "t": "Motley Fool — lock-up release schedule (from the prospectus)",
+     "u": "https://www.fool.com/investing/2026/11/27/anthropic-s-lock-up-expirations-start-dec-15-here-s-what-investors-should-know-before-then/"
+    },
+    {
+     "t": "Stocktwits — first full week ends about 11% above IPO price",
+     "u": "https://stocktwits.com/news-articles/markets/equity/ant-stock-ends-first-full-week-of-trading-around-11-above-ipo-price-lockup-expiry-nasdaq-100-entry-loom/cNb6Tp0R9VW"
+    },
+    {
+     "t": "Unite.AI — ANT closes at $91.88 on 27 Nov (Nasdaq record)",
+     "u": "https://www.unite.ai/anthropic-shares-close-above-ipo-price-after-two-sessions-below-it/"
+    },
+    {
+     "t": "Motley Fool — market on 27 Nov, ANT up 11%",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/"
+    },
+    {
+     "t": "Stock Analysis — ANT price history",
+     "u": "https://stockanalysis.com/stocks/ant/history/"
+    },
+    {
+     "t": "Stocktwits via Yahoo Finance — both below IPO price",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/anthropic-vs-spacex-both-fell-171702244.html"
+    },
+    {
+     "t": "Stock Titan — market on 25 Nov, ANT close",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026"
+    },
+    {
+     "t": "24/7 Wall St. — 25 Nov reversal, analyst initiations",
+     "u": "https://247wallst.com/investing/2026/11/25/anthropics-sharp-reversal-up-4-ant-stock-reclaims-83-ipo-price-after-early-8-drop-coreweave-slides-2-iren-holds-steady/"
+    },
+    {
+     "t": "JBizNews — ANT closes at $82.79 on 25 Nov",
+     "u": "https://jbiznews.com/anthropic-closes-below-its-83-ipo-price-at-82-79/"
+    },
+    {
+     "t": "Forbes — ANT closes at $81.91 on 24 Nov",
+     "u": "https://www.forbes.com/sites/eriksherman/2026/11/24/anthropic-shares-fall-under-the-ipo-price-heres-what-it-means/"
+    },
+    {
+     "t": "Kotak Neo — 24 Nov close, intraday low and market value",
+     "u": "https://www.kotakneo.com/news/stocks/anthropic-share-price-falls-below-ipo-price-nasdaq-debut/"
+    },
+    {
+     "t": "Reuters via CP24 — falls below IPO price",
+     "u": "https://cp24.com/news/money/2026/11/24/anthropic-breaks-below-us83-ipo-price-as-debut-rally-unravels"
+    },
+    {
+     "t": "Yahoo Finance — ANT closes at $87.64 on 23 Nov",
+     "u": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-falls-as-mondays-tech-rally-takes-off-194812614.html"
+    },
+    {
+     "t": "Stock Analysis — Nasdaq 100 falls 5.6% on 20 Nov",
+     "u": "https://stockanalysis.com/news/nasdaq-100-ends-just-short-of-bear-market/"
+    },
+    {
+     "t": "TECHi — lock-up release calendar (from the S-1/A)",
+     "u": "https://www.techi.com/anthropic-ipo-lock-up-share-release-calendar/"
+    },
+    {
+     "t": "Reuters via Yahoo Finance — proceeds rise to $93.5bn",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/anthropic-ipo-haul-rises-93-125302553.html"
+    },
+    {
+     "t": "Stock Analysis — ANT close 20 Nov",
+     "u": "https://stockanalysis.com/stocks/ant/"
+    },
+    {
+     "t": "Yahoo Finance — first-day close $97.17",
+     "u": "https://finance.yahoo.com/technology/live/anthropic-ipo-live-anthropic-stock-begins-trading-in-record-81b-raise-with-15t-valuation-192410598.html"
+    },
+    {
+     "t": "Stock Titan — market on 19 Nov, ANT open/high/low",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-november-19-2026"
+    },
+    {
+     "t": "Anthropic — prices initial public offering",
+     "u": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+    },
+    {
+     "t": "CNBC — IPO raises over $81bn",
+     "u": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
+    },
+    {
+     "t": "SEC — Anthropic S-1/A",
+     "u": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    },
+    {
+     "t": "PYMNTS — higher price eyed as orders near 7x",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-eyes-higher-ipo-price-as-investors-scramble-for-shares/"
+    },
+    {
+     "t": "CNBC — likely to price above the range",
+     "u": "https://www.cnbc.com/2026/11/17/anthropic-ipo-price.html"
+    }
+   ],
+   "stage": "listed",
+   "ticker": "ANT",
+   "updated": "2026-11-29",
+   "valB": 1090,
+   "valText": "About $1.09tn at the 24 Nov close (Kotak Neo)"
   },
   {
    "id": "nscale",
-   "name": "Nscale",
-   "ticker": "NSCL",
-   "exchange": "NYSE",
-   "sector": "AI cloud",
    "country": "UK",
-   "region": "eu",
-   "stage": "filed",
-   "window": "2026",
-   "when": "Target: before 31 Dec 2026",
-   "valB": 30,
-   "valText": "$14.6bn–$35bn (reported)",
-   "raise": "Up to $3bn (reported)",
-   "range": "Not set",
+   "exchange": "NYSE",
    "facts": [
     "Public S-1 filed 18 Sep 2026; amended 12 Nov. Price range, share count and deal size are still blank.",
     "Revenue was $140.6m in the first half of 2026 (+1,252%) and $307.5m over nine months, with a nine-month net loss of $1.69bn.",
     "Total debt rose to about $5.5bn at 30 Sep and the filing says more financing is needed for 2027.",
-    "Reported to be weighing a pause until 2027 amid volatile tech markets, and to face investor pushback on valuation."
+    "The FT reported that the CEO told staff on 24 Nov the company can stay private for the foreseeable future and now aims to list \"as soon as possible\" instead of by year-end; hiring and non-essential spending have been cut. No new date has been announced."
    ],
+   "fin": {
+    "growth": "+1,252% (H1)",
+    "net": "−$1.69bn (9 months)",
+    "rev": "$307.5m (9 months)"
+   },
+   "name": "Nscale",
+   "raise": "Up to $3bn (reported)",
+   "range": "Not set",
+   "region": "eu",
+   "sector": "AI cloud",
+   "sheet": {
+    "holders": "Backers include Nvidia and Microsoft",
+    "proceeds": "General corporate purposes: data centre projects and deployments, technology development, working capital",
+    "revenue": [
+     {
+      "p": "2025 REVENUE",
+      "v": "$33m"
+     },
+     {
+      "p": "H1 2026 REVENUE",
+      "v": "$140.6m (+1,252%)"
+     },
+     {
+      "p": "9 MONTHS 2026",
+      "v": "$307.5m"
+     },
+     {
+      "p": "NET RESULT, 9 MONTHS",
+      "v": "−$1.69bn"
+     }
+    ],
+    "risks": [
+     "Microsoft and Anthropic make up about 86% of the $103bn contract book; only $2.6bn of contracts were active at 31 Aug.",
+     "No binding financing yet for the build-out behind the Anthropic agreements (up to $44.6bn), which include termination rights.",
+     "Debt of about $5.5bn and a loss several times larger than revenue."
+    ],
+    "underwriters": "Goldman Sachs, JPMorgan, Morgan Stanley"
+   },
    "sources": [
     {
      "t": "CNBC — Nscale files to go public",
@@ -126,64 +235,52 @@
     {
      "t": "Stock Analysis — Nscale updates",
      "u": "https://stockanalysis.com/private/nscale/"
+    },
+    {
+     "t": "FT — Nscale slows hiring and curbs spending ahead of planned IPO",
+     "u": "https://www.ft.com/content/98f5aa90-5581-45ed-8e9b-d72217c56df8"
+    },
+    {
+     "t": "Superpower Daily — CEO eases IPO timetable (citing FT)",
+     "u": "https://superpowerdaily.com/posts/nscale-ceo-reportedly-eases-ipo-timetable-says-company-can-stay-private"
+    },
+    {
+     "t": "TradingView / Seeking Alpha — weighs delay (citing Telegraph)",
+     "u": "https://www.tradingview.com/news/seekingalpha:116faa7ba094b:0-nscale-considers-delaying-35b-ipo-amid-ai-stock-sell-off-report/"
     }
    ],
-   "updated": "2026-11-17",
-   "fin": {
-    "rev": "$307.5m (9 months)",
-    "growth": "+1,252% (H1)",
-    "net": "−$1.69bn (9 months)"
-   },
-   "sheet": {
-    "revenue": [
-     {
-      "p": "2025 REVENUE",
-      "v": "$33m"
-     },
-     {
-      "p": "H1 2026 REVENUE",
-      "v": "$140.6m (+1,252%)"
-     },
-     {
-      "p": "9 MONTHS 2026",
-      "v": "$307.5m"
-     },
-     {
-      "p": "NET RESULT, 9 MONTHS",
-      "v": "−$1.69bn"
-     }
-    ],
-    "underwriters": "Goldman Sachs, JPMorgan, Morgan Stanley",
-    "holders": "Backers include Nvidia and Microsoft",
-    "proceeds": "General corporate purposes: data centre projects and deployments, technology development, working capital",
-    "risks": [
-     "Microsoft and Anthropic make up about 86% of the $103bn contract book; only $2.6bn of contracts were active at 31 Aug.",
-     "No binding financing yet for the build-out behind the Anthropic agreements (up to $44.6bn), which include termination rights.",
-     "Debt of about $5.5bn and a loss several times larger than revenue."
-    ]
-   }
+   "stage": "filed",
+   "ticker": "NSCL",
+   "updated": "2026-11-25",
+   "valB": 30,
+   "valText": "$14.6bn–$35bn (reported)",
+   "when": "Year-end target dropped (FT, 24 Nov); no new date",
+   "window": "2027"
   },
   {
    "id": "openai",
-   "name": "OpenAI",
-   "ticker": "",
-   "exchange": "Not announced",
-   "sector": "AI models",
    "country": "US",
-   "region": "us",
-   "stage": "confidential",
-   "window": "2027",
-   "when": "As soon as 2027",
-   "valB": 852,
-   "valText": "$852bn (last round)",
-   "raise": "Not disclosed",
-   "range": "Not set",
+   "exchange": "Not announced",
    "facts": [
     "Draft S-1 reported as confidentially filed on 8 Jun 2026.",
-    "The CEO has said a listing will not happen in 2026.",
-    "$122bn was committed in its March 2026 funding round."
+    "The Wall Street Journal reported on 24 Nov 2026 that OpenAI plans to wait until 2027 to list; no date is set.",
+    "$122bn was committed in its March 2026 funding round.",
+    "Took in about $11bn of new funding by 6 Nov at a $1.25tn pre-money valuation, below the $1.4tn first sought; up to $9bn more could follow."
    ],
+   "name": "OpenAI",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "region": "us",
+   "sector": "AI models",
    "sources": [
+    {
+     "t": "PYMNTS — WSJ on the OpenAI IPO delay",
+     "u": "https://pymnts.com/news/investment-tracker/ipo/2026/wsj-says-openai-ipo-delay-may-increase-exposure-to-potential-ai-downturn"
+    },
+    {
+     "t": "Yahoo Finance / 24/7 Wall St. — $11bn at $1.25tn",
+     "u": "https://finance.yahoo.com/technology/ai/articles/openai-just-raised-11-billion-133842228.html"
+    },
     {
      "t": "Value Add VC — IPO pipeline 2026",
      "u": "https://valueaddvc.com/blog/ipo-pipeline-2026-every-company-expected-to-go-public-this-year-and-current-status"
@@ -193,29 +290,37 @@
      "u": "https://admiralmarkets.com/education/articles/general-trading/upcoming-ipos-2026-calendar"
     }
    ],
-   "updated": "2026-11-17"
+   "stage": "confidential",
+   "ticker": "",
+   "updated": "2026-11-30",
+   "valB": 1250,
+   "valText": "$1.25tn pre-money (Nov 2026 round)",
+   "when": "2027 at the earliest (reported)",
+   "window": "2027"
   },
   {
    "id": "databricks",
-   "name": "Databricks",
-   "ticker": "",
-   "exchange": "Not announced",
-   "sector": "Data & AI platform",
    "country": "US",
-   "region": "us",
-   "stage": "prep",
-   "window": "2027",
-   "when": "2027",
-   "valB": 190,
-   "valText": "~$190bn",
-   "raise": "Not disclosed",
-   "range": "Not set",
+   "exchange": "Not announced",
    "facts": [
-    "Raised $5bn in August 2026; no IPO filing yet.",
+    "Raised $5bn at a $190bn valuation in August 2026; reported on 20 Nov to be in early talks to raise several billion dollars at about $225bn. No IPO filing yet.",
     "Revenue run rate reported above $7bn, growing more than 80%.",
     "The CEO chose to avoid listing in 2026, a year of very large offerings."
    ],
+   "fin": {
+    "growth": "80%+",
+    "rev": ">$7bn run rate"
+   },
+   "name": "Databricks",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "region": "us",
+   "sector": "Data & AI platform",
    "sources": [
+    {
+     "t": "Yahoo Finance / 24/7 Wall St. — $225bn funding talks",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/databricks-wants-225-billion-valuation-143246522.html"
+    },
     {
      "t": "Value Add VC — IPO pipeline 2026",
      "u": "https://valueaddvc.com/blog/ipo-pipeline-2026-every-company-expected-to-go-public-this-year-and-current-status"
@@ -225,123 +330,119 @@
      "u": "https://www.kiplinger.com/investing/stocks/upcoming-ipos"
     }
    ],
-   "updated": "2026-11-17",
-   "fin": {
-    "rev": ">$7bn run rate",
-    "growth": "80%+"
-   }
+   "stage": "prep",
+   "ticker": "",
+   "updated": "2026-11-24",
+   "valB": 190,
+   "valText": "~$190bn (talks at ~$225bn reported)",
+   "when": "2027",
+   "window": "2027"
   },
   {
    "id": "canva",
-   "name": "Canva",
-   "ticker": "",
-   "exchange": "Not announced",
-   "sector": "Design software",
    "country": "Australia",
-   "region": "other",
-   "stage": "prep",
-   "window": "2027",
-   "when": "2027",
-   "valB": 42,
-   "valText": "$42bn",
-   "raise": "Not disclosed",
-   "range": "Not set",
+   "exchange": "Not announced",
    "facts": [
     "Late-stage preparation, no S-1 filed; management has pointed to 2027.",
     "More than $3.3bn in annual recurring revenue and 190m+ monthly users.",
     "Moved its domicile to Delaware and hired a CFO with IPO experience."
    ],
+   "fin": {
+    "rev": "$3.3bn+ ARR"
+   },
+   "name": "Canva",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "region": "other",
+   "sector": "Design software",
    "sources": [
     {
      "t": "Value Add VC — IPO pipeline 2026",
      "u": "https://valueaddvc.com/blog/ipo-pipeline-2026-every-company-expected-to-go-public-this-year-and-current-status"
     }
    ],
+   "stage": "prep",
+   "ticker": "",
    "updated": "2026-11-17",
-   "fin": {
-    "rev": "$3.3bn+ ARR"
-   }
+   "valB": 42,
+   "valText": "$42bn",
+   "when": "2027",
+   "window": "2027"
   },
   {
    "id": "discord",
-   "name": "Discord",
-   "ticker": "",
-   "exchange": "Not announced",
-   "sector": "Social / gaming",
    "country": "US",
-   "region": "us",
-   "stage": "confidential",
-   "window": "2027",
-   "when": "Late 2026 or 2027",
-   "valB": 10,
-   "valText": "$8.5bn–$15bn",
-   "raise": "Not disclosed",
-   "range": "Not set",
+   "exchange": "Not announced",
    "facts": [
     "Confidentially filed on 6 Jan 2026.",
     "250m monthly active users; 2025 revenue of $561m (+29%).",
     "Secondary trades valued it near $8.5bn, down 43% from a $15bn peak."
    ],
+   "fin": {
+    "growth": "+29%",
+    "rev": "$561m (2025)"
+   },
+   "name": "Discord",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "region": "us",
+   "sector": "Social / gaming",
    "sources": [
     {
      "t": "Value Add VC — IPO pipeline 2026",
      "u": "https://valueaddvc.com/blog/ipo-pipeline-2026-every-company-expected-to-go-public-this-year-and-current-status"
     }
    ],
+   "stage": "confidential",
+   "ticker": "",
    "updated": "2026-11-17",
-   "fin": {
-    "rev": "$561m (2025)",
-    "growth": "+29%"
-   }
+   "valB": 10,
+   "valText": "$8.5bn–$15bn",
+   "when": "Late 2026 or 2027",
+   "window": "2027"
   },
   {
    "id": "kraken",
-   "name": "Kraken",
-   "ticker": "",
-   "exchange": "Not announced",
-   "sector": "Crypto exchange",
    "country": "US",
-   "region": "us",
-   "stage": "paused",
-   "window": "paused",
-   "when": "Slipping to 2027",
-   "valB": 13.3,
-   "valText": "~$13.3bn",
-   "raise": "Not disclosed",
-   "range": "Not set",
+   "exchange": "Not announced",
    "facts": [
     "Confidentially filed, then paused in March on weak crypto markets.",
     "The co-CEO has described the company as 80% ready.",
     "Deutsche Börse invested $200m through a secondary purchase."
    ],
+   "name": "Kraken",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "region": "us",
+   "sector": "Crypto exchange",
    "sources": [
     {
      "t": "Value Add VC — IPO pipeline 2026",
      "u": "https://valueaddvc.com/blog/ipo-pipeline-2026-every-company-expected-to-go-public-this-year-and-current-status"
     }
    ],
-   "updated": "2026-11-17"
+   "stage": "paused",
+   "ticker": "",
+   "updated": "2026-11-17",
+   "valB": 13.3,
+   "valText": "~$13.3bn",
+   "when": "Slipping to 2027",
+   "window": "paused"
   },
   {
    "id": "revolut",
-   "name": "Revolut",
-   "ticker": "",
-   "exchange": "US listing favoured",
-   "sector": "Fintech / neobank",
    "country": "UK",
-   "region": "eu",
-   "stage": "watch",
-   "window": "later",
-   "when": "Not before 2028 (reported)",
-   "valB": 150,
-   "valText": "$150bn–$200bn target",
-   "raise": "Not disclosed",
-   "range": "Not set",
+   "exchange": "US listing favoured",
    "facts": [
     "No filing; reports put a listing at 2027–2028 or not before 2028.",
     "More than 50 million customers.",
     "A US venue is reported as favoured over London."
    ],
+   "name": "Revolut",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "region": "eu",
+   "sector": "Fintech / neobank",
    "sources": [
     {
      "t": "Admirals — upcoming IPOs calendar",
@@ -352,84 +453,84 @@
      "u": "https://valueaddvc.com/blog/ipo-pipeline-2026-every-company-expected-to-go-public-this-year-and-current-status"
     }
    ],
-   "updated": "2026-11-17"
+   "stage": "watch",
+   "ticker": "",
+   "updated": "2026-11-17",
+   "valB": 150,
+   "valText": "$150bn–$200bn target",
+   "when": "Not before 2028 (reported)",
+   "window": "later"
   },
   {
    "id": "stripe",
-   "name": "Stripe",
-   "ticker": "",
-   "exchange": "Not announced",
-   "sector": "Payments",
    "country": "US / Ireland",
-   "region": "us",
-   "stage": "watch",
-   "window": "later",
-   "when": "2027 or later",
-   "valB": 159,
-   "valText": "~$159bn",
-   "raise": "Not disclosed",
-   "range": "Not set",
+   "exchange": "Not announced",
    "facts": [
     "In no rush to list; employees get liquidity through tender offers.",
     "The February 2026 tender valued it near $159bn, up from $91.5bn a year earlier."
    ],
+   "name": "Stripe",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "region": "us",
+   "sector": "Payments",
    "sources": [
     {
      "t": "Value Add VC — IPO pipeline 2026",
      "u": "https://valueaddvc.com/blog/ipo-pipeline-2026-every-company-expected-to-go-public-this-year-and-current-status"
     }
    ],
-   "updated": "2026-11-17"
+   "stage": "watch",
+   "ticker": "",
+   "updated": "2026-11-17",
+   "valB": 159,
+   "valText": "~$159bn",
+   "when": "2027 or later",
+   "window": "later"
   },
   {
    "id": "anduril",
-   "name": "Anduril",
-   "ticker": "",
-   "exchange": "Not announced",
-   "sector": "Defence tech",
    "country": "US",
-   "region": "us",
-   "stage": "watch",
-   "window": "later",
-   "when": "2027 or later",
-   "valB": 61,
-   "valText": "~$61bn",
-   "raise": "Not disclosed",
-   "range": "Not set",
+   "exchange": "Not announced",
    "facts": [
     "No filing yet; raised a $5bn Series H in May 2026.",
     "Holds a $20bn US Army contract and targets $4.3bn of revenue in 2026."
    ],
+   "fin": {
+    "rev": "$4.3bn target (2026)"
+   },
+   "name": "Anduril",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "region": "us",
+   "sector": "Defence tech",
    "sources": [
     {
      "t": "Value Add VC — IPO pipeline 2026",
      "u": "https://valueaddvc.com/blog/ipo-pipeline-2026-every-company-expected-to-go-public-this-year-and-current-status"
     }
    ],
+   "stage": "watch",
+   "ticker": "",
    "updated": "2026-11-17",
-   "fin": {
-    "rev": "$4.3bn target (2026)"
-   }
+   "valB": 61,
+   "valText": "~$61bn",
+   "when": "2027 or later",
+   "window": "later"
   },
   {
    "id": "knds",
-   "name": "KNDS",
-   "ticker": "",
-   "exchange": "Frankfurt · Euronext Paris",
-   "sector": "Defence",
    "country": "Germany / France",
-   "region": "eu",
-   "stage": "paused",
-   "window": "paused",
-   "when": "Suspended 1 Jul 2026",
-   "valB": 27,
-   "valText": "~€25bn (indicative, reported)",
-   "raise": "Owners sought €12.5bn+",
-   "range": "Not set",
+   "exchange": "Frankfurt · Euronext Paris",
    "facts": [
     "Tank maker's dual listing was suspended on 1 Jul 2026; no prospectus has been published.",
     "The CEO has said a 2026 listing remains possible."
    ],
+   "name": "KNDS",
+   "raise": "Owners sought €12.5bn+",
+   "range": "Not set",
+   "region": "eu",
+   "sector": "Defence",
    "sources": [
     {
      "t": "Admirals — upcoming IPOs calendar",
@@ -440,83 +541,83 @@
      "u": "https://www.home.saxo/content/articles/equities/iposeu-27012026"
     }
    ],
-   "updated": "2026-11-17"
+   "stage": "paused",
+   "ticker": "",
+   "updated": "2026-11-17",
+   "valB": 27,
+   "valText": "~€25bn (indicative, reported)",
+   "when": "Suspended 1 Jul 2026",
+   "window": "paused"
   },
   {
    "id": "perplexity",
-   "name": "Perplexity",
-   "ticker": "",
-   "exchange": "Not announced",
-   "sector": "AI search",
    "country": "US",
-   "region": "us",
-   "stage": "watch",
-   "window": "later",
-   "when": "2027–2028 (CEO)",
-   "valB": 20,
-   "valText": "$20bn+",
-   "raise": "Not disclosed",
-   "range": "Not set",
+   "exchange": "Not announced",
    "facts": [
     "No filing; the CEO has pointed to 2027–2028.",
     "About $500m in annual recurring revenue; backers include IVP, NEA and Nvidia."
    ],
+   "fin": {
+    "rev": "~$500m ARR"
+   },
+   "name": "Perplexity",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "region": "us",
+   "sector": "AI search",
    "sources": [
     {
      "t": "Value Add VC — IPO pipeline 2026",
      "u": "https://valueaddvc.com/blog/ipo-pipeline-2026-every-company-expected-to-go-public-this-year-and-current-status"
     }
    ],
+   "stage": "watch",
+   "ticker": "",
    "updated": "2026-11-17",
-   "fin": {
-    "rev": "~$500m ARR"
-   }
+   "valB": 20,
+   "valText": "$20bn+",
+   "when": "2027–2028 (CEO)",
+   "window": "later"
   },
   {
    "id": "lambda",
-   "name": "Lambda",
-   "ticker": "",
-   "exchange": "Not announced",
-   "sector": "AI cloud",
    "country": "US",
-   "region": "us",
-   "stage": "watch",
-   "window": "2027",
-   "when": "2027 (pushed from 2026)",
-   "valB": 14.5,
-   "valText": "~$14.5bn pre-money",
-   "raise": "Not disclosed",
-   "range": "Not set",
+   "exchange": "Not announced",
    "facts": [
     "Nvidia-backed GPU cloud; IPO target moved from 2026 to 2027.",
     "Reported to be raising up to $4bn, led by Blackstone and Coatue."
    ],
+   "name": "Lambda",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "region": "us",
+   "sector": "AI cloud",
    "sources": [
     {
      "t": "Value Add VC — IPO pipeline 2026",
      "u": "https://valueaddvc.com/blog/ipo-pipeline-2026-every-company-expected-to-go-public-this-year-and-current-status"
     }
    ],
-   "updated": "2026-11-17"
+   "stage": "watch",
+   "ticker": "",
+   "updated": "2026-11-17",
+   "valB": 14.5,
+   "valText": "~$14.5bn pre-money",
+   "when": "2027 (pushed from 2026)",
+   "window": "2027"
   },
   {
    "id": "monzo",
-   "name": "Monzo",
-   "ticker": "",
-   "exchange": "Not decided",
-   "sector": "Fintech / neobank",
    "country": "UK",
-   "region": "eu",
-   "stage": "watch",
-   "window": "later",
-   "when": "Not set",
-   "valB": 8.5,
-   "valText": "£6bn–£7bn",
-   "raise": "Not disclosed",
-   "range": "Not set",
+   "exchange": "Not decided",
    "facts": [
     "No timing or venue set; part of the pipeline that has mostly slipped to 2027."
    ],
+   "name": "Monzo",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "region": "eu",
+   "sector": "Fintech / neobank",
    "sources": [
     {
      "t": "Admirals — upcoming IPOs calendar",
@@ -527,62 +628,121 @@
      "u": "https://dealroom.net/blog/upcoming-recent-ipos"
     }
    ],
-   "updated": "2026-11-17"
+   "stage": "watch",
+   "ticker": "",
+   "updated": "2026-11-17",
+   "valB": 8.5,
+   "valText": "£6bn–£7bn",
+   "when": "Not set",
+   "window": "later"
   },
   {
    "id": "plaid",
-   "name": "Plaid",
-   "ticker": "",
-   "exchange": "Not announced",
-   "sector": "Fintech infrastructure",
    "country": "US",
-   "region": "us",
-   "stage": "watch",
-   "window": "later",
-   "when": "Not set",
-   "valB": 8,
-   "valText": "$8bn",
-   "raise": "Not disclosed",
-   "range": "Not set",
+   "exchange": "Not announced",
    "facts": [
     "Exploring an IPO; valued at $8bn in February 2026.",
     "Revenue grew 25% in 2025; more than 150m connected consumers."
    ],
+   "fin": {
+    "growth": "+25% (2025)"
+   },
+   "name": "Plaid",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "region": "us",
+   "sector": "Fintech infrastructure",
    "sources": [
     {
      "t": "Value Add VC — IPO pipeline 2026",
      "u": "https://valueaddvc.com/blog/ipo-pipeline-2026-every-company-expected-to-go-public-this-year-and-current-status"
     }
    ],
+   "stage": "watch",
+   "ticker": "",
    "updated": "2026-11-17",
-   "fin": {
-    "growth": "+25% (2025)"
-   }
+   "valB": 8,
+   "valText": "$8bn",
+   "when": "Not set",
+   "window": "later"
   },
   {
    "id": "spacex",
-   "name": "SpaceX",
-   "ticker": "SPCX",
-   "exchange": "Nasdaq",
-   "sector": "Space / satellites",
+   "asOf": "Close 27 Nov 2026 (early close)",
+   "chg": -1,
    "country": "US",
-   "region": "us",
-   "stage": "listed",
-   "date": "2026-06-12",
    "cur": "$",
+   "date": "2026-06-12",
+   "day1Num": 160.95,
+   "exchange": "Nasdaq",
+   "facts": [
+    "Listed 12 Jun 2026, raising about $86bn including the over-allotment, the largest IPO on record at the time.",
+    "Closed day one at $160.95 (+19.2%) and peaked at $225.64 days later. On 24 Nov the shares fell 5.7% to $125.81 after reports that SpaceX and Tesla set up board committees and hired banks to study an all-stock merger; on 25 Nov they hit a low of $112.93 before closing up 1.3% at $127.44, about 6% below the $135 IPO price. No deal or terms have been announced, and some investors warn that an all-stock deal would mean issuing many new shares. On 27 Nov they rose 4.8% to $133.59, about 1% below the IPO price, after Elon Musk pledged SpaceX shares for US children holding 'Trump Accounts'.",
+    "The remaining 180-day lock-up ends 8 Dec 2026.",
+    "Sold $32bn of chip-backed bonds on 19 Nov, the largest piece yielding about 8.26%; borrowing costs at that level and local pushback on planned data centres in Arizona and Texas are risks. The FCC has approved its plan for up to 1 million 'Starmind' data-centre satellites, with deployment to begin by November 2033."
+   ],
    "ipoNum": 135,
    "ipoPrice": "$135.00",
-   "lastNum": 137.3,
-   "last": "≈$137.30",
-   "chg": 1.7,
-   "asOf": "Close 16 Nov 2026",
+   "last": "$133.59",
+   "lastNum": 133.59,
+   "lockNote": "Up to 797.6m shares",
+   "lockupDate": "2026-12-08",
+   "name": "SpaceX",
    "raise": "~$86bn",
-   "facts": [
-    "Listed 12 Jun 2026; the largest IPO on record at about $86bn including the over-allotment.",
-    "Closed day one at $160.95 (+19.2%), peaked at $225.64 days later, then fell back to near the IPO price.",
-    "The remaining 180-day lock-up ends 8 Dec 2026."
-   ],
+   "region": "us",
+   "sector": "Space / satellites",
+   "sheet": {
+    "lockup": "180-day lock-up ends 8 Dec 2026 (up to 797.6m shares); Elon Musk's shares stay locked to 12 Jun 2027"
+   },
    "sources": [
+    {
+     "t": "Motley Fool — SPCX at $133.59 on 27 Nov",
+     "u": "https://www.fool.com/investing/2026/11/27/why-shares-in-spacex-popped-higher-today/"
+    },
+    {
+     "t": "Yahoo Finance — Musk pledges share giveaway for children",
+     "u": "https://sg.finance.yahoo.com/news/spacex-stock-rises-after-musk-pledges-annual-share-giveaway-for-kids-140708762.html"
+    },
+    {
+     "t": "TradingView — key facts: Tesla talks, Q3 revenue, FCC approval",
+     "u": "https://www.tradingview.com/news/tradingview:5322fd6b87f35:0-key-facts-tesla-merger-talks-revenue-161-fcc-clears-1m-satellites/"
+    },
+    {
+     "t": "Yahoo Finance — Tesla and SpaceX fall on merger concerns",
+     "u": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-stocks-sink-as-merger-concerns-mount-154159372.html"
+    },
+    {
+     "t": "Stock Analysis — SPCX price history, close 25 Nov",
+     "u": "https://stockanalysis.com/stocks/spcx/history/"
+    },
+    {
+     "t": "Gotrade — SPCX close 24 Nov, Tesla merger reports",
+     "u": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-november-25-2026/"
+    },
+    {
+     "t": "Stock Analysis — SPCX close 20 Nov",
+     "u": "https://stockanalysis.com/stocks/spcx/"
+    },
+    {
+     "t": "TipRanks — data-centre pushback in Arizona and Texas",
+     "u": "https://www.tipranks.com/news/why-spacex-stock-spcx-is-falling-today-november-20-2026"
+    },
+    {
+     "t": "INDmoney — SPCX near the 20 Nov close",
+     "u": "https://www.indmoney.com/us-stocks/space-exploration-technologies-corp-share-price-spcx"
+    },
+    {
+     "t": "Motley Fool — $32bn chip bond sale",
+     "u": "https://www.fool.com/investing/2026/11/20/spacex-just-raised-32-billion-for-ai-chips-lenders-want-elon-musk-to-keep-them-on-earth/"
+    },
+    {
+     "t": "KuCoin News — SPCX falls about 4% on 19 Nov",
+     "u": "https://www.kucoin.com/news/flash/spacex-stock-drops-4-amid-anthropic-s-record-ipo-fails-to-sustain-ai-rally"
+    },
+    {
+     "t": "Gotrade — SPCX close 18 Nov",
+     "u": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-november-19-2026/"
+    },
     {
      "t": "Admirals — upcoming IPOs calendar",
      "u": "https://admiralmarkets.com/education/articles/general-trading/upcoming-ipos-2026-calendar"
@@ -596,36 +756,37 @@
      "u": "https://pro.stockalarm.io/blog/spacex-ipo-lockup-financials"
     }
    ],
-   "updated": "2026-11-17",
-   "day1Num": 160.95,
-   "lockupDate": "2026-12-08",
-   "lockNote": "Up to 797.6m shares",
-   "sheet": {
-    "lockup": "180-day lock-up ends 8 Dec 2026 (up to 797.6m shares); Elon Musk's shares stay locked to 12 Jun 2027"
-   }
+   "stage": "listed",
+   "ticker": "SPCX",
+   "updated": "2026-11-28"
   },
   {
    "id": "skhynix",
-   "name": "SK hynix (ADS)",
-   "ticker": "SKHY",
-   "exchange": "Nasdaq",
-   "sector": "Memory chips",
+   "asOf": "Close 27 Nov 2026 (early close)",
+   "chg": -19.8,
    "country": "South Korea",
-   "region": "other",
-   "stage": "listed",
-   "date": "2026-07-10",
    "cur": "$",
+   "date": "2026-07-10",
+   "day1Num": 168.01,
+   "exchange": "Nasdaq",
+   "facts": [
+    "Listed 10 Jul 2026; the largest US IPO by a foreign company.",
+    "The ADS closed at $119.50 on 27 Nov (+7.5% on the day), about 20% below the $149 IPO price, after sharp swings: it fell to $103.57 on 20 Nov and dropped about 10% again on 25 Nov.",
+    "Risks: US law firms have announced investor claims over the July IPO disclosures, and memory-chip shares have been volatile in the AI sell-off."
+   ],
    "ipoNum": 149,
    "ipoPrice": "$149.00",
-   "lastNum": 122.18,
-   "last": "$122.18",
-   "chg": -18,
-   "asOf": "Stock Analysis, mid-Nov 2026",
+   "last": "$119.50",
+   "lastNum": 119.5,
+   "name": "SK hynix (ADS)",
    "raise": "$26.51bn",
-   "facts": [
-    "Listed 10 Jul 2026; the largest US IPO by a foreign company."
-   ],
+   "region": "other",
+   "sector": "Memory chips",
    "sources": [
+    {
+     "t": "Stock Analysis — SKHY close 27 Nov",
+     "u": "https://stockanalysis.com/stocks/skhy/"
+    },
     {
      "t": "Stock Analysis — all 2026 IPOs",
      "u": "https://stockanalysis.com/ipos/2026/"
@@ -635,32 +796,45 @@
      "u": "https://www.iposcoop.com/current-year-pricings/"
     }
    ],
-   "updated": "2026-11-17",
-   "day1Num": 168.01
+   "stage": "listed",
+   "ticker": "SKHY",
+   "updated": "2026-11-30"
   },
   {
    "id": "cerebras",
-   "name": "Cerebras Systems",
-   "ticker": "CBRS",
-   "exchange": "Nasdaq",
-   "sector": "AI chips",
+   "asOf": "Close 20 Nov 2026",
+   "chg": -55.3,
    "country": "US",
-   "region": "us",
-   "stage": "listed",
-   "date": "2026-05-14",
    "cur": "$",
-   "ipoNum": 185,
-   "ipoPrice": "$185.00",
-   "lastNum": 100.99,
-   "last": "$100.99",
-   "chg": -45.4,
-   "asOf": "Stock Analysis, mid-Nov 2026",
-   "raise": "$5.55bn",
+   "date": "2026-05-14",
+   "day1Num": 311.07,
+   "exchange": "Nasdaq",
    "facts": [
     "Closed its first day at $311.07 (+68%), then fell well below the $185 IPO price.",
-    "Closed at $97.75 on 12 Nov before rebounding after third-quarter results; Q3 core revenue rose 70% to $230.9m."
+    "Closed at $97.75 on 12 Nov before rebounding after third-quarter results; Q3 core revenue rose 70% to $230.9m.",
+    "Closed at $82.67 on 20 Nov (−4.9% on the day), about 55% below the IPO price, during a broad sell-off in AI and chip shares."
    ],
+   "fin": {
+    "growth": "+76%",
+    "rev": "$510m (2025)"
+   },
+   "ipoNum": 185,
+   "ipoPrice": "$185.00",
+   "last": "$82.67",
+   "lastNum": 82.67,
+   "name": "Cerebras Systems",
+   "raise": "$5.55bn",
+   "region": "us",
+   "sector": "AI chips",
    "sources": [
+    {
+     "t": "Stock Analysis — CBRS close 20 Nov",
+     "u": "https://stockanalysis.com/stocks/cbrs/"
+    },
+    {
+     "t": "Global Banking & Finance — CBRS on 20 Nov",
+     "u": "https://www.globalbankingandfinance.com/cerebras-systems-inc-class-a-common-stock-cbrs-falls-2026-11-20/"
+    },
     {
      "t": "EBC — why Cerebras fell below its IPO price",
      "u": "https://www.ebc.com/forex/cerebras-stock-below-ipo-price"
@@ -670,34 +844,30 @@
      "u": "https://stockanalysis.com/ipos/2026/"
     }
    ],
-   "updated": "2026-11-17",
-   "day1Num": 311.07,
-   "fin": {
-    "rev": "$510m (2025)",
-    "growth": "+76%"
-   }
+   "stage": "listed",
+   "ticker": "CBRS",
+   "updated": "2026-11-22"
   },
   {
    "id": "jerseymikes",
-   "name": "Jersey Mike's Subs",
-   "ticker": "JMKE",
-   "exchange": "NYSE",
-   "sector": "Restaurants",
-   "country": "US",
-   "region": "us",
-   "stage": "listed",
-   "date": "2026-07-30",
-   "cur": "$",
-   "ipoNum": 23,
-   "ipoPrice": "$23.00",
-   "lastNum": 19.21,
-   "last": "$19.21",
-   "chg": -16.5,
    "asOf": "Stock Analysis, mid-Nov 2026",
-   "raise": "~$1.0bn",
+   "chg": -16.5,
+   "country": "US",
+   "cur": "$",
+   "date": "2026-07-30",
+   "day1Num": 21.63,
+   "exchange": "NYSE",
    "facts": [
     "Listed 30 Jul 2026."
    ],
+   "ipoNum": 23,
+   "ipoPrice": "$23.00",
+   "last": "$19.21",
+   "lastNum": 19.21,
+   "name": "Jersey Mike's Subs",
+   "raise": "~$1.0bn",
+   "region": "us",
+   "sector": "Restaurants",
    "sources": [
     {
      "t": "Stock Analysis — all 2026 IPOs",
@@ -708,61 +878,70 @@
      "u": "https://www.iposcoop.com/current-year-pricings/"
     }
    ],
-   "updated": "2026-11-17",
-   "day1Num": 21.63
+   "stage": "listed",
+   "ticker": "JMKE",
+   "updated": "2026-11-17"
   },
   {
    "id": "forgent",
-   "name": "Forgent Power Solutions",
-   "ticker": "FPS",
-   "exchange": "NYSE",
-   "sector": "Power equipment",
+   "asOf": "Close 9 Nov 2026",
+   "chg": -16.3,
    "country": "US",
-   "region": "us",
-   "stage": "listed",
-   "date": "2026-02-05",
    "cur": "$",
-   "ipoNum": 27,
-   "ipoPrice": "$27.00",
-   "lastNum": 25.81,
-   "last": "$25.81",
-   "chg": -4.4,
-   "asOf": "Close 30 Oct 2026",
-   "raise": "$1bn+",
+   "date": "2026-02-05",
+   "exchange": "NYSE",
    "facts": [
     "Listed 5 Feb 2026."
    ],
+   "ipoNum": 27,
+   "ipoPrice": "$27.00",
+   "last": "$22.60",
+   "lastNum": 22.6,
+   "name": "Forgent Power Solutions",
+   "raise": "$1bn+",
+   "region": "us",
+   "sector": "Power equipment",
    "sources": [
+    {
+     "t": "Stock Analysis — FPS price history",
+     "u": "https://stockanalysis.com/stocks/fps/history/"
+    },
     {
      "t": "Admirals — upcoming IPOs calendar",
      "u": "https://admiralmarkets.com/education/articles/general-trading/upcoming-ipos-2026-calendar"
     }
    ],
-   "updated": "2026-11-17"
+   "stage": "listed",
+   "ticker": "FPS",
+   "updated": "2026-11-20"
   },
   {
    "id": "csg",
-   "name": "CSG (Czechoslovak Group)",
-   "ticker": "CSG",
-   "exchange": "Euronext Amsterdam",
-   "sector": "Defence",
+   "asOf": "Close 24 Nov 2026 (MarketScreener)",
+   "chg": -64.4,
    "country": "Czech Republic",
-   "region": "eu",
-   "stage": "listed",
-   "date": "2026-01-23",
    "cur": "€",
-   "ipoNum": 25,
-   "ipoPrice": "€25.00",
-   "lastNum": 10.74,
-   "last": "€10.74",
-   "chg": -57,
-   "asOf": "11 Nov 2026",
-   "raise": "€3.8bn",
+   "date": "2026-01-23",
+   "day1Num": 32.85,
+   "exchange": "Euronext Amsterdam",
    "facts": [
     "The largest defence IPO on record, listed in Amsterdam at a €25bn valuation; closed day one at €32.85 (+31.4%).",
-    "Shares fell about 20% on 11 Nov after the company cut its full-year margin forecast, touching a low of €10.35."
+    "Shares fell about 20% on 11 Nov after the company cut its full-year margin forecast, touching a low of €10.35.",
+    "The slide continued: the shares ended 24 Nov at about €8.90, roughly 64% below the €25 IPO price, after swinging between −9% and +11% in single sessions that week."
    ],
+   "ipoNum": 25,
+   "ipoPrice": "€25.00",
+   "last": "€8.90",
+   "lastNum": 8.9,
+   "name": "CSG (Czechoslovak Group)",
+   "raise": "€3.8bn",
+   "region": "eu",
+   "sector": "Defence",
    "sources": [
+    {
+     "t": "MarketScreener — CSG N.V. quotes",
+     "u": "https://www.marketscreener.com/quote/stock/CSG-N-V-202536432/quotes/"
+    },
     {
      "t": "Euronext — CSG lists on Euronext",
      "u": "https://www.euronext.com/en/about/media/euronext-press-releases/czechoslovak-group-lists-euronext-0"
@@ -776,78 +955,1173 @@
      "u": "https://www.expats.cz/czech-news/article/csg-shares-plunge-more-than-20-percent-as-czech-arms-giant-cuts-margin-outlook"
     }
    ],
-   "updated": "2026-11-17",
-   "day1Num": 32.85
+   "stage": "listed",
+   "ticker": "CSG",
+   "updated": "2026-11-27"
   },
   {
    "id": "jio",
-   "name": "Jio Platforms",
-   "ticker": "",
-   "exchange": "NSE · BSE",
-   "sector": "Telecom / digital",
+   "asOf": "Close 27 Nov 2026",
+   "chg": 22.6,
    "country": "India",
-   "region": "other",
-   "stage": "listed",
-   "date": "2026-10-28",
    "cur": "₹",
+   "date": "2026-10-28",
+   "exchange": "NSE · BSE",
+   "facts": [
+    "Listed on NSE and BSE on 28 Oct 2026 at an IPO price of ₹1,119, raising ₹30,213 crore.",
+    "Closed at ₹1,371.40 on 27 Nov 2026, about 23% above the IPO price; only price data has been checked for this entry."
+   ],
    "ipoNum": 1119,
    "ipoPrice": "₹1,119",
-   "lastNum": 1358,
-   "last": "₹1,358",
-   "chg": 21.4,
-   "asOf": "Listing price, 28 Oct 2026",
+   "last": "₹1,371.40",
+   "lastNum": 1371.4,
+   "name": "Jio Platforms",
    "raise": "₹30,213 crore",
-   "facts": [
-    "Only the listing-day result is on file; the current price has not been checked yet."
-   ],
+   "region": "other",
+   "sector": "Telecom / digital",
    "sources": [
+    {
+     "t": "Choice India — Jio Platforms price history",
+     "u": "https://choiceindia.com/stocks/jio-platforms-ltd-share-price-history"
+    },
+    {
+     "t": "Business Standard — Jio Platforms share price",
+     "u": "https://www.business-standard.com/markets/jio-platforms-ltd-share-price-78953.html"
+    },
     {
      "t": "Admirals — upcoming IPOs calendar",
      "u": "https://admiralmarkets.com/education/articles/general-trading/upcoming-ipos-2026-calendar"
     }
    ],
-   "updated": "2026-11-17"
+   "stage": "listed",
+   "ticker": "",
+   "updated": "2026-11-28"
   },
   {
    "id": "shein",
-   "name": "SHEIN",
-   "ticker": "",
-   "exchange": "Hong Kong",
-   "sector": "Fast fashion",
+   "asOf": "Close 30 Nov 2026",
+   "chg": -28.9,
    "country": "Singapore / China",
-   "region": "other",
-   "stage": "listed",
-   "date": "2026-09-01",
    "cur": "HK$",
-   "ipoNum": 48.56,
-   "ipoPrice": "HK$48.56",
-   "lastNum": 48.5,
-   "last": "HK$48.50",
-   "chg": -0.1,
-   "asOf": "First trading day, 1 Sep 2026",
-   "raise": "~$1.74bn",
+   "date": "2026-09-01",
+   "day1Num": 48.5,
+   "exchange": "Hong Kong",
    "facts": [
     "Listed in Hong Kong after earlier UK and US attempts were dropped.",
-    "Only the first-day result is on file; the current price has not been checked yet."
+    "Closed at HK$34.52 on 30 Nov 2026, about 29% below the HK$48.56 IPO price; it hit a record low after its first results as a listed company missed on profit."
    ],
+   "ipoNum": 48.56,
+   "ipoPrice": "HK$48.56",
+   "last": "HK$34.52",
+   "lastNum": 34.52,
+   "name": "SHEIN",
+   "raise": "~$1.74bn",
+   "region": "other",
+   "sector": "Fast fashion",
    "sources": [
+    {
+     "t": "Longbridge — 625.HK quote",
+     "u": "https://longbridge.com/en/quote/625.HK"
+    },
+    {
+     "t": "SCMP — record low after first results",
+     "u": "https://scmp.com/tech/article/3369136/shein-drops-14-record-low-after-profit-misses-first-results-hong-kong-ipo"
+    },
     {
      "t": "Admirals — upcoming IPOs calendar",
      "u": "https://admiralmarkets.com/education/articles/general-trading/upcoming-ipos-2026-calendar"
     }
    ],
-   "updated": "2026-11-17",
-   "day1Num": 48.5
+   "stage": "listed",
+   "ticker": "",
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "basf-agri",
+   "country": "Germany",
+   "exchange": "Frankfurt",
+   "facts": [
+    "BASF is preparing to list its agriculture unit in Frankfurt in 2027 and is expected to keep a majority stake.",
+    "The unit aims to be ready for a listing by mid-2027; no decision on timing or execution has been taken.",
+    "The segment had about €9.6bn of sales and €1.9bn of operating EBITDA in 2025; the valuation figure is a press estimate, not a company number."
+   ],
+   "fin": {
+    "rev": "~€9.6bn (2025)"
+   },
+   "name": "BASF Agricultural Solutions",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "region": "eu",
+   "sector": "Crop protection & seeds",
+   "sheet": {
+    "underwriters": "Citi, Deutsche Bank, Goldman Sachs, J.P. Morgan (global coordinators)"
+   },
+   "sources": [
+    {
+     "t": "BASF — banks mandated for planned IPO",
+     "u": "https://www.basf.com/global/en/media/news-releases/2026/09/p-26-155.html"
+    },
+    {
+     "t": "Börsen-Zeitung — BASF pushes ahead with IPO",
+     "u": "https://www.boersen-zeitung.de/unternehmen-branchen/basf-treibt-ipo-der-agrarsparte-voran"
+    },
+    {
+     "t": "IPOX — IPO news",
+     "u": "https://www.ipox.com/news?type=ipo"
+    }
+   ],
+   "stage": "prep",
+   "ticker": "",
+   "updated": "2026-11-25",
+   "valB": 20,
+   "valText": "Over €20bn (press estimate)",
+   "when": "Aims to be ready by mid-2027",
+   "window": "2027"
+  },
+  {
+   "id": "metka",
+   "asOf": "Close 27 Nov 2026",
+   "chg": -3,
+   "country": "Greece",
+   "cur": "€",
+   "date": "2026-11-26",
+   "day1Num": 9.55,
+   "exchange": "Euronext Athens",
+   "facts": [
+    "Infrastructure and concessions arm of Metlen Energy & Metals; priced its IPO on 20 Nov 2026 at €10.00, the bottom of the €10.00–€11.50 range, raising €300m.",
+    "Began trading on Euronext Athens as METK on 26 Nov 2026 and closed its first day at €9.55, down 4.5% from the offer price, on volume of about 1.04 million shares, while the Athens general index rose about 1%. On its second day, 27 Nov, it closed at €9.70, up 1.6% but still 3% below the offer price.",
+    "30 million shares were sold (25 million new, 5 million from Metlen); demand was about €533m, 1.78 times the offer. Metlen keeps a majority stake of roughly three quarters.",
+    "Revenue was €869m in the 12 months to June 2026 and the backlog about €2.1bn. Risks: a weak debut after pricing at the low end, a controlling shareholder, and reliance on long-dated public infrastructure projects."
+   ],
+   "fin": {
+    "growth": "€689m in 2025 vs €364m in 2024",
+    "net": "Not reported",
+    "rev": "€869m (12 months to Jun 2026)"
+   },
+   "ipoNum": 10,
+   "ipoPrice": "€10.00",
+   "last": "€9.70",
+   "lastNum": 9.7,
+   "name": "METKA",
+   "priceDate": "2026-11-20",
+   "raise": "€300m: €250m new shares plus €50m sold by Metlen",
+   "range": "Priced at €10.00 (range was €10.00–€11.50)",
+   "region": "eu",
+   "sector": "Infrastructure construction",
+   "sheet": {
+    "holders": "Metlen Energy & Metals keeps about 76%–78%, or about 72%–74% if the extra shares are sold (Dnews)",
+    "offer": "25m new shares plus 5m existing shares at €10.00; 20m went to the Greek public offer (about 11.65m of them to retail investors) and 10m to international institutions",
+    "proceeds": "Up to €84m for existing public-private partnerships and concessions through 2029; about €166m for new infrastructure investments in 2027–2030",
+    "revenue": [
+     {
+      "p": "REVENUE, FY2024",
+      "v": "€364m"
+     },
+     {
+      "p": "REVENUE, FY2025",
+      "v": "€689m"
+     },
+     {
+      "p": "REVENUE, 12 MONTHS TO JUN 2026",
+      "v": "€869m"
+     },
+     {
+      "p": "BACKLOG, 30 JUN 2026",
+      "v": "About €2.1bn"
+     }
+    ],
+    "risks": [
+     "Priced at the bottom of its range during a broad market sell-off.",
+     "Metlen remains the controlling shareholder, which limits outside shareholders' say.",
+     "Growth depends on winning and delivering long-dated public infrastructure and concession projects."
+    ],
+    "underwriters": "Morgan Stanley, BNP Paribas and Citigroup (joint global coordinators)"
+   },
+   "sources": [
+    {
+     "t": "Investing.com — METKA close 27 Nov",
+     "u": "https://www.investing.com/equities/metka-of-companies"
+    },
+    {
+     "t": "Sofokleous10 — Athens market close 26 Nov, METKA first day",
+     "u": "https://sofokleous10.gr/2026/11/26/chrimatistirio-athinon-antidrasi-sell-off-metka-26-noemvriou-2026/"
+    },
+    {
+     "t": "BankingNews — METKA rings the opening bell",
+     "u": "https://www.bankingnews.gr/epixeiriseis/articles/913436/metka-group-rings-the-opening-bell-on-euronext-athens-mytilineos-we-welcome-our-new-shareholders"
+    },
+    {
+     "t": "OT.gr — demand and allocation of the shares",
+     "u": "https://www.ot.gr/2026/11/25/epixeiriseis/metka-premiera-stin-euronext-athens-me-apotimisi-125-dis-eyro-pos-katanemithikan-oi-metoxes"
+    },
+    {
+     "t": "Metlen RNS — Outcome of IPO and commencement of trading",
+     "u": "https://www.ticker.app/lse/MTLN/rns/2026-11-25/METKA-Outcome-of-IPO-and-Commencement-of-Trading/7111E"
+    },
+    {
+     "t": "Metlen RNS — Pricing of the IPO of METKA",
+     "u": "https://www.investegate.co.uk/announcement/rns/metlen-energy-metals-plc--mtln/pricing-of-the-ipo-of-metka/9887297"
+    },
+    {
+     "t": "Dnews — Metlen takes METKA public",
+     "u": "https://www.dnews.gr/eidhseis/news-in-english/623209/metlen-takes-metka-public-in-bid-to-finance-next-phase-of-growth"
+    },
+    {
+     "t": "IPOX — METKA IPO calendar entry",
+     "u": "https://www.ipox.com/ipo-calendar/metka-group-of-companies"
+    }
+   ],
+   "stage": "listed",
+   "ticker": "METK",
+   "updated": "2026-11-28",
+   "valB": 1.3,
+   "valText": "About €1.25bn at the €10.00 offer price; roughly €1.19bn at the first-day close"
+  },
+  {
+   "id": "lian-group",
+   "country": "Luxembourg",
+   "exchange": "London Stock Exchange",
+   "facts": [
+    "Builds and owns infrastructure platforms, including AI computing and data-centre projects.",
+    "Has chosen London over Amsterdam for a planned IPO of about $500m, tentatively in the first half of 2027, according to co-founder Fiorenzo Manganiello as reported by Bloomberg.",
+    "BNP Paribas, Berenberg, Investec and Société Générale are working on the deal. Risks: the size, timetable and listing approval are not final, and no valuation or financial figures have been published."
+   ],
+   "fin": {
+    "rev": "Not disclosed"
+   },
+   "name": "LIAN Group",
+   "raise": "About $500m (reported)",
+   "range": "Not set",
+   "region": "eu",
+   "sector": "AI data-centre infrastructure",
+   "sources": [
+    {
+     "t": "Data Phoenix — LIAN Group picks London (citing Bloomberg)",
+     "u": "https://dataphoenix.info/news/lian-group-london-ipo"
+    }
+   ],
+   "stage": "prep",
+   "ticker": "",
+   "updated": "2026-11-28",
+   "valB": 0,
+   "valText": "Not disclosed",
+   "when": "Tentatively first half of 2027 (Bloomberg, reported)",
+   "window": "2027"
+  },
+  {
+   "id": "tommy",
+   "country": "Croatia",
+   "exchange": "Zagreb Stock Exchange",
+   "facts": [
+    "Croatian supermarket chain offering up to 2.15m ordinary shares, roughly a quarter of the company, in a public offer on the Zagreb Stock Exchange that runs from 23 Nov to 4 Dec 2026.",
+    "All 8,544,330 shares are to be listed on the exchange's regulated market; the regulator HANFA approved the prospectus on 9 Nov 2026.",
+    "The company says the money is for new stores, acquisitions in Croatia and the wider region, and more production capacity. Risks: the offer price and first trading day were not found in the sources checked, staff costs are rising (up 8.8% in the first eight months of 2026), and the Zagreb market is small, which can limit trading."
+   ],
+   "fin": {
+    "growth": "+9.5% (first 8 months of 2026)",
+    "net": "€38.6m (12 months to Aug 2026)",
+    "rev": "€807.1m (12 months to Aug 2026, group, as reported)"
+   },
+   "name": "Tommy",
+   "raise": "€180m–€200m (company target)",
+   "range": "Not set",
+   "region": "eu",
+   "sector": "Grocery retail",
+   "sources": [
+    {
+     "t": "Zagreb Stock Exchange — Tommy public offer notice",
+     "u": "https://zse.hr/en/ipo-spo-news/635"
+    },
+    {
+     "t": "Novi list — Tommy confirms intention to list (sponsored section)",
+     "u": "https://www.novilist.hr/?p=1781172"
+    },
+    {
+     "t": "Biznis.rs — up to 2.15m shares on offer",
+     "u": "https://biznis.rs/novac/berza/kompanija-tommy-pred-izlaskom-na-zagrebacku-berzu/"
+    }
+   ],
+   "stage": "pricing",
+   "ticker": "",
+   "updated": "2026-11-29",
+   "valB": 0,
+   "valText": "Not disclosed",
+   "when": "Public offer runs 23 Nov–4 Dec 2026; first trading day not yet announced",
+   "window": "2026"
+  },
+  {
+   "id": "sb-energy",
+   "country": "US",
+   "exchange": "Nasdaq · Nasdaq Texas",
+   "facts": [
+    "SoftBank-backed developer of data-centre campuses and power assets; it filed a third amendment to its S-1 on 19 Nov 2026 to list on Nasdaq as SBE.",
+    "Share count and price range are still blank. Nvidia has committed $1.5bn in a private placement at the IPO price, on top of a $1.5bn prepaid forward.",
+    "Nine-month 2026 revenue was $177.1m with a net loss of $1.91bn, most of it non-cash charges on warrants and share-based pay.",
+    "No data-centre capacity is operating yet; the roughly $439bn backlog is an estimate and leans on SoftBank and OpenAI as customers."
+   ],
+   "fin": {
+    "growth": "Not reported",
+    "net": "−$1.91bn (9 months 2026)",
+    "rev": "$177.1m (9 months 2026)"
+   },
+   "name": "SB Energy",
+   "raise": "Not set",
+   "range": "Not set",
+   "region": "us",
+   "sector": "AI data centres / power",
+   "sheet": {
+    "holders": "SoftBank Group is expected to keep control; OpenAI and Nvidia are also investors",
+    "offer": "Terms not set; 30-day option for the banks; up to 5% reserved for a directed share programme; $1.5bn Nvidia private placement alongside",
+    "revenue": [
+     {
+      "p": "REVENUE, 9 MONTHS 2026",
+      "v": "$177.1m"
+     },
+     {
+      "p": "NET RESULT, 9 MONTHS 2026",
+      "v": "−$1.91bn"
+     },
+     {
+      "p": "BACKLOG (COMPANY ESTIMATE)",
+      "v": "About $439bn"
+     }
+    ],
+    "risks": [
+     "No data-centre capacity is in operation; first revenue depends on construction, approvals and leases starting.",
+     "Backlog is an estimate and may not turn into revenue as projected.",
+     "Heavy reliance on SoftBank and OpenAI as customers.",
+     "Controlled by SoftBank, which limits outside shareholders' say."
+    ],
+    "underwriters": "J.P. Morgan, Goldman Sachs, Morgan Stanley, Citigroup, Mizuho and about 20 others"
+   },
+   "sources": [
+    {
+     "t": "Renaissance Capital — US IPO week ahead (27 Nov)",
+     "u": "https://www.renaissancecapital.com/IPO-Center/News/122887/us-ipo-week-ahead-ipo-market-kicks-off-final-stretch-of-2026-with-a-quiet"
+    },
+    {
+     "t": "SEC — SB Energy S-1/A No. 3",
+     "u": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm"
+    },
+    {
+     "t": "IPOScoop — recently filed",
+     "u": "https://www.iposcoop.com/ipos-recently-filed/"
+    },
+    {
+     "t": "IPOScoop — SB Energy files IPO plans",
+     "u": "https://www.iposcoop.com/the-ipo-buzz-softbank-backed-sb-energy-sbe-files-ipo-plans-for-huge-ipo/"
+    }
+   ],
+   "stage": "filed",
+   "ticker": "SBE",
+   "updated": "2026-11-28",
+   "valB": 0,
+   "valText": "Not disclosed",
+   "when": "No date set; recently updated its filing and may aim for a late-2026 listing (Renaissance Capital)",
+   "window": "2026"
+  },
+  {
+   "id": "core-specialty",
+   "country": "US",
+   "exchange": "NYSE",
+   "facts": [
+    "Cincinnati-based specialty insurer filed a public S-1 on 16 Nov 2026 to list on the NYSE as CORE.",
+    "Only existing shareholders are selling; the company itself receives no proceeds.",
+    "Gross premiums written were $4.02bn in the first nine months of 2026, with net income of $84.9m.",
+    "The filing flags a material weakness in internal controls, soft market pricing and reliance on three wholesale brokers for 39% of premiums."
+   ],
+   "fin": {
+    "growth": "Not reported",
+    "net": "$84.9m (9 months 2026)",
+    "rev": "$4.02bn gross premiums written (9 months 2026)"
+   },
+   "name": "Core Specialty Insurance",
+   "raise": "About $250m (Renaissance Capital estimate)",
+   "range": "Not set",
+   "region": "us",
+   "sector": "Specialty insurance",
+   "sheet": {
+    "holders": "Pre-IPO investors include Dragoneer, SkyKnight, Enstar, Aquiline, Delaney Group and management",
+    "lockup": "180 days for shares bought by directors and officers in the directed share programme; other terms not yet read",
+    "proceeds": "None to the company; selling shareholders receive all net proceeds",
+    "revenue": [
+     {
+      "p": "GROSS PREMIUMS WRITTEN, 2025",
+      "v": "$4.57bn"
+     },
+     {
+      "p": "GROSS PREMIUMS WRITTEN, 9 MONTHS 2026",
+      "v": "$4.02bn"
+     },
+     {
+      "p": "NET INCOME, 2025",
+      "v": "$118.9m"
+     },
+     {
+      "p": "NET INCOME, 9 MONTHS 2026",
+      "v": "$84.9m"
+     }
+    ],
+    "risks": [
+     "Catastrophe and severe-weather losses.",
+     "A material weakness in internal controls that still has to be fixed.",
+     "Three wholesale brokers brought in 39% of premiums in the first nine months of 2026.",
+     "Softening prices in the insurance market."
+    ],
+    "underwriters": "J.P. Morgan, Goldman Sachs, BMO Capital Markets"
+   },
+   "sources": [
+    {
+     "t": "Renaissance Capital — US IPO week ahead (27 Nov)",
+     "u": "https://www.renaissancecapital.com/IPO-Center/News/122887/us-ipo-week-ahead-ipo-market-kicks-off-final-stretch-of-2026-with-a-quiet"
+    },
+    {
+     "t": "Renaissance Capital — US IPO weekly recap (20 Nov)",
+     "u": "https://www.renaissancecapital.com/IPO-Center/News/122813/us-ipo-weekly-recap-anthropic-seesaws-in-record-debut"
+    },
+    {
+     "t": "Renaissance Capital — US IPO week ahead (20 Nov)",
+     "u": "https://www.renaissancecapital.com/IPO-Center/News/122810/us-ipo-week-ahead-ipo-calendar-takes-a-thanksgiving-break-after"
+    },
+    {
+     "t": "SEC — Core Specialty S-1",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001834261/000162828026074231/corespecialtyinsurancehold.htm"
+    },
+    {
+     "t": "IPOScoop — recently filed",
+     "u": "https://www.iposcoop.com/ipos-recently-filed/"
+    }
+   ],
+   "stage": "filed",
+   "ticker": "CORE",
+   "updated": "2026-11-28",
+   "valB": 0,
+   "valText": "Not disclosed",
+   "when": "No date set; eligible to launch, none scheduled for the week of 30 Nov (Renaissance Capital)",
+   "window": "2026"
+  },
+  {
+   "id": "american-barrick",
+   "country": "US",
+   "exchange": "NYSE",
+   "facts": [
+    "Barrick Mining filed an S-1 on 10 Nov 2026 to list its North American gold assets as a separate company on the NYSE.",
+    "The assets are a 61.5% interest in Nevada Gold Mines and a 60% interest in Pueblo Viejo in the Dominican Republic, both joint ventures with Newmont.",
+    "Share count and price range are not set. Net proceeds go to Barrick, not the new company, and the deal depends on market conditions and SEC review."
+   ],
+   "fin": {
+    "growth": "Not reported",
+    "net": "Not reported",
+    "rev": "$14.2bn (12 months to 30 Jun 2026)"
+   },
+   "name": "American Barrick Gold",
+   "raise": "Up to ~$6bn (Renaissance Capital estimate)",
+   "range": "Not set",
+   "region": "us",
+   "sector": "Gold mining",
+   "sheet": {
+    "holders": "Carved out of Barrick Mining; retained stake not yet stated",
+    "proceeds": "Net proceeds go to Barrick, which expects to return the money to its shareholders",
+    "revenue": [
+     {
+      "p": "REVENUE, 12 MONTHS TO JUN 2026",
+      "v": "$14.2bn"
+     },
+     {
+      "p": "2025 GOLD PRODUCTION (ATTRIBUTABLE)",
+      "v": "2.0m ounces"
+     }
+    ],
+    "risks": [
+     "Nevada Gold Mines produced 81% of 2025 attributable output, so results lean heavily on one joint venture.",
+     "Earnings move with the gold price.",
+     "Terms are not set and the offering depends on market conditions."
+    ],
+    "underwriters": "Goldman Sachs, BofA Securities, Citi, RBC Capital Markets"
+   },
+   "sources": [
+    {
+     "t": "Renaissance Capital — US IPO week ahead (27 Nov)",
+     "u": "https://www.renaissancecapital.com/IPO-Center/News/122887/us-ipo-week-ahead-ipo-market-kicks-off-final-stretch-of-2026-with-a-quiet"
+    },
+    {
+     "t": "Renaissance Capital — US IPO week ahead (20 Nov)",
+     "u": "https://www.renaissancecapital.com/IPO-Center/News/122810/us-ipo-week-ahead-ipo-calendar-takes-a-thanksgiving-break-after"
+    },
+    {
+     "t": "Renaissance Capital — American Barrick Gold files",
+     "u": "https://www.renaissancecapital.com/IPO-Center/News/122666/gold-mining-carve-out-american-barrick-gold-files-for-an-estimated-6"
+    },
+    {
+     "t": "BNN Bloomberg — Barrick files IPO for North American assets",
+     "u": "https://www.bnnbloomberg.ca/business/company-news/2026/11/11/barrick-mining-files-ipo-for-a-new-company-to-hold-its-north-american-gold-assets/"
+    }
+   ],
+   "stage": "filed",
+   "ticker": "ABGC",
+   "updated": "2026-11-28",
+   "valB": 0,
+   "valText": "Not disclosed",
+   "when": "No date set; eligible to launch, none scheduled for the week of 30 Nov (Renaissance Capital)",
+   "window": "2026"
   }
  ],
  "news": [
+  {
+   "id": "2026-11-30-shein-below-ipo",
+   "date": "2026-11-30",
+   "ipo": "shein",
+   "source": "Longbridge",
+   "summary": "SHEIN closed at HK$34.52 in Hong Kong on 30 Nov, against an IPO price of HK$48.56.",
+   "title": "SHEIN trades about 29% below its IPO price",
+   "url": "https://longbridge.com/en/quote/625.HK"
+  },
+  {
+   "id": "2026-11-28-sebi-pre-ipo-platform",
+   "date": "2026-11-28",
+   "ipo": "",
+   "source": "Bloomberg",
+   "summary": "Bloomberg reports that SEBI is considering a platform on exchanges for trading shares of companies before they list.",
+   "title": "India's regulator weighs an exchange platform for pre-IPO shares",
+   "url": "https://bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares"
+  },
+  {
+   "id": "2026-11-28-sebi-approvals",
+   "date": "2026-11-28",
+   "ipo": "",
+   "source": "Business Today",
+   "summary": "SEBI issued observations on several offerings, including a ₹3,000 crore sale by Svatantra Microfin and smaller deals from Nobel Hygiene and M P Steel.",
+   "title": "India: regulator clears a new batch of IPOs",
+   "url": "https://www.businesstoday.in/markets/ipo-corner/story/sebi-approves-8-ipo-svatantra-microfin-sterlite-electric-nobel-hygiene-mp-steel-4-others-get-nod-570048-2026-11-28"
+  },
+  {
+   "id": "2026-11-27-us-week-ahead-quiet",
+   "date": "2026-11-27",
+   "ipo": "",
+   "source": "Renaissance Capital",
+   "summary": "Renaissance Capital says Core Specialty and American Barrick Gold are eligible to launch, while TFP Group, Wella, SB Energy and Aggreko may aim for a late listing; five lock-ups expire in the week.",
+   "title": "No US IPOs scheduled for the first week of December",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122887/us-ipo-week-ahead-ipo-market-kicks-off-final-stretch-of-2026-with-a-quiet"
+  },
+  {
+   "id": "2026-11-27-us-holiday-recap",
+   "date": "2026-11-27",
+   "ipo": "",
+   "source": "Renaissance Capital",
+   "summary": "Renaissance Capital's weekly recap counts no IPO or SPAC pricings in the holiday week and six small new filings, with Anthropic's volatile trading the main event.",
+   "title": "No US IPOs priced in Thanksgiving week; six small companies filed",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News"
+  },
+  {
+   "id": "2026-11-27-spcx-share-gift",
+   "date": "2026-11-27",
+   "ipo": "spacex",
+   "source": "Motley Fool",
+   "summary": "SpaceX ended the short session at $133.59, just under its $135 IPO price, after Musk promised one share from the company and one from himself for children with active 'Trump Accounts'.",
+   "title": "SpaceX rises 4.8% after Musk pledges shares for US children",
+   "url": "https://www.fool.com/investing/2026/11/27/why-shares-in-spacex-popped-higher-today/"
+  },
+  {
+   "id": "2026-11-27-skhy-rebound",
+   "date": "2026-11-27",
+   "ipo": "skhynix",
+   "source": "Stock Analysis",
+   "summary": "Memory-chip shares recovered on 27 Nov as investors returned to AI-linked stocks, leaving the ADS about 20% below its $149 IPO price.",
+   "title": "SK hynix ADS rebounds 7.5% to $119.50",
+   "url": "https://stockanalysis.com/stocks/skhy/"
+  },
+  {
+   "id": "2026-11-27-metka-day-two",
+   "date": "2026-11-27",
+   "ipo": "metka",
+   "source": "Investing.com",
+   "summary": "The Athens newcomer gained 1.6% but remains 3% below its €10.00 offer price.",
+   "title": "METKA edges up to €9.70 on its second day",
+   "url": "https://www.investing.com/equities/metka-of-companies"
+  },
+  {
+   "id": "2026-11-27-mahanadi-lists",
+   "date": "2026-11-27",
+   "ipo": "",
+   "source": "Business Standard",
+   "summary": "The shares opened at ₹134 on NSE against a ₹136 offer price after a ₹8,981 crore sale that was 1.52 times subscribed, with weak retail demand.",
+   "title": "Coal India unit Mahanadi Coalfields lists just below its IPO price",
+   "url": "https://www.business-standard.com/markets/news/coal-india-unit-mahanadi-coalfields-share-price-lists-at-2-discount-to-ipo-price-126112700213_1.html"
+  },
+  {
+   "id": "2026-11-27-lian-london",
+   "date": "2026-11-27",
+   "ipo": "lian-group",
+   "source": "Data Phoenix",
+   "summary": "LIAN, which first leaned towards Amsterdam, plans a London listing tentatively in the first half of 2027 with four European banks on the deal, Bloomberg reported.",
+   "title": "AI infrastructure firm LIAN Group picks London for a $500m IPO",
+   "url": "https://dataphoenix.info/news/lian-group-london-ipo"
+  },
+  {
+   "id": "2026-11-27-ant-unlock-schedule",
+   "date": "2026-11-27",
+   "ipo": "anthropic",
+   "source": "The Motley Fool",
+   "summary": "The prospectus schedule releases about 303m locked-up shares on 15 Dec and the same again on 5 Jan, with larger tranches tied to earnings dates in 2027, The Motley Fool reports.",
+   "title": "Anthropic share releases start 15 Dec with about 303m shares",
+   "url": "https://www.fool.com/investing/2026/11/27/anthropic-s-lock-up-expirations-start-dec-15-here-s-what-investors-should-know-before-then/"
+  },
+  {
+   "id": "2026-11-27-ant-first-full-week",
+   "date": "2026-11-27",
+   "ipo": "anthropic",
+   "source": "Stocktwits",
+   "summary": "The shares gained roughly 2.5% over the holiday-shortened week, and the company could join the Nasdaq-100 later in December, Stocktwits reports.",
+   "title": "Anthropic ends its first full week about 11% above the IPO price",
+   "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-ends-first-full-week-of-trading-around-11-above-ipo-price-lockup-expiry-nasdaq-100-entry-loom/cNb6Tp0R9VW"
+  },
+  {
+   "id": "2026-11-27-ant-back-above-ipo",
+   "date": "2026-11-27",
+   "ipo": "anthropic",
+   "source": "Unite.AI",
+   "summary": "The shares rose from $82.79 to their highest close since the debut in a shortened post-Thanksgiving session as AI stocks rallied.",
+   "title": "Anthropic jumps 11% to $91.88, back above its IPO price",
+   "url": "https://www.unite.ai/anthropic-shares-close-above-ipo-price-after-two-sessions-below-it/"
+  },
+  {
+   "id": "2026-11-26-metka-debut",
+   "date": "2026-11-26",
+   "ipo": "metka",
+   "source": "Sofokleous10",
+   "summary": "METK closed at €9.55 against a €10.00 IPO price on about 1.04 million shares traded, on a day the Athens general index gained about 1%.",
+   "title": "METKA ends its first day in Athens 4.5% below the offer price",
+   "url": "https://sofokleous10.gr/2026/11/26/chrimatistirio-athinon-antidrasi-sell-off-metka-26-noemvriou-2026/"
+  },
+  {
+   "id": "2026-11-26-metka-bell",
+   "date": "2026-11-26",
+   "ipo": "metka",
+   "source": "BankingNews",
+   "summary": "The Metlen unit began trading as METK with an initial market value of about €1.25bn after raising €300m.",
+   "title": "METKA returns to the Athens exchange as METK",
+   "url": "https://www.bankingnews.gr/epixeiriseis/articles/913436/metka-group-rings-the-opening-bell-on-euronext-athens-mytilineos-we-welcome-our-new-shareholders"
+  },
+  {
+   "id": "2026-11-25-us-small-filings",
+   "date": "2026-11-25",
+   "ipo": "american-barrick",
+   "source": "Renaissance Capital",
+   "summary": "Algobizz filed for a $20m US IPO and Sonic Lighting withdrew an $11m deal; American Barrick Gold and Core Specialty remain the sizeable filers able to launch after the holiday.",
+   "title": "Only small US filings in the holiday week",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News"
+  },
+  {
+   "id": "2026-11-25-us-micro-filings",
+   "date": "2026-11-25",
+   "ipo": "",
+   "source": "Renaissance Capital",
+   "summary": "Indrocorp ($18m), CSTS Enterprises ($46m) and Kalohexis ($35m) filed on 25 Nov, and no US IPO was scheduled to price in Thanksgiving week.",
+   "title": "Three more small US filings before the holiday; nothing set to price",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News"
+  },
+  {
+   "id": "2026-11-25-spcx-merger-swing",
+   "date": "2026-11-25",
+   "ipo": "spacex",
+   "source": "Yahoo Finance",
+   "summary": "SPCX dropped as low as $112.93 as investors weighed how many new shares an all-stock Tesla deal would need, then closed up 1.3%; no deal or terms have been announced.",
+   "title": "SpaceX swings on Tesla merger worries, ends at $127.44",
+   "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-stocks-sink-as-merger-concerns-mount-154159372.html"
+  },
+  {
+   "id": "2026-11-25-spcx-fcc-starmind",
+   "date": "2026-11-25",
+   "ipo": "spacex",
+   "source": "TradingView",
+   "summary": "Regulators approved the 'Starmind' constellation with deployment to start by November 2033, while talks on an all-stock merger with Tesla remain unconfirmed.",
+   "title": "FCC clears SpaceX plan for up to 1 million data-centre satellites",
+   "url": "https://www.tradingview.com/news/tradingview:5322fd6b87f35:0-key-facts-tesla-merger-talks-revenue-161-fcc-clears-1m-satellites/"
+  },
+  {
+   "id": "2026-11-25-metka-allocation",
+   "date": "2026-11-25",
+   "ipo": "metka",
+   "source": "OT.gr",
+   "summary": "Demand of about €533m covered the 30 million shares 1.78 times, with two thirds going to the Greek public offer, ahead of a debut at €10.00.",
+   "title": "METKA fully placed; trading starts 26 Nov as METK",
+   "url": "https://www.ot.gr/2026/11/25/epixeiriseis/metka-premiera-stin-euronext-athens-me-apotimisi-125-dis-eyro-pos-katanemithikan-oi-metoxes"
+  },
+  {
+   "id": "2026-11-25-market-tariff-swing",
+   "date": "2026-11-25",
+   "ipo": "",
+   "source": "Stock Titan",
+   "summary": "Nasdaq 100 trackers were down more than 4% in the morning after a proposal for tariffs of up to 35% on 14 economies, but ended only 0.65% lower; US markets are closed on 26 Nov.",
+   "title": "US stocks claw back a chip-led plunge before Thanksgiving",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026"
+  },
+  {
+   "id": "2026-11-25-hasko-debut",
+   "date": "2026-11-25",
+   "ipo": "",
+   "source": "MarketScreener",
+   "summary": "The Nordic acquirer of niche product companies traded up 6.1% at SEK40.33 after an oversubscribed offer at SEK38 that valued it at about SEK4.2bn.",
+   "title": "Hasko rises about 6% in its Stockholm debut",
+   "url": "https://www.marketscreener.com/news/stockholm-stock-exchange-opens-higher-hasko-rises-in-debut-trading-ce7851dbd18cf62c"
+  },
+  {
+   "id": "2026-11-25-ant-rebound-close",
+   "date": "2026-11-25",
+   "ipo": "anthropic",
+   "source": "JBizNews",
+   "summary": "ANT fell to about $75.71 in the morning, then ended 25 Nov up roughly 1% at $82.79, still just below its $83 IPO price.",
+   "title": "Anthropic recovers from an 8% drop to close at $82.79",
+   "url": "https://jbiznews.com/anthropic-closes-below-its-83-ipo-price-at-82-79/"
+  },
+  {
+   "id": "2026-11-25-ant-broker-coverage",
+   "date": "2026-11-25",
+   "ipo": "anthropic",
+   "source": "24/7 Wall St.",
+   "summary": "Arete, Oppenheimer and Canaccord began coverage with buy-equivalent ratings and targets of $300, $150 and $135, and ARK Invest bought more shares late on 24 Nov.",
+   "title": "Brokers start Anthropic coverage with positive ratings",
+   "url": "https://247wallst.com/investing/2026/11/25/anthropics-sharp-reversal-up-4-ant-stock-reclaims-83-ipo-price-after-early-8-drop-coreweave-slides-2-iren-holds-steady/"
+  },
+  {
+   "id": "2026-11-25-ant-below-1tn",
+   "date": "2026-11-25",
+   "ipo": "anthropic",
+   "source": "Stocktwits via Yahoo Finance",
+   "summary": "ANT touched $73.85 intraday on 25 Nov, taking its market value under $1tn, and economist Mohamed El-Erian said it appears to be following the post-IPO path of SpaceX, only faster.",
+   "title": "Anthropic briefly worth less than $1tn as it tracks the SpaceX pattern",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-vs-spacex-both-fell-171702244.html"
+  },
+  {
+   "id": "2026-11-24-spacex-tesla",
+   "date": "2026-11-24",
+   "ipo": "spacex",
+   "source": "Gotrade (citing FT via Yahoo Finance)",
+   "summary": "SPCX closed at $125.81 after reports that SpaceX and Tesla named board committees and banks to study an all-stock merger.",
+   "title": "SpaceX falls 5.7% on Tesla merger reports",
+   "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-november-25-2026/"
+  },
+  {
+   "id": "2026-11-24-openai-2027",
+   "date": "2026-11-24",
+   "ipo": "openai",
+   "source": "PYMNTS",
+   "summary": "The Wall Street Journal reported that OpenAI plans to hold its listing until 2027, leaving it more exposed to any AI market downturn.",
+   "title": "OpenAI reported to be waiting until 2027",
+   "url": "https://pymnts.com/news/investment-tracker/ipo/2026/wsj-says-openai-ipo-delay-may-increase-exposure-to-potential-ai-downturn"
+  },
+  {
+   "id": "2026-11-24-nscale-timetable",
+   "date": "2026-11-24",
+   "ipo": "nscale",
+   "source": "Superpower Daily (citing FT)",
+   "summary": "The CEO reportedly told staff the company can stay private for now and will list as soon as possible, without a new date.",
+   "title": "Nscale drops its year-end IPO target",
+   "url": "https://superpowerdaily.com/posts/nscale-ceo-reportedly-eases-ipo-timetable-says-company-can-stay-private"
+  },
+  {
+   "id": "2026-11-24-basf-agri-readiness",
+   "date": "2026-11-24",
+   "ipo": "basf-agri",
+   "source": "IPOX",
+   "summary": "BASF Agricultural Solutions is preparing for a Frankfurt listing, with no decision yet on timing or execution.",
+   "title": "BASF agriculture unit aims to be IPO-ready by mid-2027",
+   "url": "https://www.ipox.com/news?type=ipo"
+  },
+  {
+   "id": "2026-11-24-ark-buys-ant-dip",
+   "date": "2026-11-24",
+   "ipo": "anthropic",
+   "source": "Yahoo Finance / Stocktwits",
+   "summary": "ARK funds bought about $61.6m of Anthropic on 24 Nov; the shares slipped further to about $79.56 after the close.",
+   "title": "ARK adds 751,710 Anthropic shares as the stock dips",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ant-slips-further-closing-below-034817168.html"
+  },
+  {
+   "id": "2026-11-24-ant-founder-sales",
+   "date": "2026-11-24",
+   "ipo": "anthropic",
+   "source": "Reuters via CP24",
+   "summary": "Dario and Daniela Amodei each sold more than 3.37 million shares to the underwriters, one of several factors cited as the stock slid below $83.",
+   "title": "Reuters: co-founders each sold over $280m in the IPO",
+   "url": "https://cp24.com/news/money/2026/11/24/anthropic-breaks-below-us83-ipo-price-as-debut-rally-unravels"
+  },
+  {
+   "id": "2026-11-24-ant-below-ipo",
+   "date": "2026-11-24",
+   "ipo": "anthropic",
+   "source": "Forbes",
+   "summary": "Anthropic ended 24 Nov at $81.91, its first close under the offer price, four sessions after a debut that opened at $111.50.",
+   "title": "Anthropic closes below its $83 IPO price",
+   "url": "https://www.forbes.com/sites/eriksherman/2026/11/24/anthropic-shares-fall-under-the-ipo-price-heres-what-it-means/"
+  },
+  {
+   "id": "2026-11-23-varjo-helsinki",
+   "date": "2026-11-23",
+   "ipo": "",
+   "source": "IPOX",
+   "summary": "Varjo announced a planned listing on Nasdaq First North Growth Market Finland, with cornerstone investors committing about €36m; no date or price is set.",
+   "title": "Finnish headset maker Varjo plans a Helsinki IPO",
+   "url": "https://www.ipox.com/news/ipo-news-varjo-plans-helsinki-ipo-backed-by-cornerstone-investors"
+  },
+  {
+   "id": "2026-11-23-tommy-offer-opens",
+   "date": "2026-11-23",
+   "ipo": "tommy",
+   "source": "Zagreb Stock Exchange",
+   "summary": "The public offer of up to 2.15m shares runs from 23 Nov to 4 Dec, ahead of a listing of all 8.54m shares on the Zagreb Stock Exchange.",
+   "title": "Croatian grocer Tommy opens its share offer in Zagreb",
+   "url": "https://zse.hr/en/ipo-spo-news/635"
+  },
+  {
+   "id": "2026-11-23-spcx-rebound",
+   "date": "2026-11-23",
+   "ipo": "spacex",
+   "source": "The Motley Fool",
+   "summary": "After closing at $127.79 on Friday, SpaceX rose about 9% to near $139 in early Monday trading amid an AI-stock rally; Jefferies was reported to have started coverage with a buy rating and a $210 target.",
+   "title": "SpaceX rebounds about 9% early Monday",
+   "url": "https://www.fool.com/investing/2026/11/23/why-spacex-stock-is-gaining-today/"
+  },
+  {
+   "id": "2026-11-23-ant-slips",
+   "date": "2026-11-23",
+   "ipo": "anthropic",
+   "source": "Yahoo Finance",
+   "summary": "Anthropic closed down 1.4% at $87.64 on Monday, about 5% above its IPO price, as analysts pointed to profit-taking, share supply from insiders and large spending commitments.",
+   "title": "Anthropic slips to $87.64 while AI stocks rally",
+   "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-falls-as-mondays-tech-rally-takes-off-194812614.html"
+  },
+  {
+   "id": "2026-11-23-ant-options-start",
+   "date": "2026-11-23",
+   "ipo": "anthropic",
+   "source": "Yahoo Finance",
+   "summary": "Listed options and 13 leveraged or inverse ETFs tied to Anthropic started trading on Monday, three sessions after the stock's debut.",
+   "title": "Options and 13 leveraged ETFs on Anthropic begin trading",
+   "url": "https://finance.yahoo.com/markets/article/wall-streets-spacex-sequel-anthropic-gets-leveraged-etfs-and-options-and-the-original-didnt-end-well-171144316.html"
+  },
+  {
+   "id": "2026-11-22-nscale-cost-cuts",
+   "date": "2026-11-22",
+   "ipo": "nscale",
+   "source": "Financial Times",
+   "summary": "The data-centre operator has cut back office hiring and non-essential costs while deciding whether to list this year or in 2027, the FT reported.",
+   "title": "Nscale slows hiring and trims spending as it weighs IPO timing",
+   "url": "https://www.ft.com/content/98f5aa90-5581-45ed-8e9b-d72217c56df8"
+  },
+  {
+   "id": "2026-11-22-ipo-index-week",
+   "date": "2026-11-22",
+   "ipo": "cerebras",
+   "source": "Renaissance Capital",
+   "summary": "The Renaissance IPO Index lost 11.2% against 8.6% for the S&P 500, with Cerebras down 24% and CoreWeave down 25.6%.",
+   "title": "Recent IPOs fall harder than the market: IPO index down 11.2% on the week",
+   "url": "https://www.renaissancecapital.com/IPO-Center/Winners-Losers/1592"
+  },
+  {
+   "id": "2026-11-22-intl-week-ahead",
+   "date": "2026-11-22",
+   "ipo": "metka",
+   "source": "Renaissance Capital",
+   "summary": "METKA in Athens ($330m) and Hasko in Stockholm ($110m) are expected alongside India's Mahanadi Coalfields ($930m); Zagreb grocer TOMMY has set terms for a $210m deal.",
+   "title": "Five listings due outside the US this week, two of them in Europe",
+   "url": "https://www.renaissancecapital.com/IPO-Center/Winners-Losers/1595"
+  },
+  {
+   "id": "2026-11-22-holiday-week-markets",
+   "date": "2026-11-22",
+   "ipo": "",
+   "source": "Yahoo Finance",
+   "summary": "US markets are closed on Thursday 26 Nov for Thanksgiving; October PCE inflation and Q3 GDP are due on Wednesday.",
+   "title": "Short US trading week after an 8% slide in the S&P 500",
+   "url": "https://finance.yahoo.com/markets/article/a-battered-stock-market-looks-for-the-bottom-what-to-watch-this-week-100000117.html"
+  },
+  {
+   "id": "2026-11-22-ant-analyst-targets",
+   "date": "2026-11-22",
+   "ipo": "anthropic",
+   "source": "Motley Fool",
+   "summary": "Needham started coverage with a Buy rating and a $150 target against a $88.91 close; the article's author cites heavy non-cancellable infrastructure commitments as a risk.",
+   "title": "First analyst targets for Anthropic include Needham at $150",
+   "url": "https://www.fool.com/investing/2026/11/22/anthropic-stock-could-soar-by-72-according-to-this-wall-street-analyst/"
+  },
+  {
+   "id": "2026-11-21-databricks-225",
+   "date": "2026-11-21",
+   "ipo": "databricks",
+   "source": "Yahoo Finance / 24/7 Wall St.",
+   "summary": "Databricks is reported to be in early talks to raise several billion dollars at about $225bn, up from $190bn in August; no IPO has been announced.",
+   "title": "Databricks reported in talks at a $225bn valuation",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/databricks-wants-225-billion-valuation-143246522.html"
+  },
+  {
+   "id": "2026-11-20-week-ahead",
+   "date": "2026-11-20",
+   "ipo": "",
+   "source": "Renaissance Capital",
+   "summary": "The calendar is empty for the holiday week; American Barrick Gold and Core Specialty are able to launch afterwards.",
+   "title": "No US IPOs scheduled for Thanksgiving week",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122810/us-ipo-week-ahead-ipo-calendar-takes-a-thanksgiving-break-after"
+  },
+  {
+   "id": "2026-11-20-us-recap",
+   "date": "2026-11-20",
+   "ipo": "anthropic",
+   "source": "Renaissance Capital",
+   "summary": "The weekly recap puts ANT 7% above its IPO price and the Renaissance IPO Index down 5.4% for the year to 19 Nov.",
+   "title": "Anthropic ends its first week up 7%",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122813/us-ipo-weekly-recap-anthropic-seesaws-in-record-debut"
+  },
+  {
+   "id": "2026-11-20-spcx-datacentre-pushback",
+   "date": "2026-11-20",
+   "ipo": "spacex",
+   "source": "TipRanks",
+   "summary": "Arizona's attorney general asked for a delay to a 9 Dec county vote on a $50bn site, and a Texas county declined a tax-break hearing for a $24bn project.",
+   "title": "SpaceX data-centre plans meet local resistance",
+   "url": "https://www.tipranks.com/news/why-spacex-stock-spcx-is-falling-today-november-20-2026"
+  },
+  {
+   "id": "2026-11-20-spcx-bonds",
+   "date": "2026-11-20",
+   "ipo": "spacex",
+   "source": "Motley Fool",
+   "summary": "The bonds, sold on 19 Nov through a trust that leases Nvidia chips to SpaceX, priced the largest piece at a yield of about 8.26%.",
+   "title": "SpaceX sells $32bn of chip-backed bonds",
+   "url": "https://www.fool.com/investing/2026/11/20/spacex-just-raised-32-billion-for-ai-chips-lenders-want-elon-musk-to-keep-them-on-earth/"
+  },
+  {
+   "id": "2026-11-20-spcx-below-ipo",
+   "date": "2026-11-20",
+   "ipo": "spacex",
+   "source": "INDmoney",
+   "summary": "SPCX fell about 7.6% on 20 Nov to near $127.90, from a $138.43 close the day before.",
+   "title": "SpaceX drops below its $135 IPO price",
+   "url": "https://www.indmoney.com/us-stocks/space-exploration-technologies-corp-share-price-spcx"
+  },
+  {
+   "id": "2026-11-20-skhy-drops",
+   "date": "2026-11-20",
+   "ipo": "skhynix",
+   "source": "Stock Analysis",
+   "summary": "The US-listed shares ended 20 Nov about 30% below the $149 IPO price as memory-chip stocks sold off.",
+   "title": "SK hynix ADS falls 13% to $103.57",
+   "url": "https://stockanalysis.com/stocks/skhy/"
+  },
+  {
+   "id": "2026-11-20-nasdaq-near-bear",
+   "date": "2026-11-20",
+   "ipo": "",
+   "source": "Stock Analysis",
+   "summary": "The index closed 19.8% below its October record on 20 Nov, with the S&P 500 down 3.7% and chip shares leading the fall, a hard backdrop for new listings.",
+   "title": "Nasdaq 100 drops 5.6% and ends just short of a bear market",
+   "url": "https://stockanalysis.com/news/nasdaq-100-ends-just-short-of-bear-market/"
+  },
+  {
+   "id": "2026-11-20-more-withdrawals",
+   "date": "2026-11-20",
+   "ipo": "",
+   "source": "Renaissance Capital",
+   "summary": "Beta FinTech Holdings pulled a $19m IPO and copper components maker AOJE a $30m one, with AOJE planning to refile later.",
+   "title": "Two more small US deals are withdrawn",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News"
+  },
+  {
+   "id": "2026-11-20-metka-priced",
+   "date": "2026-11-20",
+   "ipo": "metka",
+   "source": "Metlen RNS via Investegate",
+   "summary": "Metlen's infrastructure arm sold 30 million shares for €300m, with trading on Euronext Athens expected from 26 Nov.",
+   "title": "METKA prices its Athens IPO at €10, the bottom of the range",
+   "url": "https://www.investegate.co.uk/announcement/rns/metlen-energy-metals-plc--mtln/pricing-of-the-ipo-of-metka/9887297"
+  },
+  {
+   "id": "2026-11-20-dayone-pause",
+   "date": "2026-11-20",
+   "ipo": "",
+   "source": "IPOX (citing Bloomberg)",
+   "summary": "The data-centre operator is reported to have put its listing on hold after a sell-off in data-centre and AI shares.",
+   "title": "DayOne pauses its planned Nasdaq IPO",
+   "url": "https://www.ipox.com/news?type=ipo"
+  },
+  {
+   "id": "2026-11-20-ark-buys-ant",
+   "date": "2026-11-20",
+   "ipo": "anthropic",
+   "source": "The Next Web",
+   "summary": "ARK added shares across six funds after the debut, while Asian and European markets fell sharply on 20 Nov.",
+   "title": "ARK buys $90.8m of Anthropic as global stocks slide",
+   "url": "https://thenextweb.com/news/anthropic-shares-fall-day-two-greenshoe-119-5bn-ark-invest"
+  },
+  {
+   "id": "2026-11-20-ant-retail-demand",
+   "date": "2026-11-20",
+   "ipo": "anthropic",
+   "source": "TheFly via TipRanks",
+   "summary": "Bloomberg, as relayed by TheFly, reports retail demand above that seen for SpaceX and institutional orders of well over $500bn.",
+   "title": "Retail orders for Anthropic's IPO put at $115bn–$120bn",
+   "url": "https://www.tipranks.com/news/the-fly/anthropic-ipo-drew-115b-120b-worth-of-retail-demand-bloomberg-reports-thefly-news"
+  },
+  {
+   "id": "2026-11-20-ant-leveraged-etfs",
+   "date": "2026-11-20",
+   "ipo": "anthropic",
+   "source": "Business Wire",
+   "summary": "ProShares is launching ANTU (2x daily) and ANTY (−2x daily) on Nasdaq, two trading days after ANT's debut.",
+   "title": "Leveraged Anthropic ETFs start trading on 23 Nov",
+   "url": "https://www.businesswire.com/news/home/20261120932925/en/ProShares-ANTU-and-ANTY-ETFs-Targeting-2x-and--2x-Daily-Returns-of-Anthropic-to-Begin-Trading-November-23/"
+  },
+  {
+   "id": "2026-11-20-ant-greenshoe",
+   "date": "2026-11-20",
+   "ipo": "anthropic",
+   "source": "Reuters via Yahoo Finance",
+   "summary": "Underwriters exercised the over-allotment option, raising total IPO proceeds to roughly $93.5bn.",
+   "title": "Banks take up Anthropic's extra shares, lifting the IPO to $93.5bn",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-ipo-haul-rises-93-125302553.html"
+  },
+  {
+   "id": "2026-11-20-ant-day-two",
+   "date": "2026-11-20",
+   "ipo": "anthropic",
+   "source": "Stock Analysis",
+   "summary": "ANT ended 20 Nov 7.1% above its $83 IPO price after trading as low as $83.05.",
+   "title": "Anthropic falls 8.5% on its second day to $88.91",
+   "url": "https://stockanalysis.com/stocks/ant/"
+  },
+  {
+   "id": "2026-11-19-spcx-falls",
+   "date": "2026-11-19",
+   "ipo": "spacex",
+   "source": "KuCoin News",
+   "summary": "An early rally tied to Anthropic's listing faded and SPCX ended only a few dollars above its $135 IPO price.",
+   "title": "SpaceX drops about 4% to near $138",
+   "url": "https://www.kucoin.com/news/flash/spacex-stock-drops-4-amid-anthropic-s-record-ipo-fails-to-sustain-ai-rally"
+  },
+  {
+   "id": "2026-11-19-sb-energy-amends",
+   "date": "2026-11-19",
+   "ipo": "sb-energy",
+   "source": "SEC",
+   "summary": "The SoftBank-backed data-centre and power developer reported nine-month revenue of $177.1m and a $1.91bn net loss in a third S-1 amendment; no price range is set.",
+   "title": "SB Energy updates its IPO filing, still without terms",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm"
+  },
+  {
+   "id": "2026-11-19-market-slide",
+   "date": "2026-11-19",
+   "ipo": "",
+   "source": "Stock Titan",
+   "summary": "Funds tracking the S&P 500, Nasdaq-100 and Dow each lost roughly 2% on 19 Nov, a weak backdrop for new listings.",
+   "title": "Wall Street falls about 2% on Anthropic's debut day",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-19-2026"
+  },
+  {
+   "id": "2026-11-19-cbrs-2027-goal",
+   "date": "2026-11-19",
+   "ipo": "cerebras",
+   "source": "The Motley Fool",
+   "summary": "The shares traded near $91 intraday on 19 Nov, about half the $185 IPO price, with two customers making up 72% of Q3 revenue.",
+   "title": "Cerebras keeps its goal of tripling revenue in 2027",
+   "url": "https://www.fool.com/investing/2026/11/19/cerebras-targeting-3x-revenue-jump-2027-is-the-stock-a-buy/"
+  },
+  {
+   "id": "2026-11-19-ant-open-fade",
+   "date": "2026-11-19",
+   "ipo": "anthropic",
+   "source": "Stock Titan",
+   "summary": "The first trade came late in the morning 34% above the IPO price, before the shares slid to a low near $92.72 and settled at $97.17.",
+   "title": "ANT opens at $111.50, then gives back half the jump",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-19-2026"
+  },
+  {
+   "id": "2026-11-19-ant-nasdaq100",
+   "date": "2026-11-19",
+   "ipo": "anthropic",
+   "source": "24/7 Wall St.",
+   "summary": "Projections cited by 24/7 Wall St. point to 21 Dec 2026 for index entry, which Nasdaq has not confirmed.",
+   "title": "Fast-entry rule could put ANT in the Nasdaq-100 next month",
+   "url": "https://247wallst.com/investing/etf/2026/11/19/spacex-offers-a-clue-to-what-anthropics-ipo-could-mean-for-qqq-holders/"
+  },
+  {
+   "id": "2026-11-19-ant-debut",
+   "date": "2026-11-19",
+   "ipo": "anthropic",
+   "source": "Yahoo Finance",
+   "summary": "ANT ended its Nasdaq debut 17.1% above the $83 IPO price, valuing the company at about $1.27tn on Yahoo Finance's share count.",
+   "title": "Anthropic closes its first day at $97.17, up 17%",
+   "url": "https://finance.yahoo.com/technology/live/anthropic-ipo-live-anthropic-stock-begins-trading-in-record-81b-raise-with-15t-valuation-192410598.html"
+  },
+  {
+   "id": "2026-11-18-spcx-unlock-size",
+   "date": "2026-11-18",
+   "ipo": "spacex",
+   "source": "TIKR",
+   "summary": "Up to 797.6m shares, about 5.9% of those outstanding, become eligible for sale on 8 Dec, compared with 638.9m sold in the IPO, according to TIKR.",
+   "title": "SpaceX's 8 Dec release covers more shares than its IPO sold",
+   "url": "https://www.tikr.com/blog/will-798-million-unlocked-spacex-shares-on-december-8-swamp-starships-catch"
+  },
+  {
+   "id": "2026-11-18-spcx-close",
+   "date": "2026-11-18",
+   "ipo": "spacex",
+   "source": "Gotrade",
+   "summary": "The shares rose 1.3% on 18 Nov, leaving them about 6% above the $135 IPO price.",
+   "title": "SpaceX closes at $143.50",
+   "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-november-19-2026/"
+  },
+  {
+   "id": "2026-11-18-small-withdrawals",
+   "date": "2026-11-18",
+   "ipo": "",
+   "source": "Renaissance Capital",
+   "summary": "Interpace Biosciences pulled a $20m Nasdaq uplisting and EIR Biopharma a $17m IPO, according to Renaissance Capital.",
+   "title": "Two small US deals are withdrawn",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News"
+  },
+  {
+   "id": "2026-11-18-ant-whats-unknown",
+   "date": "2026-11-18",
+   "ipo": "anthropic",
+   "source": "The Motley Fool",
+   "summary": "At $83 the company is valued at about $1.5tn fully diluted, while the opening price and use of the over-allotment are still unknown.",
+   "title": "What is still open after Anthropic's pricing",
+   "url": "https://www.fool.com/investing/2026/11/18/it-s-official-anthropic-prices-its-ipo-at-usd83-a-share-here-s-what-we-know-and-what-we-don-t/"
+  },
+  {
+   "id": "2026-11-18-ant-record",
+   "date": "2026-11-18",
+   "ipo": "anthropic",
+   "source": "CNBC",
+   "summary": "The upsized offering raises more than $81bn before the over-allotment, topping SpaceX's June listing.",
+   "title": "Anthropic's $81bn deal is reported as the largest IPO on record",
+   "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
+  },
+  {
+   "id": "2026-11-18-ant-priced",
+   "date": "2026-11-18",
+   "ipo": "anthropic",
+   "source": "Anthropic",
+   "summary": "The company priced 980 million Class A shares at $83.00, with Nasdaq trading under ANT expected from 19 Nov and closing on 20 Nov.",
+   "title": "Anthropic prices at $83, above its range",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+  },
+  {
+   "id": "2026-11-17-spcx-cfo",
+   "date": "2026-11-17",
+   "ipo": "spacex",
+   "source": "Gotrade",
+   "summary": "The shares rose after the CFO described plans for AI data centres in space, leaving them about 5% above the $135 IPO price.",
+   "title": "SpaceX gains 3.2% to $141.70 on a down day for the Nasdaq",
+   "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-november-18-2026/"
+  },
   {
    "id": "2026-11-17-fool-week",
    "date": "2026-11-17",
    "ipo": "anthropic",
    "source": "The Motley Fool",
-   "title": "A crowded week: Anthropic's debut, Nvidia earnings and Fed minutes",
    "summary": "Anthropic's first trading day falls on the same day the Fed publishes its October minutes, with Nvidia's results also due this week.",
+   "title": "A crowded week: Anthropic's debut, Nvidia earnings and Fed minutes",
    "url": "https://www.fool.com/investing/2026/11/17/4-dates-that-could-move-the-stock-market-in-epic-fashion-this-week-here-s-what-investors-need-to-know/"
   },
   {
@@ -855,8 +2129,8 @@
    "date": "2026-11-17",
    "ipo": "spacex",
    "source": "Asianet Newsable",
-   "title": "What happened after this year's big first-day pops",
    "summary": "SpaceX closed Monday only 1.7% above its IPO price and 14.7% below its first-day close, with a lock-up expiry due on 8 Dec.",
+   "title": "What happened after this year's big first-day pops",
    "url": "https://newsable.asianetnews.com/markets/anthropic-ipo-frenzy-spcx-cbrs-arm-and-other-mega-listings-show-what-happens-after-the-first-day-pop-articleshow-6eqnbid"
   },
   {
@@ -864,8 +2138,8 @@
    "date": "2026-11-17",
    "ipo": "anthropic",
    "source": "MLQ",
-   "title": "Anthropic prices on Wednesday: the numbers to know",
    "summary": "The 825m-share deal would raise $57.75bn–$64.35bn, second only to SpaceX's listing in June.",
+   "title": "Anthropic prices on Wednesday: the numbers to know",
    "url": "https://mlq.ai/news/anthropics-ipo-what-to-know-before-wednesdays-pricing/"
   },
   {
@@ -873,35 +2147,80 @@
    "date": "2026-11-17",
    "ipo": "anthropic",
    "source": "CoinGape",
-   "title": "Nasdaq approves Anthropic's listing under ANT",
    "summary": "The $70–$78 range is unchanged in the revised filing.",
+   "title": "Nasdaq approves Anthropic's listing under ANT",
    "url": "https://coingape.com/anthropic-class-a-shares-approved-for-nasdaq-listing-under-ant-ticker/"
+  },
+  {
+   "id": "2026-11-17-ant-demand",
+   "date": "2026-11-17",
+   "ipo": "anthropic",
+   "source": "PYMNTS",
+   "summary": "Bloomberg reported guidance at or above the top of the range and the WSJ said the price could top $80, with both noting that talks were still ongoing.",
+   "title": "Orders for Anthropic near seven times the shares on offer",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-eyes-higher-ipo-price-as-investors-scramble-for-shares/"
+  },
+  {
+   "id": "2026-11-17-ant-above-range",
+   "date": "2026-11-17",
+   "ipo": "anthropic",
+   "source": "CNBC",
+   "summary": "Sources told CNBC the final price is likely to land above the range after order books closed on Tuesday afternoon; nothing is final until pricing on Wednesday.",
+   "title": "Anthropic expected to price above its $70–$78 range",
+   "url": "https://www.cnbc.com/2026/11/17/anthropic-ipo-price.html"
+  },
+  {
+   "id": "2026-11-16-core-specialty-files",
+   "date": "2026-11-16",
+   "ipo": "core-specialty",
+   "source": "SEC",
+   "summary": "The insurer's S-1 shows $4.02bn of gross premiums written in nine months and an offering made up entirely of shares sold by existing holders.",
+   "title": "Core Specialty Insurance files to list on the NYSE",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001834261/000162828026074231/corespecialtyinsurancehold.htm"
   },
   {
    "id": "2026-11-16-ant-guide",
    "date": "2026-11-16",
    "ipo": "anthropic",
    "source": "CNBC",
-   "title": "Anthropic IPO guide: price Wednesday, trade Thursday",
    "summary": "CNBC's overview of the date, range and structure of the offering.",
+   "title": "Anthropic IPO guide: price Wednesday, trade Thursday",
    "url": "https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html"
+  },
+  {
+   "id": "2026-11-13-us-recap",
+   "date": "2026-11-13",
+   "ipo": "",
+   "source": "Renaissance Capital",
+   "summary": "Windward Bio rose about 68% on its first day and vVardis fell about 8% after pricing below its range, while biotech Rezera postponed its deal.",
+   "title": "Two Swiss health IPOs split on debut; Rezera postpones",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122727/us-ipo-weekly-recap-two-sizable-ipos-price-a-multibillion-dollar-deal"
   },
   {
    "id": "2026-11-13-nscale-debt",
    "date": "2026-11-13",
    "ipo": "nscale",
    "source": "TNW",
-   "title": "Nscale's debt reaches $5.5bn ahead of its IPO",
    "summary": "The amended prospectus says the company will need more capital and still gives no price range.",
+   "title": "Nscale's debt reaches $5.5bn ahead of its IPO",
    "url": "https://thenextweb.com/news/nscale-ipo-filing-debt-nvidia-anthropic"
+  },
+  {
+   "id": "2026-11-11-nscale-doubts",
+   "date": "2026-11-11",
+   "ipo": "nscale",
+   "source": "City AM",
+   "summary": "An analyst quoted by City AM said a postponement looks more plausible unless Anthropic's early trading lifts confidence, after Microsoft scaled back at two Nscale sites.",
+   "title": "Nscale's listing seen as leaning on Anthropic's debut",
+   "url": "https://www.cityam.com/?p=2476700"
   },
   {
    "id": "2026-11-11-csg-plunge",
    "date": "2026-11-11",
    "ipo": "csg",
    "source": "Expats.cz",
-   "title": "CSG drops about 20% after cutting its margin outlook",
    "summary": "The Amsterdam-listed defence group hit its lowest price since listing at €25 in January.",
+   "title": "CSG drops about 20% after cutting its margin outlook",
    "url": "https://www.expats.cz/czech-news/article/csg-shares-plunge-more-than-20-percent-as-czech-arms-giant-cuts-margin-outlook"
   },
   {
@@ -909,17 +2228,26 @@
    "date": "2026-11-10",
    "ipo": "anthropic",
    "source": "CNBC",
-   "title": "Anthropic sets its range at $70 to $78",
    "summary": "An updated filing put 825 million shares on offer, with trading targeted for 19 Nov.",
+   "title": "Anthropic sets its range at $70 to $78",
    "url": "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html"
+  },
+  {
+   "id": "2026-11-10-american-barrick-files",
+   "date": "2026-11-10",
+   "ipo": "american-barrick",
+   "source": "Renaissance Capital",
+   "summary": "American Barrick Gold plans an NYSE listing as ABGC in a deal Renaissance Capital estimates could raise up to $6bn.",
+   "title": "Barrick files to float its North American gold mines",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122666/gold-mining-carve-out-american-barrick-gold-files-for-an-estimated-6"
   },
   {
    "id": "2026-11-05-cyber-2027",
    "date": "2026-11-05",
    "ipo": "",
    "source": "ION Analytics",
-   "title": "Cybersecurity names line up for 2027",
    "summary": "Cohesity and Proofpoint are among possible 2027 candidates, with Illumio, Cyera and Veeam seen as longer-term prospects.",
+   "title": "Cybersecurity names line up for 2027",
    "url": "https://ionanalytics.com/insights/mergermarket/cybersecurity-ipo-hopefuls-face-ai-test-as-2027-pipeline-takes-shape/"
   },
   {
@@ -927,8 +2255,8 @@
    "date": "2026-10-29",
    "ipo": "",
    "source": "Dealroom",
-   "title": "Most of the big pipeline has slipped to 2027",
    "summary": "OpenAI, Databricks, Kraken, Plaid and Monzo are now mostly 2027 stories; Oura postponed near quarter end.",
+   "title": "Most of the big pipeline has slipped to 2027",
    "url": "https://dealroom.net/blog/upcoming-recent-ipos"
   }
  ]
