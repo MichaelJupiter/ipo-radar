@@ -165,7 +165,8 @@
    "ticker": "ANT",
    "updated": "2026-11-29",
    "valB": 1090,
-   "valText": "About $1.09tn at the 24 Nov close (Kotak Neo)"
+   "valText": "About $1.09tn at the 24 Nov close (Kotak Neo)",
+   "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
   },
   {
    "id": "nscale",
@@ -255,7 +256,8 @@
    "valB": 30,
    "valText": "$14.6bn–$35bn (reported)",
    "when": "Year-end target dropped (FT, 24 Nov); no new date",
-   "window": "2027"
+   "window": "2027",
+   "about": "UK-based AI cloud provider that builds and runs data centres full of GPUs. Companies rent that computing power to train and run AI models."
   },
   {
    "id": "openai",
@@ -296,7 +298,8 @@
    "valB": 1250,
    "valText": "$1.25tn pre-money (Nov 2026 round)",
    "when": "2027 at the earliest (reported)",
-   "window": "2027"
+   "window": "2027",
+   "about": "AI company behind ChatGPT and the GPT models. It makes money from ChatGPT subscriptions and from selling access to its models to businesses and developers."
   },
   {
    "id": "databricks",
@@ -336,7 +339,8 @@
    "valB": 190,
    "valText": "~$190bn (talks at ~$225bn reported)",
    "when": "2027",
-   "window": "2027"
+   "window": "2027",
+   "about": "Software company whose cloud platform lets businesses store, process and analyse large amounts of data and build AI applications on it. Customers pay mostly based on how much computing they use."
   },
   {
    "id": "canva",
@@ -367,7 +371,8 @@
    "valB": 42,
    "valText": "$42bn",
    "when": "2027",
-   "window": "2027"
+   "window": "2027",
+   "about": "Australian online design tool for making presentations, social posts, videos and documents with templates. Most users are free; revenue comes from paid Pro and business plans."
   },
   {
    "id": "discord",
@@ -399,7 +404,8 @@
    "valB": 10,
    "valText": "$8.5bn–$15bn",
    "when": "Late 2026 or 2027",
-   "window": "2027"
+   "window": "2027",
+   "about": "Chat platform built around voice, video and text communities, originally popular with gamers. It earns money mainly from its Nitro subscription and in-app purchases."
   },
   {
    "id": "kraken",
@@ -427,7 +433,8 @@
    "valB": 13.3,
    "valText": "~$13.3bn",
    "when": "Slipping to 2027",
-   "window": "paused"
+   "window": "paused",
+   "about": "US cryptocurrency exchange where people and institutions buy, sell and store crypto. It earns most of its money from trading fees."
   },
   {
    "id": "revolut",
@@ -459,7 +466,8 @@
    "valB": 150,
    "valText": "$150bn–$200bn target",
    "when": "Not before 2028 (reported)",
-   "window": "later"
+   "window": "later",
+   "about": "UK-based digital bank (neobank) offering accounts, cards, currency exchange, stock and crypto trading through an app. It earns from subscriptions, card fees, interest and trading."
   },
   {
    "id": "stripe",
@@ -486,7 +494,8 @@
    "valB": 159,
    "valText": "~$159bn",
    "when": "2027 or later",
-   "window": "later"
+   "window": "later",
+   "about": "Payments company whose software lets online businesses accept card and other payments. It takes a small fee on each transaction it processes."
   },
   {
    "id": "anduril",
@@ -516,7 +525,8 @@
    "valB": 61,
    "valText": "~$61bn",
    "when": "2027 or later",
-   "window": "later"
+   "window": "later",
+   "about": "US defence technology company building autonomous drones, surveillance towers and other military systems run by its own software. Its customers are mainly the US and allied governments."
   },
   {
    "id": "knds",
@@ -547,7 +557,8 @@
    "valB": 27,
    "valText": "~€25bn (indicative, reported)",
    "when": "Suspended 1 Jul 2026",
-   "window": "paused"
+   "window": "paused",
+   "about": "Franco-German defence group that makes tanks, armoured vehicles and artillery, such as the Leopard 2 and Leclerc tanks. It sells mainly to European armed forces."
   },
   {
    "id": "perplexity",
@@ -577,7 +588,8 @@
    "valB": 20,
    "valText": "$20bn+",
    "when": "2027–2028 (CEO)",
-   "window": "later"
+   "window": "later",
+   "about": "AI-powered search engine that answers questions in plain language with links to its sources. It earns from paid subscriptions and business plans."
   },
   {
    "id": "lambda",
@@ -604,7 +616,8 @@
    "valB": 14.5,
    "valText": "~$14.5bn pre-money",
    "when": "2027 (pushed from 2026)",
-   "window": "2027"
+   "window": "2027",
+   "about": "US cloud company that rents out Nvidia GPU computing for training and running AI models, and sells GPU servers and workstations."
   },
   {
    "id": "monzo",
@@ -634,7 +647,8 @@
    "valB": 8.5,
    "valText": "£6bn–£7bn",
    "when": "Not set",
-   "window": "later"
+   "window": "later",
+   "about": "UK digital bank (neobank) offering current accounts, savings and loans through an app. It earns from card fees, interest and paid account plans."
   },
   {
    "id": "plaid",
@@ -664,7 +678,8 @@
    "valB": 8,
    "valText": "$8bn",
    "when": "Not set",
-   "window": "later"
+   "window": "later",
+   "about": "US fintech company whose technology connects apps to people's bank accounts, so services like budgeting or payment apps can access account data with permission. It charges the apps that use it."
   },
   {
    "id": "spacex",
@@ -758,7 +773,8 @@
    ],
    "stage": "listed",
    "ticker": "SPCX",
-   "updated": "2026-11-28"
+   "updated": "2026-11-28",
+   "about": "US rocket and satellite company. It launches satellites and astronauts with its reusable Falcon rockets and runs Starlink, a satellite internet service with millions of subscribers."
   },
   {
    "id": "skhynix",
@@ -798,7 +814,8 @@
    ],
    "stage": "listed",
    "ticker": "SKHY",
-   "updated": "2026-11-30"
+   "updated": "2026-11-30",
+   "about": "South Korean maker of memory chips (DRAM and NAND), including the high-bandwidth memory used in AI chips. The US listing is in ADS form: certificates that represent its Korean shares."
   },
   {
    "id": "cerebras",
@@ -846,7 +863,8 @@
    ],
    "stage": "listed",
    "ticker": "CBRS",
-   "updated": "2026-11-22"
+   "updated": "2026-11-22",
+   "about": "US chipmaker that builds very large, wafer-sized processors designed to train and run AI models, and sells AI computing as a cloud service."
   },
   {
    "id": "jerseymikes",
@@ -880,7 +898,8 @@
    ],
    "stage": "listed",
    "ticker": "JMKE",
-   "updated": "2026-11-17"
+   "updated": "2026-11-17",
+   "about": "US sandwich chain serving sub sandwiches, with thousands of mostly franchised restaurants. It earns from franchise royalties and fees."
   },
   {
    "id": "forgent",
@@ -913,7 +932,8 @@
    ],
    "stage": "listed",
    "ticker": "FPS",
-   "updated": "2026-11-20"
+   "updated": "2026-11-20",
+   "about": "US maker of electrical equipment such as switchgear and transformers that distribute power in data centres, utilities and industrial sites."
   },
   {
    "id": "csg",
@@ -957,7 +977,8 @@
    ],
    "stage": "listed",
    "ticker": "CSG",
-   "updated": "2026-11-27"
+   "updated": "2026-11-27",
+   "about": "Czech defence and industrial group that makes ammunition, military vehicles and other defence equipment. It listed in Amsterdam."
   },
   {
    "id": "jio",
@@ -995,7 +1016,8 @@
    ],
    "stage": "listed",
    "ticker": "",
-   "updated": "2026-11-28"
+   "updated": "2026-11-28",
+   "about": "Indian telecom and digital company, part of Reliance Industries, running India's largest mobile network (Jio) plus broadband and digital services."
   },
   {
    "id": "shein",
@@ -1034,7 +1056,8 @@
    ],
    "stage": "listed",
    "ticker": "",
-   "updated": "2026-11-30"
+   "updated": "2026-11-30",
+   "about": "Online fast-fashion retailer founded in China and now based in Singapore, selling very low-priced clothing worldwide through its app and website."
   },
   {
    "id": "basf-agri",
@@ -1076,7 +1099,8 @@
    "valB": 20,
    "valText": "Over €20bn (press estimate)",
    "when": "Aims to be ready by mid-2027",
-   "window": "2027"
+   "window": "2027",
+   "about": "The farming division of German chemical group BASF, making crop protection products (such as herbicides and fungicides) and seeds."
   },
   {
    "id": "metka",
@@ -1175,7 +1199,8 @@
    "ticker": "METK",
    "updated": "2026-11-28",
    "valB": 1.3,
-   "valText": "About €1.25bn at the €10.00 offer price; roughly €1.19bn at the first-day close"
+   "valText": "About €1.25bn at the €10.00 offer price; roughly €1.19bn at the first-day close",
+   "about": "Greek engineering and construction company, part of Metlen Energy & Metals, that builds power plants and other infrastructure and runs concessions."
   },
   {
    "id": "lian-group",
@@ -1206,7 +1231,8 @@
    "valB": 0,
    "valText": "Not disclosed",
    "when": "Tentatively first half of 2027 (Bloomberg, reported)",
-   "window": "2027"
+   "window": "2027",
+   "about": "Luxembourg-based group that builds and owns infrastructure platforms, including AI computing and data-centre projects."
   },
   {
    "id": "tommy",
@@ -1247,7 +1273,8 @@
    "valB": 0,
    "valText": "Not disclosed",
    "when": "Public offer runs 23 Nov–4 Dec 2026; first trading day not yet announced",
-   "window": "2026"
+   "window": "2026",
+   "about": "Croatian supermarket chain with stores mainly along the Adriatic coast and in Dalmatia."
   },
   {
    "id": "sb-energy",
@@ -1318,7 +1345,8 @@
    "valB": 0,
    "valText": "Not disclosed",
    "when": "No date set; recently updated its filing and may aim for a late-2026 listing (Renaissance Capital)",
-   "window": "2026"
+   "window": "2026",
+   "about": "SoftBank-backed US developer of solar and power projects and data-centre campuses that supply electricity and space for AI computing."
   },
   {
    "id": "core-specialty",
@@ -1398,7 +1426,8 @@
    "valB": 0,
    "valText": "Not disclosed",
    "when": "No date set; eligible to launch, none scheduled for the week of 30 Nov (Renaissance Capital)",
-   "window": "2026"
+   "window": "2026",
+   "about": "US insurer based in Cincinnati that covers specialised risks (specialty insurance) for businesses, sold through insurance brokers."
   },
   {
    "id": "american-barrick",
@@ -1463,7 +1492,8 @@
    "valB": 0,
    "valText": "Not disclosed",
    "when": "No date set; eligible to launch, none scheduled for the week of 30 Nov (Renaissance Capital)",
-   "window": "2026"
+   "window": "2026",
+   "about": "The North American gold mines of Barrick Mining, being split off into a separately listed company."
   },
   {
    "id": "pmc-solutions",
@@ -1491,7 +1521,8 @@
      "u": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter"
     }
    ],
-   "updated": "2026-11-30"
+   "updated": "2026-11-30",
+   "about": "Microchip Technology's data-centre chip business (storage, connectivity and networking chips), being spun off as a standalone company called PMC Solutions."
   },
   {
    "id": "phonepe",
@@ -1519,7 +1550,8 @@
      "u": "https://www.heygotrade.com/en/news/upcoming-ipos-microchip-pmc-solutions-phonepe-dangote/"
     }
    ],
-   "updated": "2026-11-30"
+   "updated": "2026-11-30",
+   "about": "Walmart-backed Indian digital payments app, one of the biggest for India's UPI instant-payment system, also offering insurance, lending and investments."
   }
  ],
  "news": [
