@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updated": "2026-11-30",
-  "brief": "Microchip plans to float its data center unit as PMC Solutions within 12–18 months, and PhonePe is reported to be restarting a $12–15bn Indian IPO for early 2027. No US IPOs are scheduled this week; Tommy's Zagreb offer closes 4 Dec, Dangote Refinery may start trading in Lagos around 8 Dec, and SpaceX's lock-up ends 8 Dec."
+  "updated": "2026-12-01",
+  "brief": "Tata Sons' board approved a listing plan despite opposition from Tata Trusts, and India has more than 20 IPOs lined up for December. Anthropic closed above $100 for the first time ($106.45) and SpaceX moved back above its IPO price ahead of its 8 Dec lock-up expiry; Dangote Refinery may start trading in Lagos around 8 Dec, and no US IPOs are scheduled this week."
  },
  "ipos": [
   {
    "id": "anthropic",
-   "asOf": "Close 27 Nov 2026",
-   "chg": 10.7,
+   "asOf": "Close 30 Nov 2026",
+   "chg": 28.3,
    "country": "US",
    "cur": "$",
    "date": "2026-11-19",
@@ -16,7 +16,7 @@
    "facts": [
     "Began trading on Nasdaq as ANT on 19 Nov 2026 after pricing at $83.00, above the $70–$78 range; the upsized deal raised about $81.3bn before the banks' option.",
     "The first trade was $111.50, about 34% above the IPO price; the shares then faded and closed at $97.17, up 17.1%, on a day when the main US indices fell about 2%.",
-    "On 20 Nov the shares fell 8.5% to $88.91 and the banks exercised their over-allotment option, lifting IPO proceeds to about $93.5bn. On 24 Nov they closed at $81.91, the first close below the $83 IPO price. On 25 Nov they dropped about 8% early to a low of $73.85, briefly taking the market value below $1tn, then recovered to close at $82.79, still just under the IPO price, as several brokers started coverage with buy-equivalent ratings. On 27 Nov, in a shortened session, they rose 11.0% to $91.88, the highest close since the debut and about 11% above the IPO price.",
+    "On 20 Nov the shares fell 8.5% to $88.91 and the banks exercised their over-allotment option, lifting IPO proceeds to about $93.5bn. On 24 Nov they closed at $81.91, the first close below the $83 IPO price. On 25 Nov they dropped about 8% early to a low of $73.85, briefly taking the market value below $1tn, then recovered to close at $82.79, still just under the IPO price, as several brokers started coverage with buy-equivalent ratings. On 27 Nov, in a shortened session, they rose 11.0% to $91.88, the highest close since the debut and about 11% above the IPO price. On 30 Nov they jumped 15.9% to $106.45, the first close above $100 since the debut, after Dario Amodei said pretraining of the next frontier model would be pushed back by at least six weeks; the stock joins MSCI's global standard indexes from 1 Dec.",
     "Q3 2026 revenue was reported at $17.0bn with a nine-month net loss of $104.0bn. Locked-up shares are released in stages: about 303m more (174m Class A, 129m Class N) become eligible on 15 Dec 2026 and another 303m on 5 Jan 2027, per the prospectus schedule as summarised by The Motley Fool; later releases are tied to earnings dates and can shift."
    ],
    "fin": {
@@ -26,8 +26,8 @@
    },
    "ipoNum": 83,
    "ipoPrice": "$83.00",
-   "last": "$91.88",
-   "lastNum": 91.88,
+   "last": "$106.45",
+   "lastNum": 106.45,
    "lockNote": "Estimate: 180 days after pricing. Releases are staggered; the next is about 15 Dec 2026 (about 303m shares), then 5 Jan 2027",
    "lockupDate": "2027-05-17",
    "name": "Anthropic",
@@ -64,6 +64,14 @@
     "underwriters": "22 banks, led by Goldman Sachs and Morgan Stanley"
    },
    "sources": [
+    {
+     "t": "Unbiased Headlines — ANT closes at $106.45 on 30 Nov",
+     "u": "https://unbiasedheadlines.com/article/anthropic-shares-close-at-10645-as-amodei-publishes-five-point-ai-legislation"
+    },
+    {
+     "t": "Motley Fool — why Anthropic stock is up (30 Nov)",
+     "u": "https://www.fool.com/investing/2026/11/30/why-anthropic-stock-is-up-today/"
+    },
     {
      "t": "Motley Fool — lock-up release schedule (from the prospectus)",
      "u": "https://www.fool.com/investing/2026/11/27/anthropic-s-lock-up-expirations-start-dec-15-here-s-what-investors-should-know-before-then/"
@@ -163,7 +171,7 @@
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2026-11-29",
+   "updated": "2026-12-01",
    "valB": 1090,
    "valText": "About $1.09tn at the 24 Nov close (Kotak Neo)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
@@ -683,8 +691,8 @@
   },
   {
    "id": "spacex",
-   "asOf": "Close 27 Nov 2026 (early close)",
-   "chg": -1,
+   "asOf": "Close 30 Nov 2026",
+   "chg": 2.2,
    "country": "US",
    "cur": "$",
    "date": "2026-06-12",
@@ -692,14 +700,14 @@
    "exchange": "Nasdaq",
    "facts": [
     "Listed 12 Jun 2026, raising about $86bn including the over-allotment, the largest IPO on record at the time.",
-    "Closed day one at $160.95 (+19.2%) and peaked at $225.64 days later. On 24 Nov the shares fell 5.7% to $125.81 after reports that SpaceX and Tesla set up board committees and hired banks to study an all-stock merger; on 25 Nov they hit a low of $112.93 before closing up 1.3% at $127.44, about 6% below the $135 IPO price. No deal or terms have been announced, and some investors warn that an all-stock deal would mean issuing many new shares. On 27 Nov they rose 4.8% to $133.59, about 1% below the IPO price, after Elon Musk pledged SpaceX shares for US children holding 'Trump Accounts'.",
+    "Closed day one at $160.95 (+19.2%) and peaked at $225.64 days later. On 24 Nov the shares fell 5.7% to $125.81 after reports that SpaceX and Tesla set up board committees and hired banks to study an all-stock merger; on 25 Nov they hit a low of $112.93 before closing up 1.3% at $127.44, about 6% below the $135 IPO price. No deal or terms have been announced, and some investors warn that an all-stock deal would mean issuing many new shares. On 27 Nov they rose 4.8% to $133.59, about 1% below the IPO price, after Elon Musk pledged SpaceX shares for US children holding 'Trump Accounts'. On 30 Nov they rose 3.2% to $137.92, a third straight gain and back above the IPO price.",
     "The remaining 180-day lock-up ends 8 Dec 2026.",
     "Sold $32bn of chip-backed bonds on 19 Nov, the largest piece yielding about 8.26%; borrowing costs at that level and local pushback on planned data centres in Arizona and Texas are risks. The FCC has approved its plan for up to 1 million 'Starmind' data-centre satellites, with deployment to begin by November 2033."
    ],
    "ipoNum": 135,
    "ipoPrice": "$135.00",
-   "last": "$133.59",
-   "lastNum": 133.59,
+   "last": "$137.92",
+   "lastNum": 137.92,
    "lockNote": "Up to 797.6m shares",
    "lockupDate": "2026-12-08",
    "name": "SpaceX",
@@ -710,6 +718,10 @@
     "lockup": "180-day lock-up ends 8 Dec 2026 (up to 797.6m shares); Elon Musk's shares stay locked to 12 Jun 2027"
    },
    "sources": [
+    {
+     "t": "JournalArta — SPCX closes at $137.92 on 30 Nov",
+     "u": "https://journalarta.com/en/2026/12/01/spacex-stock-gains-3-24-as-recovery-extends-to-a-third-session/"
+    },
     {
      "t": "Motley Fool — SPCX at $133.59 on 27 Nov",
      "u": "https://www.fool.com/investing/2026/11/27/why-shares-in-spacex-popped-higher-today/"
@@ -773,13 +785,13 @@
    ],
    "stage": "listed",
    "ticker": "SPCX",
-   "updated": "2026-11-28",
+   "updated": "2026-12-01",
    "about": "US rocket and satellite company. It launches satellites and astronauts with its reusable Falcon rockets and runs Starlink, a satellite internet service with millions of subscribers."
   },
   {
    "id": "skhynix",
-   "asOf": "Close 27 Nov 2026 (early close)",
-   "chg": -19.8,
+   "asOf": "Close 30 Nov 2026",
+   "chg": -14.5,
    "country": "South Korea",
    "cur": "$",
    "date": "2026-07-10",
@@ -787,18 +799,22 @@
    "exchange": "Nasdaq",
    "facts": [
     "Listed 10 Jul 2026; the largest US IPO by a foreign company.",
-    "The ADS closed at $119.50 on 27 Nov (+7.5% on the day), about 20% below the $149 IPO price, after sharp swings: it fell to $103.57 on 20 Nov and dropped about 10% again on 25 Nov.",
+    "The ADS closed at $119.50 on 27 Nov (+7.5% on the day), about 20% below the $149 IPO price, after sharp swings: it fell to $103.57 on 20 Nov and dropped about 10% again on 25 Nov. On 30 Nov it closed at $127.46, still about 14% below the IPO price.",
     "Risks: US law firms have announced investor claims over the July IPO disclosures, and memory-chip shares have been volatile in the AI sell-off."
    ],
    "ipoNum": 149,
    "ipoPrice": "$149.00",
-   "last": "$119.50",
-   "lastNum": 119.5,
+   "last": "$127.46",
+   "lastNum": 127.46,
    "name": "SK hynix (ADS)",
    "raise": "$26.51bn",
    "region": "other",
    "sector": "Memory chips",
    "sources": [
+    {
+     "t": "Massive — SKHY close 30 Nov",
+     "u": "https://massive.com/quote/skhy"
+    },
     {
      "t": "Stock Analysis — SKHY close 27 Nov",
      "u": "https://stockanalysis.com/stocks/skhy/"
@@ -814,7 +830,7 @@
    ],
    "stage": "listed",
    "ticker": "SKHY",
-   "updated": "2026-11-30",
+   "updated": "2026-12-01",
    "about": "South Korean maker of memory chips (DRAM and NAND), including the high-bandwidth memory used in AI chips. The US listing is in ADS form: certificates that represent its Korean shares."
   },
   {
@@ -1552,9 +1568,92 @@
    ],
    "updated": "2026-11-30",
    "about": "Walmart-backed Indian digital payments app, one of the biggest for India's UPI instant-payment system, also offering insurance, lending and investments."
+  },
+  {
+   "id": "tata-sons",
+   "name": "Tata Sons",
+   "ticker": "",
+   "exchange": "NSE · BSE (expected)",
+   "sector": "Conglomerate holding company",
+   "country": "India",
+   "region": "other",
+   "stage": "prep",
+   "window": "later",
+   "when": "No timetable; board approved a listing plan (reported 1 Dec 2026), which goes to the RBI next",
+   "valB": 0,
+   "valText": "Not disclosed (Tata group described as a $185bn conglomerate)",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "about": "The private holding company at the top of India's Tata group, which owns stakes in businesses ranging from cars and steel to IT services, chemicals and consumer brands. It earns mainly dividends from those companies and brand fees for use of the Tata name.",
+   "facts": [
+    "Tata Sons' board approved a plan to list the company, Bloomberg reported on 1 Dec 2026, and will send an implementation plan to the Reserve Bank of India, which says the group's holding company must list as a large non-bank lender.",
+    "Tata Trusts, which owns 66% of Tata Sons, objects and has gone to court; a judge refused immediate relief but said decisions depend on the case's outcome, with a Bombay High Court hearing on 21 Jan 2027.",
+    "The SP Group holds 18.4%, and the board agreed to look for a way for it to reduce that stake. No size, structure or date has been announced."
+   ],
+   "sources": [
+    {
+     "t": "The National (Bloomberg) — Tata Sons board pushes ahead with IPO plans",
+     "u": "https://www.thenationalnews.com/business/markets/2026/12/01/tata-group-shares-surge-as-parent-tata-sons-board-pushes-ahead-with-ipo-plans/"
+    }
+   ],
+   "updated": "2026-12-01"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-01-tata-sons-listing",
+   "date": "2026-12-01",
+   "title": "Tata Sons board backs a listing despite Tata Trusts' objection",
+   "summary": "The holding company of India's Tata group approved a listing plan to send to the central bank, lifting Tata group shares, while its 66% owner Tata Trusts challenges the move in court.",
+   "ipo": "tata-sons",
+   "source": "The National (Bloomberg)",
+   "url": "https://www.thenationalnews.com/business/markets/2026/12/01/tata-group-shares-surge-as-parent-tata-sons-board-pushes-ahead-with-ipo-plans/"
+  },
+  {
+   "id": "2026-12-01-india-december-rush",
+   "date": "2026-12-01",
+   "title": "India lines up 20+ IPOs for a possibly record December",
+   "summary": "More than 20 Indian companies plan to go public in December after about $16bn of foreign inflows in November, which could beat the 2024 record of 37 deals in a month.",
+   "ipo": "",
+   "source": "NewsBytes",
+   "url": "https://www.newsbytesapp.com/news/business/december-2026-could-top-indian-ipo-records-amid-foreign-inflows/tldr"
+  },
+  {
+   "id": "2026-11-30-ant-close-above-100",
+   "date": "2026-11-30",
+   "title": "Anthropic closes above $100 for the first time",
+   "summary": "Anthropic shares rose 15.9% to $106.45, about 28% above the $83 IPO price, and the stock joins MSCI's global standard indexes from 1 Dec.",
+   "ipo": "anthropic",
+   "source": "Unbiased Headlines",
+   "url": "https://unbiasedheadlines.com/article/anthropic-shares-close-at-10645-as-amodei-publishes-five-point-ai-legislation"
+  },
+  {
+   "id": "2026-11-30-ant-pretraining-delay",
+   "date": "2026-11-30",
+   "title": "Amodei delays next model's pretraining; shares climb",
+   "summary": "Anthropic's CEO said pretraining of its next frontier model will start at least six weeks later, which investors appeared to take as a sign of spending discipline.",
+   "ipo": "anthropic",
+   "source": "The Motley Fool",
+   "url": "https://www.fool.com/investing/2026/11/30/why-anthropic-stock-is-up-today/"
+  },
+  {
+   "id": "2026-11-30-spcx-back-above-ipo",
+   "date": "2026-11-30",
+   "title": "SpaceX back above its IPO price",
+   "summary": "SpaceX shares rose 3.2% to $137.92, a third straight gain, a week before the 8 Dec lock-up expiry.",
+   "ipo": "spacex",
+   "source": "JournalArta",
+   "url": "https://journalarta.com/en/2026/12/01/spacex-stock-gains-3-24-as-recovery-extends-to-a-third-session/"
+  },
+  {
+   "id": "2026-11-30-skhy-gains",
+   "date": "2026-11-30",
+   "title": "SK hynix ADS climbs to $127.46",
+   "summary": "The SK hynix ADS closed at $127.46 on 30 Nov, up about 7% from Friday but still about 14% below its $149 IPO price.",
+   "ipo": "skhynix",
+   "source": "Massive",
+   "url": "https://massive.com/quote/skhy"
+  },
   {
    "id": "2026-11-30-dangote-listing",
    "date": "2026-11-30",
