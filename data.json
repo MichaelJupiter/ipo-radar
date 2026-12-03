@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-02",
-  "brief": "Dangote Petroleum Refinery listed in Lagos on 1 Dec, a week ahead of the provisional date, and closed its first day at ₦629, 19.8% above the ₦525 offer price (about $57bn market value). Anthropic rose to a record close of $110.76; SpaceX faces a lock-up release of up to 798m shares on 8 Dec and Anthropic one of about 303m on 15 Dec."
+  "updated": "2026-12-03",
+  "brief": "Dangote Petroleum Refinery gave back 10% on its second day, closing at ₦566.10, still about 8% above the ₦525 offer price. Tommy's Zagreb offer (€83–€93 a share) closes on 4 Dec, SpaceX faces a lock-up release of up to 798m shares on 8 Dec and Anthropic one of about 303m on 15 Dec; the US IPO calendar remains quiet."
  },
  "ipos": [
   {
@@ -1261,7 +1261,7 @@
    "facts": [
     "Croatian supermarket chain offering up to 2.15m ordinary shares, roughly a quarter of the company, in a public offer on the Zagreb Stock Exchange that runs from 23 Nov to 4 Dec 2026.",
     "All 8,544,330 shares are to be listed on the exchange's regulated market; the regulator HANFA approved the prospectus on 9 Nov 2026.",
-    "The company says the money is for new stores, acquisitions in Croatia and the wider region, and more production capacity. Risks: the offer price and first trading day were not found in the sources checked, staff costs are rising (up 8.8% in the first eight months of 2026), and the Zagreb market is small, which can limit trading."
+    "The company says the money is for new stores, acquisitions in Croatia and the wider region, and more production capacity. Risks: the final price within the €83–€93 range and the first trading day had not been announced in the sources checked, staff costs are rising (up 8.8% in the first eight months of 2026), and the Zagreb market is small, which can limit trading."
    ],
    "fin": {
     "growth": "+9.5% (first 8 months of 2026)",
@@ -1270,7 +1270,7 @@
    },
    "name": "Tommy",
    "raise": "€180m–€200m (company target)",
-   "range": "Not set",
+   "range": "€83–€93 per share",
    "region": "eu",
    "sector": "Grocery retail",
    "sources": [
@@ -1285,11 +1285,15 @@
     {
      "t": "Biznis.rs — up to 2.15m shares on offer",
      "u": "https://biznis.rs/novac/berza/kompanija-tommy-pred-izlaskom-na-zagrebacku-berzu/"
+    },
+    {
+     "t": "Biznis.rs — public offer opens, price range €83–€93, ends 4 Dec",
+     "u": "https://biznis.rs/novac/pocela-javna-ponuda-akcija-tommy-grupe/"
     }
    ],
    "stage": "pricing",
    "ticker": "",
-   "updated": "2026-11-29",
+   "updated": "2026-12-03",
    "valB": 0,
    "valText": "Not disclosed",
    "when": "Public offer runs 23 Nov–4 Dec 2026; first trading day not yet announced",
@@ -1620,6 +1624,7 @@
    "facts": [
     "Began trading on the Nigerian Exchange as DANGREF on 1 Dec 2026 after a public offer at ₦525 per share; it is the largest listing so far on the Nigerian market.",
     "The shares reached ₦682.10 during the first session (about 30% above the offer price) and closed at ₦629, up 19.8%. For IPO debuts the exchange had just suspended its usual 10% daily price limit.",
+    "On its second trading day, 2 Dec 2026, the stock fell 10% to ₦566.10, still about 8% above the ₦525 offer price.",
     "The company announced a ₦16-per-share interim dividend payable in US dollars and said a total dividend of at least ₦5tn would be put to shareholders, subject to approval.",
     "Risks: Aliko Dangote keeps control, the dividend depends on currency conversion at a rate not yet disclosed, and results depend on crude supply and fuel prices in a volatile market."
    ],
@@ -1631,12 +1636,16 @@
    "cur": "₦",
    "ipoNum": 525,
    "day1Num": 629,
-   "lastNum": 629,
+   "lastNum": 566.1,
    "ipoPrice": "₦525",
-   "last": "₦629",
-   "chg": 19.8,
-   "asOf": "Close 1 Dec 2026",
+   "last": "₦566.10",
+   "chg": 7.8,
+   "asOf": "Close 2 Dec 2026",
    "sources": [
+    {
+     "t": "Reuters via Political Economist — shares close 10% lower on day two at ₦566.10",
+     "u": "https://politicaleconomistng.com/nigerias-dangote-refinery-shares-close-10-lower-on-second-trading-day-after-record-ipo/"
+    },
     {
      "t": "Nairametrics — shares close first day at ₦629",
      "u": "https://nairametrics.com/2026/12/01/dangote-refinery-shares-surge-19-8-to-close-first-trading-day-at-n629/"
@@ -1658,10 +1667,64 @@
      "u": "https://www.pulse.ng/story/dangote-refinery-ngx-listing-valuation-dividends-2026120113441921362"
     }
    ],
-   "updated": "2026-12-02"
+   "updated": "2026-12-03"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-03-tommy-offer-closes",
+   "date": "2026-12-03",
+   "title": "Tommy offer closes 4 Dec",
+   "summary": "The Croatian grocer's public offer on the Zagreb Stock Exchange ends on 4 Dec with a price range of €83 to €93 per share; a listing date has not been announced.",
+   "ipo": "tommy",
+   "source": "Biznis.rs",
+   "url": "https://biznis.rs/novac/pocela-javna-ponuda-akcija-tommy-grupe/"
+  },
+  {
+   "id": "2026-12-02-dangote-value",
+   "date": "2026-12-02",
+   "title": "Dangote Refinery valued at about $57bn after first day",
+   "summary": "At the ₦629 close the refinery was worth about ₦78.9tn ($57.2bn), lifting Aliko Dangote’s fortune by about $29bn in a day according to the Bloomberg index.",
+   "ipo": "dangote",
+   "source": "BusinessDay",
+   "url": "https://businessday.ng/markets/article/dangote-sees-worlds-biggest-one-day-wealth-gain-after-refinery-listing-overtake-musks-record"
+  },
+  {
+   "id": "2026-12-02-dangote-day-two",
+   "date": "2026-12-02",
+   "title": "Dangote Refinery falls 10% on day two",
+   "summary": "Dangote Refinery shares closed at ₦566.10 on their second session, down from ₦629 at the debut but still about 8% above the ₦525 offer price.",
+   "ipo": "dangote",
+   "source": "Reuters via Political Economist",
+   "url": "https://politicaleconomistng.com/nigerias-dangote-refinery-shares-close-10-lower-on-second-trading-day-after-record-ipo/"
+  },
+  {
+   "id": "2026-12-02-ant-cfo-sale",
+   "date": "2026-12-02",
+   "title": "Anthropic CFO sells about $75m of stock",
+   "summary": "A Form 4 shows CFO Krishna Rao sold 830,000 Class A shares at an average of about $90.60 on 27 Nov, using a prospectus exception that let officers sell part of their locked-up stock.",
+   "ipo": "anthropic",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/02/anthropics-cfo-sold-75-million-of-stock-just-8-days-after-the-ipo/"
+  },
+  {
+   "id": "2026-12-02-hk-11-month-tally",
+   "date": "2026-12-02",
+   "title": "Hong Kong listings up 40% this year",
+   "summary": "Hong Kong had 130 new listings raising HK$410.3bn in January to November 2026, up 39.8% in number and 57.3% in funds raised from a year earlier.",
+   "ipo": "",
+   "source": "Zhitong Finance via Longbridge",
+   "url": "https://longbridge.com/en/news/307441603"
+  },
+  {
+   "id": "2026-12-02-research-alliance-v",
+   "date": "2026-12-02",
+   "title": "Healthcare SPAC raises $62m",
+   "summary": "Research Alliance V, a blank-cheque company aiming at healthcare deals, priced a $62m US IPO.",
+   "ipo": "",
+   "source": "Renaissance Capital",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122956/spac-research-alliance-v-prices-62-million-ipo-targeting-healthcare"
+  },
   {
    "id": "2026-12-01-tata-sons-listing",
    "date": "2026-12-01",
@@ -1679,6 +1742,60 @@
    "ipo": "",
    "source": "NewsBytes",
    "url": "https://www.newsbytesapp.com/news/business/december-2026-could-top-indian-ipo-records-amid-foreign-inflows/tldr"
+  },
+  {
+   "id": "2026-12-01-dangote-debut",
+   "date": "2026-12-01",
+   "title": "Dangote Refinery jumps 19.8% on Lagos debut",
+   "summary": "Dangote Petroleum Refinery began trading on the Nigerian Exchange on 1 Dec, a week earlier than the provisional 8 Dec date, and closed at ₦629 versus the ₦525 offer price after touching ₦682.10.",
+   "ipo": "dangote",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/01/dangote-refinery-shares-surge-19-8-to-close-first-trading-day-at-n629/"
+  },
+  {
+   "id": "2026-12-01-ngx-ipo-price-limits",
+   "date": "2026-12-01",
+   "title": "Nigerian Exchange drops price caps for IPO debuts",
+   "summary": "A regulator circular dated 30 Nov suspended the 10% daily price limit and related trading halts for newly listed IPO shares on their first day.",
+   "ipo": "dangote",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/01/ngx-scraps-first-day-ipo-price-limits-dangote-refinery-shares-could-soar-unrestricted/"
+  },
+  {
+   "id": "2026-12-01-ant-110",
+   "date": "2026-12-01",
+   "title": "Anthropic closes at a new high of $110.76",
+   "summary": "Anthropic shares rose 4.1% on 1 Dec to $110.76, about 33% above the $83 IPO price, with about 303m shares due to become sellable on 15 Dec.",
+   "ipo": "anthropic",
+   "source": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/66400"
+  },
+  {
+   "id": "2026-12-01-india-encube-integris",
+   "date": "2026-12-01",
+   "title": "Encube Ethicals and Integris Medtech lead India’s busy IPO week",
+   "summary": "Encube Ethicals (about ₹2,831 crore, open 3–7 Dec) and Integris Medtech (about ₹1,113 crore, ₹450–473, open 4–8 Dec) head a week of seven Indian issues.",
+   "ipo": "",
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/business/ipo-alert-matangi-rubber-swara-baby-products-encube-ethicals-among-7-issues-to-open-enn26120102741"
+  },
+  {
+   "id": "2026-12-01-november-us-recap",
+   "date": "2026-12-01",
+   "title": "November US IPOs raised $81.7bn",
+   "summary": "Renaissance Capital counted three IPOs raising a combined $81.7bn in November, a total dominated by Anthropic's listing.",
+   "ipo": "anthropic",
+   "source": "Renaissance Capital",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122947/renaissance-capital’s-november-ipo-market-update"
+  },
+  {
+   "id": "2026-12-01-gde-withdraws",
+   "date": "2026-12-01",
+   "title": "Hong Kong builder pulls US IPO",
+   "summary": "Hong Kong construction firm Global Development Engineering withdrew its planned $17m US listing.",
+   "ipo": "",
+   "source": "Renaissance Capital",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122937/hong-kong-construction-firm-global-development-engineering-withdraws-17"
   },
   {
    "id": "2026-11-30-ant-close-above-100",
@@ -2543,51 +2660,6 @@
    "summary": "OpenAI, Databricks, Kraken, Plaid and Monzo are now mostly 2027 stories; Oura postponed near quarter end.",
    "title": "Most of the big pipeline has slipped to 2027",
    "url": "https://dealroom.net/blog/upcoming-recent-ipos"
-  },
-  {
-   "id": "2026-12-01-dangote-debut",
-   "date": "2026-12-01",
-   "title": "Dangote Refinery jumps 19.8% on Lagos debut",
-   "summary": "Dangote Petroleum Refinery began trading on the Nigerian Exchange on 1 Dec, a week earlier than the provisional 8 Dec date, and closed at ₦629 versus the ₦525 offer price after touching ₦682.10.",
-   "ipo": "dangote",
-   "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/12/01/dangote-refinery-shares-surge-19-8-to-close-first-trading-day-at-n629/"
-  },
-  {
-   "id": "2026-12-01-ngx-ipo-price-limits",
-   "date": "2026-12-01",
-   "title": "Nigerian Exchange drops price caps for IPO debuts",
-   "summary": "A regulator circular dated 30 Nov suspended the 10% daily price limit and related trading halts for newly listed IPO shares on their first day.",
-   "ipo": "dangote",
-   "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/12/01/ngx-scraps-first-day-ipo-price-limits-dangote-refinery-shares-could-soar-unrestricted/"
-  },
-  {
-   "id": "2026-12-02-dangote-value",
-   "date": "2026-12-02",
-   "title": "Dangote Refinery valued at about $57bn after first day",
-   "summary": "At the ₦629 close the refinery was worth about ₦78.9tn ($57.2bn), lifting Aliko Dangote’s fortune by about $29bn in a day according to the Bloomberg index.",
-   "ipo": "dangote",
-   "source": "BusinessDay",
-   "url": "https://businessday.ng/markets/article/dangote-sees-worlds-biggest-one-day-wealth-gain-after-refinery-listing-overtake-musks-record"
-  },
-  {
-   "id": "2026-12-01-ant-110",
-   "date": "2026-12-01",
-   "title": "Anthropic closes at a new high of $110.76",
-   "summary": "Anthropic shares rose 4.1% on 1 Dec to $110.76, about 33% above the $83 IPO price, with about 303m shares due to become sellable on 15 Dec.",
-   "ipo": "anthropic",
-   "source": "TokenPost",
-   "url": "https://www.tokenpost.com/news/investing/66400"
-  },
-  {
-   "id": "2026-12-01-india-encube-integris",
-   "date": "2026-12-01",
-   "title": "Encube Ethicals and Integris Medtech lead India’s busy IPO week",
-   "summary": "Encube Ethicals (about ₹2,831 crore, open 3–7 Dec) and Integris Medtech (about ₹1,113 crore, ₹450–473, open 4–8 Dec) head a week of seven Indian issues.",
-   "ipo": "",
-   "source": "ETV Bharat",
-   "url": "https://www.etvbharat.com/en/business/ipo-alert-matangi-rubber-swara-baby-products-encube-ethicals-among-7-issues-to-open-enn26120102741"
   }
  ]
 }
