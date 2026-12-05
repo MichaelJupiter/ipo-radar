@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-04",
-  "brief": "Anthropic hit a record close of $122.18 on 3 Dec (+47% vs its $83 IPO price) and is set to join the Nasdaq-100 early. Tommy's Zagreb offer closed on 4 Dec, with pricing expected 7 Dec and trading 9 Dec; SpaceX faces a release of up to 798m locked-up shares on 8 Dec. Dangote refinery briefly touched its ₦525 IPO price before closing at ₦564.80."
+  "updated": "2026-12-05",
+  "brief": "AI stocks sold off on 4 Dec after a WSJ report on OpenAI revenue: Anthropic fell 5% to $114.71 (still +38% vs its $83 IPO), Cerebras dropped 17.7% and SpaceX slipped below its $135 IPO price ahead of the 8 Dec lock-up release. Tommy prices its Zagreb IPO on 7 Dec (range €83–€93) and should start trading 9 Dec; Anthropic joins the Nasdaq-100 on 21 Dec."
  },
  "ipos": [
   {
    "id": "anthropic",
-   "asOf": "Close 3 Dec 2026",
-   "chg": 47.2,
+   "asOf": "Close 4 Dec 2026",
+   "chg": 38.2,
    "country": "US",
    "cur": "$",
    "date": "2026-11-19",
@@ -26,8 +26,8 @@
    },
    "ipoNum": 83,
    "ipoPrice": "$83.00",
-   "last": "$122.18",
-   "lastNum": 122.18,
+   "last": "$114.71",
+   "lastNum": 114.71,
    "lockNote": "Estimate: 180 days after pricing. Releases are staggered; the next is about 15 Dec 2026 (about 303m shares), then 5 Jan 2027",
    "lockupDate": "2027-05-17",
    "name": "Anthropic",
@@ -175,11 +175,19 @@
     {
      "t": "Crypto Briefing — Anthropic closes at record $122.18",
      "u": "https://cryptobriefing.com/anthropic-shares-record-high-after-ipo-slump/"
+    },
+    {
+     "t": "Longbridge — ANT closes at $114.71 on 4 Dec",
+     "u": "https://longbridge.com/en/news/307773728"
+    },
+    {
+     "t": "Disruption Banking — Nasdaq-100 entry effective 21 Dec",
+     "u": "https://www.disruptionbanking.com/2026/12/04/why-did-anthropics-shares-drop-after-nasdaq-100-inclusion-announcement/"
     }
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "valB": 1090,
    "valText": "About $1.09tn at the 24 Nov close (Kotak Neo)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
@@ -699,8 +707,8 @@
   },
   {
    "id": "spacex",
-   "asOf": "Close 3 Dec 2026",
-   "chg": 2.8,
+   "asOf": "Close 4 Dec 2026",
+   "chg": -2.2,
    "country": "US",
    "cur": "$",
    "date": "2026-06-12",
@@ -714,8 +722,8 @@
    ],
    "ipoNum": 135,
    "ipoPrice": "$135.00",
-   "last": "$138.74",
-   "lastNum": 138.74,
+   "last": "$132.01",
+   "lastNum": 132.01,
    "lockNote": "Up to 797.6m shares",
    "lockupDate": "2026-12-08",
    "name": "SpaceX",
@@ -793,11 +801,15 @@
     {
      "t": "Gotrade — SpaceX falls 0.8% to $138.74 (3 Dec)",
      "u": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-4-2026/"
+    },
+    {
+     "t": "Motley Fool — SPCX quote, close 4 Dec",
+     "u": "https://fool.com/investing/2026/12/01/why-cerebras-systems-stock-skyrocketed-today"
     }
    ],
    "stage": "listed",
    "ticker": "SPCX",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "about": "US rocket and satellite company. It launches satellites and astronauts with its reusable Falcon rockets and runs Starlink, a satellite internet service with millions of subscribers."
   },
   {
@@ -847,8 +859,8 @@
   },
   {
    "id": "cerebras",
-   "asOf": "Close 20 Nov 2026",
-   "chg": -55.3,
+   "asOf": "Close 4 Dec 2026",
+   "chg": -43.0,
    "country": "US",
    "cur": "$",
    "date": "2026-05-14",
@@ -865,8 +877,8 @@
    },
    "ipoNum": 185,
    "ipoPrice": "$185.00",
-   "last": "$82.67",
-   "lastNum": 82.67,
+   "last": "$105.36",
+   "lastNum": 105.36,
    "name": "Cerebras Systems",
    "raise": "$5.55bn",
    "region": "us",
@@ -887,11 +899,15 @@
     {
      "t": "Stock Analysis — all 2026 IPOs",
      "u": "https://stockanalysis.com/ipos/2026/"
+    },
+    {
+     "t": "Motley Fool — CBRS quote, close 4 Dec; Nvidia collaboration (1 Dec)",
+     "u": "https://fool.com/investing/2026/12/01/why-cerebras-systems-stock-skyrocketed-today"
     }
    ],
    "stage": "listed",
    "ticker": "CBRS",
-   "updated": "2026-11-22",
+   "updated": "2026-12-05",
    "about": "US chipmaker that builds very large, wafer-sized processors designed to train and run AI models, and sells AI computing as a cloud service."
   },
   {
@@ -1650,11 +1666,11 @@
    "cur": "₦",
    "ipoNum": 525,
    "day1Num": 629,
-   "lastNum": 564.8,
+   "lastNum": 601,
    "ipoPrice": "₦525",
-   "last": "₦564.80",
-   "chg": 7.6,
-   "asOf": "Close 3 Dec 2026",
+   "last": "₦601.00",
+   "chg": 14.5,
+   "asOf": "Close 4 Dec 2026",
    "sources": [
     {
      "t": "Reuters via Political Economist — shares close 10% lower on day two at ₦566.10",
@@ -1687,9 +1703,13 @@
     {
      "t": "Reuters via TradingView — shares fall close to IPO price",
      "u": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47E0KA:0-nigeria-s-dangote-refinery-shares-fall-to-within-touching-distance-of-ipo-price/"
+    },
+    {
+     "t": "Okay News — Dangote refinery rebounds 6.41% to ₦601",
+     "u": "https://www.okaynews.com/dangote-refinery-shares-rebound-6-41-to-%E2%82%A6601-as-ngx-rises/"
     }
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "id": "memblaze",
@@ -1726,9 +1746,104 @@
     }
    ],
    "updated": "2026-12-04"
+  },
+  {
+   "id": "bk-holding",
+   "name": "BK Holding Group",
+   "ticker": "",
+   "exchange": "London Stock Exchange (AIM)",
+   "sector": "Residential real estate and construction",
+   "country": "Georgia",
+   "region": "eu",
+   "stage": "filed",
+   "window": "2026",
+   "when": "Announced plans (4 Dec) to list on AIM, with admission targeted for late December 2026; timing may change",
+   "valB": 0,
+   "valText": "Not disclosed",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "about": "London-registered group that builds and develops housing in Tbilisi, Georgia. It makes money by selling apartments it develops under its White Square brand and by doing construction work through BK Construction.",
+   "facts": [
+    "Plans to join AIM, the London Stock Exchange market for smaller growth companies.",
+    "Offer size, valuation and banks have not been disclosed.",
+    "Risks: a small-cap listing tied to a single property market (Tbilisi), exposure to Georgian economic and currency conditions, and thin trading typical of AIM."
+   ],
+   "fin": {
+    "rev": "Not disclosed"
+   },
+   "sources": [
+    {
+     "t": "Alliance News via MarketScreener — BK Holding plans December London IPO",
+     "u": "https://www.marketscreener.com/news/real-estate-and-construction-firm-bk-holding-plans-december-london-ipo-ce7851d2df88f327"
+    }
+   ],
+   "updated": "2026-12-05"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-04-ant-openai-slide",
+   "date": "2026-12-04",
+   "title": "Anthropic drops 5% on OpenAI revenue report",
+   "summary": "Anthropic closed at $114.71 on 4 Dec after a WSJ report that OpenAI missed internal revenue targets hit AI stocks.",
+   "ipo": "anthropic",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/307773728"
+  },
+  {
+   "id": "2026-12-04-ant-ndx-date",
+   "date": "2026-12-04",
+   "title": "Anthropic joins Nasdaq-100 before the open on 21 Dec",
+   "summary": "Nasdaq set Anthropic’s fast-entry inclusion in the Nasdaq-100 for 21 Dec, with full reconstitution results due after the close on 11 Dec.",
+   "ipo": "anthropic",
+   "source": "Disruption Banking",
+   "url": "https://www.disruptionbanking.com/2026/12/04/why-did-anthropics-shares-drop-after-nasdaq-100-inclusion-announcement/"
+  },
+  {
+   "id": "2026-12-04-cerebras-slide",
+   "date": "2026-12-04",
+   "title": "Cerebras sinks 17.7% in AI sell-off",
+   "summary": "Cerebras closed at $105.36 on 4 Dec, giving back gains from a 1 Dec jump on an Nvidia collaboration.",
+   "ipo": "cerebras",
+   "source": "Motley Fool",
+   "url": "https://fool.com/investing/2026/12/01/why-cerebras-systems-stock-skyrocketed-today"
+  },
+  {
+   "id": "2026-12-04-spacex-falls",
+   "date": "2026-12-04",
+   "title": "SpaceX falls 4.9% before Monday unlock",
+   "summary": "SpaceX closed at $132.01 on 4 Dec, just below its $135 IPO price, ahead of the 8 Dec lock-up release.",
+   "ipo": "spacex",
+   "source": "Motley Fool",
+   "url": "https://fool.com/investing/2026/12/01/why-cerebras-systems-stock-skyrocketed-today"
+  },
+  {
+   "id": "2026-12-04-dangote-rebound",
+   "date": "2026-12-04",
+   "title": "Dangote refinery rebounds to ₦601",
+   "summary": "Dangote refinery shares rose 6.41% to ₦601 on 4 Dec after sliding toward the ₦525 offer price earlier in the week.",
+   "ipo": "dangote",
+   "source": "Okay News",
+   "url": "https://www.okaynews.com/dangote-refinery-shares-rebound-6-41-to-%E2%82%A6601-as-ngx-rises/"
+  },
+  {
+   "id": "2026-12-04-bk-holding-aim",
+   "date": "2026-12-04",
+   "title": "Georgian developer BK Holding plans AIM float",
+   "summary": "BK Holding Group, a Tbilisi housing developer and builder, intends to list on London’s AIM in late December.",
+   "ipo": "bk-holding",
+   "source": "Alliance News via MarketScreener",
+   "url": "https://www.marketscreener.com/news/real-estate-and-construction-firm-bk-holding-plans-december-london-ipo-ce7851d2df88f327"
+  },
+  {
+   "id": "2026-12-04-china-ai-ipo-halt",
+   "date": "2026-12-04",
+   "title": "StepFun and Infinigence halt Hong Kong IPO plans",
+   "summary": "Reuters reports two Shanghai-backed AI firms paused listing plans after the city’s party chief was placed under investigation.",
+   "ipo": "",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://ca.finance.yahoo.com/news/exclusive-chinese-ai-firms-halt-100836850.html"
+  },
   {
    "id": "2026-12-03-ant-record",
    "date": "2026-12-03",
