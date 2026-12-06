@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-05",
-  "brief": "AI stocks sold off on 4 Dec after a WSJ report on OpenAI revenue: Anthropic fell 5% to $114.71 (still +38% vs its $83 IPO), Cerebras dropped 17.7% and SpaceX slipped below its $135 IPO price ahead of the 8 Dec lock-up release. Tommy prices its Zagreb IPO on 7 Dec (range €83–€93) and should start trading 9 Dec; Anthropic joins the Nasdaq-100 on 21 Dec."
+  "updated": "2026-12-06",
+  "brief": "A quiet weekend: Tommy prices its Zagreb IPO on 7 Dec after demand of about €220m covered the full €83–€93 offer, with trading expected from 9 Dec. SpaceX ($132.01, below its $135 IPO price) faces the release of up to 797.6m locked-up shares after the close on 8 Dec; Anthropic ($114.71, +38%) joins the Nasdaq-100 on 21 Dec."
  },
  "ipos": [
   {
@@ -724,7 +724,7 @@
    "ipoPrice": "$135.00",
    "last": "$132.01",
    "lastNum": 132.01,
-   "lockNote": "Up to 797.6m shares",
+   "lockNote": "Up to 797.6m shares become eligible for sale after the close on 8 Dec; an extra early release of up to 328.4m shares did not trigger; Elon Musk's 6bn+ shares stay locked until June 2027",
    "lockupDate": "2026-12-08",
    "name": "SpaceX",
    "raise": "~$86bn",
@@ -805,11 +805,15 @@
     {
      "t": "Motley Fool — SPCX quote, close 4 Dec",
      "u": "https://fool.com/investing/2026/12/01/why-cerebras-systems-stock-skyrocketed-today"
+    },
+    {
+     "t": "Motley Fool via Mitrade — sizing up SpaceX's lock-up expiry (4 Dec)",
+     "u": "https://www.mitrade.com/insights/news/live-news/article-8-2295846-20261204"
     }
    ],
    "stage": "listed",
    "ticker": "SPCX",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "about": "US rocket and satellite company. It launches satellites and astronauts with its reusable Falcon rockets and runs Starlink, a satellite internet service with millions of subscribers."
   },
   {
@@ -1285,6 +1289,7 @@
    "facts": [
     "Croatian supermarket chain offering up to 2.15m ordinary shares, roughly a quarter of the company, in a public offer on the Zagreb Stock Exchange that runs from 23 Nov to 4 Dec 2026.",
     "All 8,544,330 shares are to be listed on the exchange's regulated market; the regulator HANFA approved the prospectus on 9 Nov 2026.",
+    "A day before the offer closed, investors had put in orders for all 2.15m shares on offer, about €220m in total demand, according to Biznis.rs; the final price is set by management after the offer closes.",
     "The company says the money is for new stores, acquisitions in Croatia and the wider region, and more production capacity. Risks: the final price within the €83–€93 range is not yet set and the expected 7 Dec pricing and 9 Dec first trading dates come from a data provider, not the company, staff costs are rising (up 8.8% in the first eight months of 2026), and the Zagreb market is small, which can limit trading."
    ],
    "fin": {
@@ -1317,14 +1322,18 @@
     {
      "t": "IPOX — Tommy IPO calendar entry (expected dates)",
      "u": "https://www.ipox.com/ipo-calendar/tommy"
+    },
+    {
+     "t": "Biznis.rs — Tommy Grupa draws about €220m of investor interest (4 Dec)",
+     "u": "https://biznis.rs/vesti/region/tommy-grupa-prikupila-interes-investitora-od-220-miliona-evra/"
     }
    ],
    "stage": "pricing",
    "ticker": "",
-   "updated": "2026-12-04",
+   "updated": "2026-12-06",
    "valB": 0,
    "valText": "Not disclosed",
-   "when": "Public offer closed 4 Dec 2026; pricing expected 7 Dec and first trading 9 Dec (IPOX, may change)",
+   "when": "Public offer closed 4 Dec 2026 with demand covering the full offer; pricing expected 7 Dec and first trading 9 Dec (may change)",
    "window": "now",
    "about": "Croatian supermarket chain with stores mainly along the Adriatic coast and in Dalmatia.",
    "priceDate": "2026-12-07",
@@ -1781,6 +1790,33 @@
   }
  ],
  "news": [
+  {
+   "id": "2026-12-04-tommy-demand",
+   "date": "2026-12-04",
+   "title": "Tommy IPO demand reaches about €220m",
+   "summary": "Orders for the Croatian grocer's Zagreb offer covered all 2.15m shares on offer, worth about €220m, a day before the books closed.",
+   "ipo": "tommy",
+   "source": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/region/tommy-grupa-prikupila-interes-investitora-od-220-miliona-evra/"
+  },
+  {
+   "id": "2026-12-04-spacex-unlock-size",
+   "date": "2026-12-04",
+   "title": "SpaceX lock-up: 797.6m shares free after 8 Dec",
+   "summary": "The last standard lock-up ends after the close on 8 Dec, while an extra early release did not trigger because the stock never traded 30% above its IPO price.",
+   "ipo": "spacex",
+   "source": "Motley Fool (via Mitrade)",
+   "url": "https://www.mitrade.com/insights/news/live-news/article-8-2295846-20261204"
+  },
+  {
+   "id": "2026-12-04-football-manager-spac",
+   "date": "2026-12-04",
+   "title": "Football Manager SPAC prices downsized $80m IPO",
+   "summary": "A blank-cheque company aiming to buy into European football raised $80m in a US IPO, less than the $100m it first filed for.",
+   "ipo": "",
+   "source": "Renaissance Capital",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/123003/football-manager-spac-prices-downsized-80-million-us-ipo-targeting"
+  },
   {
    "id": "2026-12-04-ant-openai-slide",
    "date": "2026-12-04",
