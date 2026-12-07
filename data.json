@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-06",
-  "brief": "A quiet weekend: Tommy prices its Zagreb IPO on 7 Dec after demand of about €220m covered the full €83–€93 offer, with trading expected from 9 Dec. SpaceX ($132.01, below its $135 IPO price) faces the release of up to 797.6m locked-up shares after the close on 8 Dec; Anthropic ($114.71, +38%) joins the Nasdaq-100 on 21 Dec."
+  "updated": "2026-12-07",
+  "brief": "Tommy is due to announce its final Zagreb IPO price today within €83–€93, with trading planned from 9 Dec. Up to 797.6m locked-up SpaceX shares can be sold after the close on 8 Dec, while the US calendar is empty this week; in India, OYO parent PRISM opens a scaled-down Rs 3,350 crore IPO on 11 Dec."
  },
  "ipos": [
   {
@@ -1326,14 +1326,22 @@
     {
      "t": "Biznis.rs — Tommy Grupa draws about €220m of investor interest (4 Dec)",
      "u": "https://biznis.rs/vesti/region/tommy-grupa-prikupila-interes-investitora-od-220-miliona-evra/"
+    },
+    {
+     "t": "Fondovi.hr — Tommy IPO valuation at the price range",
+     "u": "https://www.fondovi.hr/clanak/tommy-ipo-analiza-dionice-vrednovanje-dividenda"
+    },
+    {
+     "t": "Severint — Tommy before pricing (ticker TMY-R-A, trading 9 Dec)",
+     "u": "https://www.severint.net/2026/12/07/tommy-ipo-kroatien-2026-preis-zahlen-boersengang/"
     }
    ],
    "stage": "pricing",
-   "ticker": "",
-   "updated": "2026-12-06",
+   "ticker": "TMY-R-A",
+   "updated": "2026-12-07",
    "valB": 0,
-   "valText": "Not disclosed",
-   "when": "Public offer closed 4 Dec 2026 with demand covering the full offer; pricing expected 7 Dec and first trading 9 Dec (may change)",
+   "valText": "€709m–€795m at the €83–€93 range (8,544,330 shares)",
+   "when": "Offer closed 4 Dec; final price due 7 Dec (not yet published at last check) and first trading planned for 9 Dec (may change)",
    "window": "now",
    "about": "Croatian supermarket chain with stores mainly along the Adriatic coast and in Dalmatia.",
    "priceDate": "2026-12-07",
@@ -1787,9 +1795,104 @@
     }
    ],
    "updated": "2026-12-05"
+  },
+  {
+   "id": "prism-oyo",
+   "name": "PRISM (OYO)",
+   "ticker": "",
+   "exchange": "India (exchange not stated in source)",
+   "sector": "Travel and hospitality platform",
+   "country": "India",
+   "region": "other",
+   "stage": "pricing",
+   "window": "2026",
+   "priceDate": "2026-12-15",
+   "date": "2026-12-18",
+   "when": "Anchor book 10 Dec; offer open 11–15 Dec; allotment expected 16 Dec and debut expected 18 Dec (may change)",
+   "valB": 0,
+   "valText": "About Rs 22,957 crore at the top of the range",
+   "raise": "Rs 3,350 crore, all new shares (cut from Rs 6,650 crore planned earlier)",
+   "range": "Rs 12–13 per share",
+   "about": "Parent of OYO, which signs up independent hotels and homes under its brand and lists them on its booking app and website. It earns mainly from commissions and fees on stays booked through the platform.",
+   "facts": [
+    "SoftBank-backed parent of OYO, formerly called Oravel Stays.",
+    "The offer is entirely new shares with no sale by existing holders; it was roughly halved from the earlier plan.",
+    "SoftBank's Vision Fund vehicle would hold about 35.9% after the offer.",
+    "Risks: a long record of losses before recent growth, dependence on hotel partners and travel demand, and a large single shareholder."
+   ],
+   "fin": {
+    "rev": "Rs 9,358 crore (FY26)",
+    "growth": "+50% (FY26)"
+   },
+   "sheet": {
+    "underwriters": "Axis Capital, Citigroup, Goldman Sachs India, ICICI Securities, JM Financial, SBI Capital Markets and others",
+    "holders": "SoftBank SVF India about 35.9% after the offer",
+    "offer": "Fresh issue of Rs 3,350 crore; 75% QIB, 15% retail, 10% non-institutional"
+   },
+   "sources": [
+    {
+     "t": "Business Today — PRISM IPO opens 11 Dec, price band Rs 12–13",
+     "u": "https://www.businesstoday.in/markets/ipo-corner/story/oyo-parent-prism-to-launch-ipo-on-dec-11-check-price-band-revised-issue-size-more-571526-2026-12-07"
+    }
+   ],
+   "updated": "2026-12-07"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-07-tommy-pricing-day",
+   "date": "2026-12-07",
+   "title": "Tommy set to announce IPO price",
+   "summary": "The Croatian grocer's final price within its €83–€93 range is due on 7 Dec, with Zagreb trading under TMY-R-A planned for 9 Dec.",
+   "ipo": "tommy",
+   "source": "Severint",
+   "url": "https://www.severint.net/2026/12/07/tommy-ipo-kroatien-2026-preis-zahlen-boersengang/"
+  },
+  {
+   "id": "2026-12-07-prism-ipo-dates",
+   "date": "2026-12-07",
+   "title": "OYO parent PRISM sets IPO for 11–15 Dec",
+   "summary": "PRISM will sell Rs 3,350 crore of new shares at Rs 12–13 each, about half its earlier plan, with a debut expected on 18 Dec.",
+   "ipo": "prism-oyo",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/ipo-corner/story/oyo-parent-prism-to-launch-ipo-on-dec-11-check-price-band-revised-issue-size-more-571526-2026-12-07"
+  },
+  {
+   "id": "2026-12-07-atomberg-ipo",
+   "date": "2026-12-07",
+   "title": "Atomberg trims IPO, opens 11 Dec",
+   "summary": "Indian fan and appliance maker Atomberg cut its new-share issue to Rs 425 crore and its share sale by holders, with books open 11–15 Dec.",
+   "ipo": "",
+   "source": "Business Standard (Reuters)",
+   "url": "https://www.business-standard.com/markets/ipo/atomberg-to-launch-ipo-on-december-11-cuts-fresh-issue-size-to-425-crore-126120700079_1.html"
+  },
+  {
+   "id": "2026-12-06-india-seven-ipos",
+   "date": "2026-12-06",
+   "title": "Seven Indian IPOs seek about Rs 6,000 crore this week",
+   "summary": "InCred Holdings (Rs 1,494 crore) and Veritas Finance (Rs 1,184 crore) lead seven mainboard offers opening 7–10 Dec.",
+   "ipo": "",
+   "source": "YourStory",
+   "url": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr"
+  },
+  {
+   "id": "2026-12-07-kuxin-hk-debut",
+   "date": "2026-12-07",
+   "title": "Chip designer Kuxin due to list in Hong Kong on 8 Dec",
+   "summary": "Hefei Kuxin Microelectronics, which makes visual processing chips, offered about 3.4m shares at HK$125–131.20, roughly US$56m at the midpoint.",
+   "ipo": "",
+   "source": "IPOX",
+   "url": "https://www.ipox.com/ipo-calendar/hefei-kuxin-microelectronics"
+  },
+  {
+   "id": "2026-12-06-intl-ipo-index-week",
+   "date": "2026-12-06",
+   "title": "International IPO index gains 1.7% on the week",
+   "summary": "Renaissance Capital's international IPO index rose 1.7%, led by MiniMax's 41.1% jump, while the US calendar has no deals set for the week of 7 Dec.",
+   "ipo": "",
+   "source": "Renaissance Capital",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News"
+  },
   {
    "id": "2026-12-04-tommy-demand",
    "date": "2026-12-04",
