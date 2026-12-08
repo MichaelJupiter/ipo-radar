@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-07",
-  "brief": "Tommy is due to announce its final Zagreb IPO price today within €83–€93, with trading planned from 9 Dec. Up to 797.6m locked-up SpaceX shares can be sold after the close on 8 Dec, while the US calendar is empty this week; in India, OYO parent PRISM opens a scaled-down Rs 3,350 crore IPO on 11 Dec."
+  "updated": "2026-12-08",
+  "brief": "Tommy priced its Zagreb IPO at €83, the bottom of its range, raising about €178.5m, with trading due on 9 Dec. Up to 797.6m SpaceX shares can be sold after today's close, following the end of Tesla merger talks; the US IPO calendar stays empty this week."
  },
  "ipos": [
   {
@@ -183,11 +183,15 @@
     {
      "t": "Disruption Banking — Nasdaq-100 entry effective 21 Dec",
      "u": "https://www.disruptionbanking.com/2026/12/04/why-did-anthropics-shares-drop-after-nasdaq-100-inclusion-announcement/"
+    },
+    {
+     "t": "TradingView/GuruFocus — ANT falls 6.31% early on 7 Dec after Amodei backs a global AI slowdown",
+     "u": "https://www.tradingview.com/news/gurufocus:f354a466f094b:0-anthropic-stocks-fall-6-31-as-amodei-backs-a-global-ai-slowdown/"
     }
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2026-12-05",
+   "updated": "2026-12-08",
    "valB": 1090,
    "valText": "About $1.09tn at the 24 Nov close (Kotak Neo)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
@@ -707,8 +711,8 @@
   },
   {
    "id": "spacex",
-   "asOf": "Close 4 Dec 2026",
-   "chg": -2.2,
+   "asOf": "Close 7 Dec 2026",
+   "chg": -5.0,
    "country": "US",
    "cur": "$",
    "date": "2026-06-12",
@@ -722,9 +726,9 @@
    ],
    "ipoNum": 135,
    "ipoPrice": "$135.00",
-   "last": "$132.01",
-   "lastNum": 132.01,
-   "lockNote": "Up to 797.6m shares become eligible for sale after the close on 8 Dec; an extra early release of up to 328.4m shares did not trigger; Elon Musk's 6bn+ shares stay locked until June 2027",
+   "last": "$128.20",
+   "lastNum": 128.2,
+   "lockNote": "Up to 797.6m shares (about 6% of outstanding) become eligible for sale after the close on 8 Dec; Elon Musk's 6bn+ shares stay locked until June 2027",
    "lockupDate": "2026-12-08",
    "name": "SpaceX",
    "raise": "~$86bn",
@@ -734,6 +738,14 @@
     "lockup": "180-day lock-up ends 8 Dec 2026 (up to 797.6m shares); Elon Musk's shares stay locked to 12 Jun 2027"
    },
    "sources": [
+    {
+     "t": "Gotrade — SPCX closes at $128.20 on 7 Dec; lock-up ends after 8 Dec close",
+     "u": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-8-2026/"
+    },
+    {
+     "t": "Startup Fortune — lock-up ends after Tesla talks collapse",
+     "u": "https://startupfortune.com/spacex-lockup-ends-tonight-with-7976-million-shares-free-to-sell-after-tesla-talks-collapse/"
+    },
     {
      "t": "JournalArta — SPCX closes at $137.92 on 30 Nov",
      "u": "https://journalarta.com/en/2026/12/01/spacex-stock-gains-3-24-as-recovery-extends-to-a-third-session/"
@@ -813,7 +825,7 @@
    ],
    "stage": "listed",
    "ticker": "SPCX",
-   "updated": "2026-12-06",
+   "updated": "2026-12-08",
    "about": "US rocket and satellite company. It launches satellites and astronauts with its reusable Falcon rockets and runs Starlink, a satellite internet service with millions of subscribers."
   },
   {
@@ -1298,8 +1310,8 @@
     "rev": "€807.1m (12 months to Aug 2026, group, as reported)"
    },
    "name": "Tommy",
-   "raise": "€180m–€200m (company target)",
-   "range": "€83–€93 per share",
+   "raise": "About €178.5m (2,150,000 shares at €83)",
+   "range": "Priced at €83 (range was €83–€93)",
    "region": "eu",
    "sector": "Grocery retail",
    "sources": [
@@ -1334,14 +1346,18 @@
     {
      "t": "Severint — Tommy before pricing (ticker TMY-R-A, trading 9 Dec)",
      "u": "https://www.severint.net/2026/12/07/tommy-ipo-kroatien-2026-preis-zahlen-boersengang/"
+    },
+    {
+     "t": "Bloomberg Adria — Tommy sells offer at €83, trading from 9 Dec",
+     "u": "https://hr.bloombergadria.com/trzista/burze/118560/tommy-je-rasprodao-ponudu-po-83-eura-u-srijedu-na-burzi-pocinje-test-za-najveci-privatni-ipo-u-hrvatskoj/news"
     }
    ],
    "stage": "pricing",
    "ticker": "TMY-R-A",
-   "updated": "2026-12-07",
+   "updated": "2026-12-08",
    "valB": 0,
-   "valText": "€709m–€795m at the €83–€93 range (8,544,330 shares)",
-   "when": "Offer closed 4 Dec; final price due 7 Dec (not yet published at last check) and first trading planned for 9 Dec (may change)",
+   "valText": "About €709m at €83 (8,544,330 shares)",
+   "when": "Priced at €83 on 7 Dec with all 2.15m shares sold; Zagreb trading as TMY planned from Wed 9 Dec (may change)",
    "window": "now",
    "about": "Croatian supermarket chain with stores mainly along the Adriatic coast and in Dalmatia.",
    "priceDate": "2026-12-07",
@@ -1839,6 +1855,60 @@
   }
  ],
  "news": [
+  {
+   "id": "2026-12-07-tommy-priced-83",
+   "date": "2026-12-07",
+   "title": "Tommy prices Zagreb IPO at €83",
+   "summary": "The Croatian grocer sold all 2.15m offered shares at the bottom of its range, raising about €178.5m, with TMY trading due to start on 9 Dec.",
+   "ipo": "tommy",
+   "source": "Bloomberg Adria",
+   "url": "https://hr.bloombergadria.com/trzista/burze/118560/tommy-je-rasprodao-ponudu-po-83-eura-u-srijedu-na-burzi-pocinje-test-za-najveci-privatni-ipo-u-hrvatskoj/news"
+  },
+  {
+   "id": "2026-12-07-spacex-tesla-talks-end",
+   "date": "2026-12-07",
+   "title": "SpaceX and Tesla end merger talks",
+   "summary": "SpaceX said in a filing the two sides could not agree on price and other terms; SPCX closed down 2.9% at $128.20, its third straight drop.",
+   "ipo": "spacex",
+   "source": "Gotrade",
+   "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-8-2026/"
+  },
+  {
+   "id": "2026-12-08-spacex-unlock-tonight",
+   "date": "2026-12-08",
+   "title": "SpaceX lock-up ends after today's close",
+   "summary": "Up to 797.6m SpaceX shares, about 6% of the total, can be sold from after the 8 Dec close, while Musk's stake stays locked until June 2027.",
+   "ipo": "spacex",
+   "source": "Startup Fortune",
+   "url": "https://startupfortune.com/spacex-lockup-ends-tonight-with-7976-million-shares-free-to-sell-after-tesla-talks-collapse/"
+  },
+  {
+   "id": "2026-12-07-ant-amodei-slowdown",
+   "date": "2026-12-07",
+   "title": "Anthropic slides after Amodei backs AI slowdown",
+   "summary": "Shares fell 6.31% to $118.05 in early Monday trade after the CEO backed a coordinated, verifiable global slowdown in AI development.",
+   "ipo": "anthropic",
+   "source": "TradingView / GuruFocus",
+   "url": "https://www.tradingview.com/news/gurufocus:f354a466f094b:0-anthropic-stocks-fall-6-31-as-amodei-backs-a-global-ai-slowdown/"
+  },
+  {
+   "id": "2026-12-04-us-calendar-muted",
+   "date": "2026-12-04",
+   "title": "No US IPOs scheduled this week",
+   "summary": "Renaissance Capital says the calendar is empty, with SB Energy, Aggreko, Wella and Tailored Brands on file and able to launch.",
+   "ipo": "sb-energy",
+   "source": "Renaissance Capital",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/123011/us-ipo-week-ahead-calendar-looks-muted-as-the-2026-ipo-window-narrows"
+  },
+  {
+   "id": "2026-12-06-minimax-weekly-gain",
+   "date": "2026-12-06",
+   "title": "MiniMax leads international IPO gainers",
+   "summary": "Hong Kong-listed MiniMax rose 41.1% in the week to 4 Dec, while Dangote finished its debut week up about 15%.",
+   "ipo": "dangote",
+   "source": "Renaissance Capital",
+   "url": "https://www.renaissancecapital.com/IPO-Center/Winners-Losers/1601"
+  },
   {
    "id": "2026-12-07-tommy-pricing-day",
    "date": "2026-12-07",
