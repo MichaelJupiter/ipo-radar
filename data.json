@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-08",
-  "brief": "Tommy priced its Zagreb IPO at €83, the bottom of its range, raising about €178.5m, with trading due on 9 Dec. Up to 797.6m SpaceX shares can be sold after today's close, following the end of Tesla merger talks; the US IPO calendar stays empty this week."
+  "updated": "2026-12-09",
+  "brief": "Tommy starts trading in Zagreb today as TMY after pricing at €83. SpaceX rose 5.4% to $135.13 as its final standard lock-up ended, back just above the IPO price; OYO parent PRISM takes anchor orders on 10 Dec and opens its Rs 3,350 crore IPO on 11 Dec, while the US calendar stays empty."
  },
  "ipos": [
   {
    "id": "anthropic",
-   "asOf": "Close 4 Dec 2026",
-   "chg": 38.2,
+   "asOf": "Latest price 9 Dec 2026 (Renaissance Capital)",
+   "chg": 40.7,
    "country": "US",
    "cur": "$",
    "date": "2026-11-19",
@@ -26,8 +26,8 @@
    },
    "ipoNum": 83,
    "ipoPrice": "$83.00",
-   "last": "$114.71",
-   "lastNum": 114.71,
+   "last": "$116.80",
+   "lastNum": 116.8,
    "lockNote": "Estimate: 180 days after pricing. Releases are staggered; the next is about 15 Dec 2026 (about 303m shares), then 5 Jan 2027",
    "lockupDate": "2027-05-17",
    "name": "Anthropic",
@@ -64,6 +64,10 @@
     "underwriters": "22 banks, led by Goldman Sachs and Morgan Stanley"
    },
    "sources": [
+    {
+     "t": "Renaissance Capital — recently priced IPOs (ANT $116.80)",
+     "u": "https://www.renaissancecapital.com/IPO-Center"
+    },
     {
      "t": "TokenPost — ANT closes at $110.76 on 1 Dec",
      "u": "https://www.tokenpost.com/news/investing/66400"
@@ -191,7 +195,7 @@
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "valB": 1090,
    "valText": "About $1.09tn at the 24 Nov close (Kotak Neo)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
@@ -711,8 +715,8 @@
   },
   {
    "id": "spacex",
-   "asOf": "Close 7 Dec 2026",
-   "chg": -5.0,
+   "asOf": "Close 8 Dec 2026",
+   "chg": 0.1,
    "country": "US",
    "cur": "$",
    "date": "2026-06-12",
@@ -720,16 +724,16 @@
    "exchange": "Nasdaq",
    "facts": [
     "Listed 12 Jun 2026, raising about $86bn including the over-allotment, the largest IPO on record at the time.",
-    "Closed day one at $160.95 (+19.2%) and peaked at $225.64 days later. On 24 Nov the shares fell 5.7% to $125.81 after reports that SpaceX and Tesla set up board committees and hired banks to study an all-stock merger; on 25 Nov they hit a low of $112.93 before closing up 1.3% at $127.44, about 6% below the $135 IPO price. No deal or terms have been announced, and some investors warn that an all-stock deal would mean issuing many new shares. On 27 Nov they rose 4.8% to $133.59, about 1% below the IPO price, after Elon Musk pledged SpaceX shares for US children holding 'Trump Accounts'. On 30 Nov they rose 3.2% to $137.92, a third straight gain and back above the IPO price.",
-    "The remaining 180-day lock-up ends 8 Dec 2026.",
+    "Closed day one at $160.95 (+19.2%) and peaked at $225.64 days later. On 24 Nov the shares fell 5.7% to $125.81 after reports that SpaceX and Tesla set up board committees and hired banks to study an all-stock merger; on 25 Nov they hit a low of $112.93 before closing up 1.3% at $127.44, about 6% below the $135 IPO price. No deal or terms have been announced, and some investors warn that an all-stock deal would mean issuing many new shares. On 27 Nov they rose 4.8% to $133.59, about 1% below the IPO price, after Elon Musk pledged SpaceX shares for US children holding 'Trump Accounts'. On 30 Nov they rose 3.2% to $137.92, a third straight gain and back above the IPO price. On 8 Dec, the last day before the standard lock-up ended, the shares rose 5.4% to $135.13, just above the IPO price, after Tesla said the two companies had ended merger talks; Morgan Stanley kept its $300 target.",
+    "The standard 180-day lock-up ended after the 8 Dec 2026 close, freeing up to 797.6m shares (about 6% of shares outstanding); Elon Musk's shares stay locked until June 2027.",
     "Sold $32bn of chip-backed bonds on 19 Nov, the largest piece yielding about 8.26%; borrowing costs at that level and local pushback on planned data centres in Arizona and Texas are risks. The FCC has approved its plan for up to 1 million 'Starmind' data-centre satellites, with deployment to begin by November 2033."
    ],
    "ipoNum": 135,
    "ipoPrice": "$135.00",
-   "last": "$128.20",
-   "lastNum": 128.2,
-   "lockNote": "Up to 797.6m shares (about 6% of outstanding) become eligible for sale after the close on 8 Dec; Elon Musk's 6bn+ shares stay locked until June 2027",
-   "lockupDate": "2026-12-08",
+   "last": "$135.13",
+   "lastNum": 135.13,
+   "lockNote": "The standard 180-day lock-up ended after the 8 Dec 2026 close (up to 797.6m shares); Elon Musk's roughly 6.4bn shares stay locked until 12 Jun 2027",
+   "lockupDate": "2027-06-12",
    "name": "SpaceX",
    "raise": "~$86bn",
    "region": "us",
@@ -738,6 +742,14 @@
     "lockup": "180-day lock-up ends 8 Dec 2026 (up to 797.6m shares); Elon Musk's shares stay locked to 12 Jun 2027"
    },
    "sources": [
+    {
+     "t": "Yahoo Finance — Morgan Stanley keeps $300 target after Tesla talks end",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/spacex-soars-6-morgan-stanley-200752792.html"
+    },
+    {
+     "t": "Gotrade — SPCX closes at $135.13 on 8 Dec",
+     "u": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-9-2026"
+    },
     {
      "t": "Gotrade — SPCX closes at $128.20 on 7 Dec; lock-up ends after 8 Dec close",
      "u": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-8-2026/"
@@ -825,7 +837,7 @@
    ],
    "stage": "listed",
    "ticker": "SPCX",
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "about": "US rocket and satellite company. It launches satellites and astronauts with its reusable Falcon rockets and runs Starlink, a satellite internet service with millions of subscribers."
   },
   {
@@ -1301,6 +1313,7 @@
    "facts": [
     "Croatian supermarket chain offering up to 2.15m ordinary shares, roughly a quarter of the company, in a public offer on the Zagreb Stock Exchange that runs from 23 Nov to 4 Dec 2026.",
     "All 8,544,330 shares are to be listed on the exchange's regulated market; the regulator HANFA approved the prospectus on 9 Nov 2026.",
+    "The Zagreb Stock Exchange set first trading for 9 Dec 2026 under the code TMY (ISIN HRTMY0RA0006) on its Official Market, starting with an opening auction.",
     "A day before the offer closed, investors had put in orders for all 2.15m shares on offer, about €220m in total demand, according to Biznis.rs; the final price is set by management after the offer closes.",
     "The company says the money is for new stores, acquisitions in Croatia and the wider region, and more production capacity. Risks: the final price within the €83–€93 range is not yet set and the expected 7 Dec pricing and 9 Dec first trading dates come from a data provider, not the company, staff costs are rising (up 8.8% in the first eight months of 2026), and the Zagreb market is small, which can limit trading."
    ],
@@ -1315,6 +1328,14 @@
    "region": "eu",
    "sector": "Grocery retail",
    "sources": [
+    {
+     "t": "tportal — offer price set at €83, trading from 9 Dec",
+     "u": "https://www.tportal.hr/biznis/clanak/sluzbeno-je-tommyijevu-dionicu-mozete-kupiti-za-83-eura-20261208"
+    },
+    {
+     "t": "Zagreb Stock Exchange — TMY trading notice (opening auction 9 Dec)",
+     "u": "https://eho.zse.hr/obavijesti-o-trgovanju/view/6146"
+    },
     {
      "t": "Zagreb Stock Exchange — Tommy public offer notice",
      "u": "https://zse.hr/en/ipo-spo-news/635"
@@ -1353,11 +1374,11 @@
     }
    ],
    "stage": "pricing",
-   "ticker": "TMY-R-A",
-   "updated": "2026-12-08",
+   "ticker": "TMY",
+   "updated": "2026-12-09",
    "valB": 0,
    "valText": "About €709m at €83 (8,544,330 shares)",
-   "when": "Priced at €83 on 7 Dec with all 2.15m shares sold; Zagreb trading as TMY planned from Wed 9 Dec (may change)",
+   "when": "Priced at €83 on 7 Dec with all 2.15m shares sold; trading as TMY on the Zagreb Official Market from Wed 9 Dec, starting with an opening auction (may change)",
    "window": "now",
    "about": "Croatian supermarket chain with stores mainly along the Adriatic coast and in Dalmatia.",
    "priceDate": "2026-12-07",
@@ -1699,12 +1720,16 @@
    "cur": "₦",
    "ipoNum": 525,
    "day1Num": 629,
-   "lastNum": 601,
+   "lastNum": 563.2,
    "ipoPrice": "₦525",
-   "last": "₦601.00",
-   "chg": 14.5,
-   "asOf": "Close 4 Dec 2026",
+   "last": "₦563.20",
+   "chg": 7.3,
+   "asOf": "Close 8 Dec 2026 (Daba Finance)",
    "sources": [
+    {
+     "t": "Daba Finance — DANGREF at ₦563.20 on 8 Dec",
+     "u": "https://www.dabafinance.com/en/capitalmarkets/ngx/dangref"
+    },
     {
      "t": "Reuters via Political Economist — shares close 10% lower on day two at ₦566.10",
      "u": "https://politicaleconomistng.com/nigerias-dangote-refinery-shares-close-10-lower-on-second-trading-day-after-record-ipo/"
@@ -1742,7 +1767,7 @@
      "u": "https://www.okaynews.com/dangote-refinery-shares-rebound-6-41-to-%E2%82%A6601-as-ngx-rises/"
     }
    ],
-   "updated": "2026-12-05"
+   "updated": "2026-12-09"
   },
   {
    "id": "memblaze",
@@ -1816,7 +1841,7 @@
    "id": "prism-oyo",
    "name": "PRISM (OYO)",
    "ticker": "",
-   "exchange": "India (exchange not stated in source)",
+   "exchange": "BSE and NSE",
    "sector": "Travel and hospitality platform",
    "country": "India",
    "region": "other",
@@ -1825,8 +1850,8 @@
    "priceDate": "2026-12-15",
    "date": "2026-12-18",
    "when": "Anchor book 10 Dec; offer open 11–15 Dec; allotment expected 16 Dec and debut expected 18 Dec (may change)",
-   "valB": 0,
-   "valText": "About Rs 22,957 crore at the top of the range",
+   "valB": 2.5,
+   "valText": "About Rs 22,957 crore (about $2.5bn) at the top of the range",
    "raise": "Rs 3,350 crore, all new shares (cut from Rs 6,650 crore planned earlier)",
    "range": "Rs 12–13 per share",
    "about": "Parent of OYO, which signs up independent hotels and homes under its brand and lists them on its booking app and website. It earns mainly from commissions and fees on stays booked through the platform.",
@@ -1838,23 +1863,129 @@
    ],
    "fin": {
     "rev": "Rs 9,358 crore (FY26)",
-    "growth": "+50% (FY26)"
+    "growth": "+50% (FY26)",
+    "net": "Rs 994 crore (FY26; includes a deferred tax credit of about Rs 678 crore)"
    },
    "sheet": {
     "underwriters": "Axis Capital, Citigroup, Goldman Sachs India, ICICI Securities, JM Financial, SBI Capital Markets and others",
     "holders": "SoftBank SVF India about 35.9% after the offer",
-    "offer": "Fresh issue of Rs 3,350 crore; 75% QIB, 15% retail, 10% non-institutional"
+    "offer": "Fresh issue of Rs 3,350 crore; 75% QIB, 15% retail, 10% non-institutional; lot size 1,153 shares",
+    "proceeds": "About Rs 2,512.5 crore to repay or prepay borrowings at Oravel Stays Singapore; the rest for general corporate purposes",
+    "revenue": [
+     {
+      "p": "FY24",
+      "v": "Rs 5,388.8 crore"
+     },
+     {
+      "p": "FY25",
+      "v": "Rs 6,252.8 crore"
+     },
+     {
+      "p": "FY26",
+      "v": "Rs 9,358 crore"
+     },
+     {
+      "p": "Q1 FY27",
+      "v": "Rs 2,813.9 crore (+35.4%)"
+     }
+    ],
+    "risks": [
+     "Most of FY26 profit came from a one-off deferred tax credit rather than operations.",
+     "High interest costs (about Rs 1,414 crore in FY26) and debt.",
+     "Integration of the US motel business G6 Hospitality and heavy exposure to US bookings.",
+     "This is the third attempt to list after two earlier ones were dropped."
+    ]
    },
    "sources": [
+    {
+     "t": "Chanakya Nipothi — Oravel Stays IPO details and financials",
+     "u": "https://chanakyanipothi.com/oravel-stays-ipo-review/"
+    },
+    {
+     "t": "Inc42 — PRISM price band, RHP use of proceeds and FY26 results",
+     "u": "https://inc42.com/buzz/oyo-parent-prism-sets-₹12-13-ipo-price-band-eyes-₹23000-cr-valuation/"
+    },
     {
      "t": "Business Today — PRISM IPO opens 11 Dec, price band Rs 12–13",
      "u": "https://www.businesstoday.in/markets/ipo-corner/story/oyo-parent-prism-to-launch-ipo-on-dec-11-check-price-band-revised-issue-size-more-571526-2026-12-07"
     }
    ],
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-08-spacex-up-unlock-day",
+   "date": "2026-12-08",
+   "title": "SpaceX climbs 5.4% as final standard lock-up ends",
+   "summary": "SPCX closed at $135.13, just above its $135 IPO price, on the day up to 797.6m locked-up shares became free to sell, helped by the end of Tesla merger talks.",
+   "ipo": "spacex",
+   "source": "Gotrade",
+   "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-9-2026"
+  },
+  {
+   "id": "2026-12-08-spacex-ms-300",
+   "date": "2026-12-08",
+   "title": "Morgan Stanley keeps $300 SpaceX target",
+   "summary": "The broker stuck with its Overweight rating and $300 price target after SpaceX and Tesla called off merger talks, removing a dilution worry.",
+   "ipo": "spacex",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-soars-6-morgan-stanley-200752792.html"
+  },
+  {
+   "id": "2026-12-08-tommy-tmy-notice",
+   "date": "2026-12-08",
+   "title": "Zagreb exchange confirms Tommy trading as TMY",
+   "summary": "The exchange set first trading in Tommy shares for 9 Dec on its Official Market, opening with an auction from 9:00 to 10:30.",
+   "ipo": "tommy",
+   "source": "Zagreb Stock Exchange",
+   "url": "https://eho.zse.hr/obavijesti-o-trgovanju/view/6146"
+  },
+  {
+   "id": "2026-12-08-kuxin-opens-double",
+   "date": "2026-12-08",
+   "title": "Kuxin Microelectronics nearly doubles at Hong Kong open",
+   "summary": "The drone-video chip designer opened at HK$261.6, 99% above its HK$131.2 offer price, after a HK$450m IPO with a heavily oversubscribed retail tranche.",
+   "ipo": "",
+   "source": "Wisevoter (SCMP)",
+   "url": "https://wisevoter.com/world/2026/12/08/hefei-kuxin-microelectronics-hong-kong-debut"
+  },
+  {
+   "id": "2026-12-07-tanboer-hk-books",
+   "date": "2026-12-07",
+   "title": "Tanboer opens books for Hong Kong IPO",
+   "summary": "The Chinese outdoor-apparel maker is offering 55.77m H-shares at HK$9–11 each, worth up to about HK$613m (US$78m).",
+   "ipo": "",
+   "source": "PiQ",
+   "url": "https://piqmarkets.com/story/tanboer-opens-hong-kong-ipo-books-for-up-to-us-78-3-million"
+  },
+  {
+   "id": "2026-12-08-dangote-563",
+   "date": "2026-12-08",
+   "title": "Dangote refinery shares slip to ₦563.20",
+   "summary": "DANGREF fell about 2.9% on 8 Dec, leaving it roughly 7% above the ₦525 offer price.",
+   "ipo": "dangote",
+   "source": "Daba Finance",
+   "url": "https://www.dabafinance.com/en/capitalmarkets/ngx/dangref"
+  },
+  {
+   "id": "2026-12-07-cerebras-chip-selloff",
+   "date": "2026-12-07",
+   "title": "Cerebras drops about 6% as AI chip sell-off deepens",
+   "summary": "Cerebras fell with Nvidia, Dell and Micron on worries about AI spending, including a report that OpenAI, a major Cerebras customer, is behind on revenue targets.",
+   "ipo": "cerebras",
+   "source": "TIKR",
+   "url": "https://www.tikr.com/blog/cerebras-sinks-6-nvidia-down-6-as-ai-chip-selloff-deepens-ahead-of-fed"
+  },
+  {
+   "id": "2026-12-09-us-calendar-empty",
+   "date": "2026-12-09",
+   "title": "No US IPOs set to price this week",
+   "summary": "Renaissance Capital shows an empty US IPO calendar for the week of 7 Dec, with Anthropic at about $116.80, roughly 41% above its IPO price.",
+   "ipo": "",
+   "source": "Renaissance Capital",
+   "url": "https://www.renaissancecapital.com/IPO-Center"
+  },
   {
    "id": "2026-12-07-tommy-priced-83",
    "date": "2026-12-07",
