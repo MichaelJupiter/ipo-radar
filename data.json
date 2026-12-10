@@ -1,12 +1,12 @@
 {
  "meta": {
-  "updated": "2026-12-09",
-  "brief": "Tommy starts trading in Zagreb today as TMY after pricing at €83. SpaceX rose 5.4% to $135.13 as its final standard lock-up ended, back just above the IPO price; OYO parent PRISM takes anchor orders on 10 Dec and opens its Rs 3,350 crore IPO on 11 Dec, while the US calendar stays empty."
+  "updated": "2026-12-10",
+  "brief": "Tommy began trading in Zagreb on 9 Dec and held at its €83 offer price. SpaceX rose 2.1% to $137.98 on the first day after its main lock-up ended, while Anthropic's next lock-up release (about 303m shares) is due 15 Dec. In India, OYO parent PRISM opens its Rs 3,350 crore IPO on 11 Dec and Carlsberg's Indian unit may launch a $2.7bn-valued offer as soon as next week."
  },
  "ipos": [
   {
    "id": "anthropic",
-   "asOf": "Latest price 9 Dec 2026 (Renaissance Capital)",
+   "asOf": "Close 8 Dec 2026 (Stock Analysis)",
    "chg": 40.7,
    "country": "US",
    "cur": "$",
@@ -64,6 +64,10 @@
     "underwriters": "22 banks, led by Goldman Sachs and Morgan Stanley"
    },
    "sources": [
+    {
+     "t": "24/7 Wall St. — ANT up about 3% in morning trade on 9 Dec; prior close $116.80",
+     "u": "https://247wallst.com/investing/2026/12/09/very-glad-to-see-new-ai-safety-bills-says-anthropic-ceo-dario-amodei-anthropic-is-up-3-heres-what-it-means-for-a-65-year-old-with-150000-in-the-stock/"
+    },
     {
      "t": "Renaissance Capital — recently priced IPOs (ANT $116.80)",
      "u": "https://www.renaissancecapital.com/IPO-Center"
@@ -195,7 +199,7 @@
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "valB": 1090,
    "valText": "About $1.09tn at the 24 Nov close (Kotak Neo)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
@@ -715,8 +719,8 @@
   },
   {
    "id": "spacex",
-   "asOf": "Close 8 Dec 2026",
-   "chg": 0.1,
+   "asOf": "Close 9 Dec 2026",
+   "chg": 2.2,
    "country": "US",
    "cur": "$",
    "date": "2026-06-12",
@@ -724,14 +728,14 @@
    "exchange": "Nasdaq",
    "facts": [
     "Listed 12 Jun 2026, raising about $86bn including the over-allotment, the largest IPO on record at the time.",
-    "Closed day one at $160.95 (+19.2%) and peaked at $225.64 days later. On 24 Nov the shares fell 5.7% to $125.81 after reports that SpaceX and Tesla set up board committees and hired banks to study an all-stock merger; on 25 Nov they hit a low of $112.93 before closing up 1.3% at $127.44, about 6% below the $135 IPO price. No deal or terms have been announced, and some investors warn that an all-stock deal would mean issuing many new shares. On 27 Nov they rose 4.8% to $133.59, about 1% below the IPO price, after Elon Musk pledged SpaceX shares for US children holding 'Trump Accounts'. On 30 Nov they rose 3.2% to $137.92, a third straight gain and back above the IPO price. On 8 Dec, the last day before the standard lock-up ended, the shares rose 5.4% to $135.13, just above the IPO price, after Tesla said the two companies had ended merger talks; Morgan Stanley kept its $300 target.",
+    "The standard 180-day lock-up ended after the 8 Dec 2026 close, freeing up to 797.6m shares (about 6% of shares outstanding); on the first day those shares could be sold, 9 Dec, the stock rose 2.1% to $137.98 on heavier-than-usual volume. Elon Musk's shares stay locked until June 2027.",
     "The standard 180-day lock-up ended after the 8 Dec 2026 close, freeing up to 797.6m shares (about 6% of shares outstanding); Elon Musk's shares stay locked until June 2027.",
     "Sold $32bn of chip-backed bonds on 19 Nov, the largest piece yielding about 8.26%; borrowing costs at that level and local pushback on planned data centres in Arizona and Texas are risks. The FCC has approved its plan for up to 1 million 'Starmind' data-centre satellites, with deployment to begin by November 2033."
    ],
    "ipoNum": 135,
    "ipoPrice": "$135.00",
-   "last": "$135.13",
-   "lastNum": 135.13,
+   "last": "$137.98",
+   "lastNum": 137.98,
    "lockNote": "The standard 180-day lock-up ended after the 8 Dec 2026 close (up to 797.6m shares); Elon Musk's roughly 6.4bn shares stay locked until 12 Jun 2027",
    "lockupDate": "2027-06-12",
    "name": "SpaceX",
@@ -742,6 +746,10 @@
     "lockup": "180-day lock-up ends 8 Dec 2026 (up to 797.6m shares); Elon Musk's shares stay locked to 12 Jun 2027"
    },
    "sources": [
+    {
+     "t": "JournalArta — SPCX closes at $137.98 on 9 Dec after lock-up expiry",
+     "u": "https://journalarta.com/en/2026/12/10/spacex-spcx-rises-2-11-after-ipo-lockup-expiry-and-halted-tesla-merger-talks/"
+    },
     {
      "t": "Yahoo Finance — Morgan Stanley keeps $300 target after Tesla talks end",
      "u": "https://finance.yahoo.com/markets/stocks/articles/spacex-soars-6-morgan-stanley-200752792.html"
@@ -837,7 +845,7 @@
    ],
    "stage": "listed",
    "ticker": "SPCX",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "about": "US rocket and satellite company. It launches satellites and astronauts with its reusable Falcon rockets and runs Starlink, a satellite internet service with millions of subscribers."
   },
   {
@@ -1311,11 +1319,10 @@
    "country": "Croatia",
    "exchange": "Zagreb Stock Exchange",
    "facts": [
-    "Croatian supermarket chain offering up to 2.15m ordinary shares, roughly a quarter of the company, in a public offer on the Zagreb Stock Exchange that runs from 23 Nov to 4 Dec 2026.",
-    "All 8,544,330 shares are to be listed on the exchange's regulated market; the regulator HANFA approved the prospectus on 9 Nov 2026.",
-    "The Zagreb Stock Exchange set first trading for 9 Dec 2026 under the code TMY (ISIN HRTMY0RA0006) on its Official Market, starting with an opening auction.",
-    "A day before the offer closed, investors had put in orders for all 2.15m shares on offer, about €220m in total demand, according to Biznis.rs; the final price is set by management after the offer closes.",
-    "The company says the money is for new stores, acquisitions in Croatia and the wider region, and more production capacity. Risks: the final price within the €83–€93 range is not yet set and the expected 7 Dec pricing and 9 Dec first trading dates come from a data provider, not the company, staff costs are rising (up 8.8% in the first eight months of 2026), and the Zagreb market is small, which can limit trading."
+    "Croatian supermarket chain that sold 2.15m shares, roughly a quarter of the company, at €83, the bottom of the €83–€93 range, raising about €178.5m in what the EBRD calls the largest IPO by a Croatian private company.",
+    "Began trading on the Zagreb Stock Exchange's Official Market as TMY on 9 Dec 2026 and held at the €83 offer price on its first day; IntelliNews reports foreign investors took a record 34% of the offer.",
+    "The EBRD invested €25m in the offer; 26 qualified investors (10 from abroad) and 1,852 retail investors, loyalty-card members and staff took part.",
+    "Money raised is for new stores, acquisitions in Croatia and the region, and more production capacity. Risks: rising staff costs, a small and thinly traded home market, and a debut that did not trade above the offer price."
    ],
    "fin": {
     "growth": "+9.5% (first 8 months of 2026)",
@@ -1328,6 +1335,18 @@
    "region": "eu",
    "sector": "Grocery retail",
    "sources": [
+    {
+     "t": "IntelliNews via NewsAgent Data — Tommy holds at IPO price on Zagreb debut",
+     "u": "https://newsagentdata.com/news/a/1326419304-croatia-s-tommy-holds-at-ipo-price-on-zagreb-debut-as"
+    },
+    {
+     "t": "EBRD — €25m investment in Tommy's IPO",
+     "u": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-eur-25m-in-croatias-largest-private-company-ipo.html"
+    },
+    {
+     "t": "Zagreb Stock Exchange — TMY first trading notice",
+     "u": "https://eho.zse.hr/en/trading-announcements/view/6147"
+    },
     {
      "t": "tportal — offer price set at €83, trading from 9 Dec",
      "u": "https://www.tportal.hr/biznis/clanak/sluzbeno-je-tommyijevu-dionicu-mozete-kupiti-za-83-eura-20261208"
@@ -1373,16 +1392,22 @@
      "u": "https://hr.bloombergadria.com/trzista/burze/118560/tommy-je-rasprodao-ponudu-po-83-eura-u-srijedu-na-burzi-pocinje-test-za-najveci-privatni-ipo-u-hrvatskoj/news"
     }
    ],
-   "stage": "pricing",
+   "stage": "listed",
    "ticker": "TMY",
-   "updated": "2026-12-09",
-   "valB": 0,
+   "updated": "2026-12-10",
+   "valB": 0.77,
    "valText": "About €709m at €83 (8,544,330 shares)",
-   "when": "Priced at €83 on 7 Dec with all 2.15m shares sold; trading as TMY on the Zagreb Official Market from Wed 9 Dec, starting with an opening auction (may change)",
-   "window": "now",
    "about": "Croatian supermarket chain with stores mainly along the Adriatic coast and in Dalmatia.",
    "priceDate": "2026-12-07",
-   "date": "2026-12-09"
+   "date": "2026-12-09",
+   "cur": "€",
+   "ipoNum": 83,
+   "ipoPrice": "€83.00",
+   "day1Num": 83,
+   "lastNum": 83,
+   "last": "€83.00",
+   "chg": 0,
+   "asOf": "Debut 9 Dec 2026 (held at offer price, IntelliNews)"
   },
   {
    "id": "sb-energy",
@@ -1849,7 +1874,7 @@
    "window": "2026",
    "priceDate": "2026-12-15",
    "date": "2026-12-18",
-   "when": "Anchor book 10 Dec; offer open 11–15 Dec; allotment expected 16 Dec and debut expected 18 Dec (may change)",
+   "when": "Anchor book 10 Dec; offer open 11–15 Dec; debut expected 18 Dec on BSE and NSE (may change)",
    "valB": 2.5,
    "valText": "About Rs 22,957 crore (about $2.5bn) at the top of the range",
    "raise": "Rs 3,350 crore, all new shares (cut from Rs 6,650 crore planned earlier)",
@@ -1908,12 +1933,105 @@
     {
      "t": "Business Today — PRISM IPO opens 11 Dec, price band Rs 12–13",
      "u": "https://www.businesstoday.in/markets/ipo-corner/story/oyo-parent-prism-to-launch-ipo-on-dec-11-check-price-band-revised-issue-size-more-571526-2026-12-07"
+    },
+    {
+     "t": "Free Press Journal — PRISM IPO opens 11 Dec, anchor 10 Dec, listing 18 Dec",
+     "u": "https://freepressjournal.in/business/oyo-parent-prism-set-for-stock-market-debut-3350-crore-ipo-to-open-on-december-11"
     }
    ],
-   "updated": "2026-12-09"
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "carlsberg-india",
+   "name": "Carlsberg India",
+   "ticker": "",
+   "exchange": "India (exchange not named)",
+   "sector": "Beer / brewing",
+   "country": "India",
+   "region": "other",
+   "stage": "filed",
+   "window": "2026",
+   "when": "Bloomberg reports the offer may launch as early as the week of 14 Dec; no date fixed (may change)",
+   "valB": 2.7,
+   "valText": "About Rs 24,500 crore (about $2.7bn), per Bloomberg sources",
+   "raise": "About Rs 3,700 crore, all shares sold by the parent",
+   "range": "Not set",
+   "about": "Indian arm of Danish brewer Carlsberg, which brews and sells beer brands across India. It earns money from selling beer to distributors and retailers in the states where it operates.",
+   "facts": [
+    "Described as India's second-largest brewer, with a 21.9% market share across 16 states and union territories.",
+    "The planned offer is entirely a sale of up to 86.42m existing shares (about 15%) by Carlsberg's South Asian Breweries; the company itself would receive no new money.",
+    "Carlsberg filed confidentially in July and made the prospectus public on 27 Oct 2026; Kotak Mahindra Capital, Citigroup and JPMorgan are advising.",
+    "Risks: beer sales depend on state-by-state alcohol taxes and rules in India, and the parent stays in control after the sale."
+   ],
+   "fin": {
+    "rev": "Rs 8,709 crore (FY to Mar 2026)",
+    "growth": "Not reported",
+    "net": "Not reported"
+   },
+   "sources": [
+    {
+     "t": "Business Standard (Bloomberg) — Carlsberg values India business at Rs 24,500 crore ahead of IPO",
+     "u": "https://www.business-standard.com/markets/ipo/carlsberg-values-india-business-at-24-500-crore-ahead-of-planned-ipo-126120900505_1.html"
+    }
+   ],
+   "updated": "2026-12-10"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-09-tommy-flat-debut",
+   "date": "2026-12-09",
+   "title": "Tommy holds at €83 on Zagreb debut",
+   "summary": "Croatian grocer Tommy started trading as TMY and held at its €83 offer price, with foreign investors taking a record 34% of the €178m deal.",
+   "ipo": "tommy",
+   "source": "IntelliNews",
+   "url": "https://www.intellinews.com/croatias-tommy-holds-at-ipo-price-on-zagreb-debut-as-foreign-investors-take-record-34/"
+  },
+  {
+   "id": "2026-12-09-ebrd-tommy-25m",
+   "date": "2026-12-09",
+   "title": "EBRD puts €25m into Tommy's IPO",
+   "summary": "The development bank took part in what it calls the largest IPO by a Croatian private company, its first Croatian IPO investment.",
+   "ipo": "tommy",
+   "source": "EBRD",
+   "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-eur-25m-in-croatias-largest-private-company-ipo.html"
+  },
+  {
+   "id": "2026-12-09-spacex-up-after-unlock",
+   "date": "2026-12-09",
+   "title": "SpaceX rises 2.1% on first day after lock-up",
+   "summary": "SPCX closed at $137.98, about 2% above its IPO price, on heavier-than-usual volume as up to 797.6m newly freed shares became sellable.",
+   "ipo": "spacex",
+   "source": "JournalArta",
+   "url": "https://journalarta.com/en/2026/12/10/spacex-spcx-rises-2-11-after-ipo-lockup-expiry-and-halted-tesla-merger-talks/"
+  },
+  {
+   "id": "2026-12-09-carlsberg-india-ipo",
+   "date": "2026-12-09",
+   "title": "Carlsberg eyes $2.7bn value for India IPO",
+   "summary": "Carlsberg may launch a roughly Rs 3,700 crore share sale in its Indian unit as early as next week, according to people cited by Bloomberg.",
+   "ipo": "carlsberg-india",
+   "source": "Business Standard (Bloomberg)",
+   "url": "https://www.business-standard.com/markets/ipo/carlsberg-values-india-business-at-24-500-crore-ahead-of-planned-ipo-126120900505_1.html"
+  },
+  {
+   "id": "2026-12-10-fibe-ipo-opens",
+   "date": "2026-12-10",
+   "title": "Indian lender Fibe opens its IPO",
+   "summary": "The lending-tech firm, formerly EarlySalary, opens a ₹750 crore new-share issue plus a sale by existing holders on 10 Dec, closing 14 Dec with a listing expected 17 Dec.",
+   "ipo": "",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10/"
+  },
+  {
+   "id": "2026-12-09-ant-up-safety-bills",
+   "date": "2026-12-09",
+   "title": "Anthropic up about 3% in morning trade",
+   "summary": "ANT traded near $120.74 on 9 Dec, up from a $116.80 close, after its CEO welcomed new AI safety bills; about 303m shares unlock on 15 Dec.",
+   "ipo": "anthropic",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/09/very-glad-to-see-new-ai-safety-bills-says-anthropic-ceo-dario-amodei-anthropic-is-up-3-heres-what-it-means-for-a-65-year-old-with-150000-in-the-stock/"
+  },
   {
    "id": "2026-12-08-spacex-up-unlock-day",
    "date": "2026-12-08",
