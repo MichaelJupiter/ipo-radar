@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-10",
-  "brief": "Tommy began trading in Zagreb on 9 Dec and held at its €83 offer price. SpaceX rose 2.1% to $137.98 on the first day after its main lock-up ended, while Anthropic's next lock-up release (about 303m shares) is due 15 Dec. In India, OYO parent PRISM opens its Rs 3,350 crore IPO on 11 Dec and Carlsberg's Indian unit may launch a $2.7bn-valued offer as soon as next week."
+  "updated": "2026-12-11",
+  "brief": "India dominates the near-term calendar: OYO parent PRISM (Rs 3,350 crore) and fan maker Atomberg (Rs 1,329 crore) opened bids on 11 Dec, closing 15 Dec, with Svatantra Microfin (Rs 2,115 crore) following on 16 Dec. Anthropic faces its first lock-up release of up to 303m shares on 15 Dec, ahead of Nasdaq-100 entry on 21 Dec. The US calendar remains quiet."
  },
  "ipos": [
   {
@@ -195,11 +195,15 @@
     {
      "t": "TradingView/GuruFocus — ANT falls 6.31% early on 7 Dec after Amodei backs a global AI slowdown",
      "u": "https://www.tradingview.com/news/gurufocus:f354a466f094b:0-anthropic-stocks-fall-6-31-as-amodei-backs-a-global-ai-slowdown/"
+    },
+    {
+     "t": "AIStockWire — FTSE Russell add 11 Dec, Nasdaq-100 entry 21 Dec, lock-up 15 Dec",
+     "u": "https://aistockwire.com/blog/anthropic-ant-dario-amodei-time-person-of-the-year-ceo-stocks-december-2026"
     }
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "valB": 1090,
    "valText": "About $1.09tn at the 24 Nov close (Kotak Neo)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
@@ -1871,10 +1875,10 @@
    "country": "India",
    "region": "other",
    "stage": "pricing",
-   "window": "2026",
+   "window": "now",
    "priceDate": "2026-12-15",
    "date": "2026-12-18",
-   "when": "Anchor book 10 Dec; offer open 11–15 Dec; debut expected 18 Dec on BSE and NSE (may change)",
+   "when": "Offer open 11–15 Dec; allotment expected 16 Dec; debut expected 18 Dec on BSE and NSE (tentative, may change)",
    "valB": 2.5,
    "valText": "About Rs 22,957 crore (about $2.5bn) at the top of the range",
    "raise": "Rs 3,350 crore, all new shares (cut from Rs 6,650 crore planned earlier)",
@@ -1937,9 +1941,13 @@
     {
      "t": "Free Press Journal — PRISM IPO opens 11 Dec, anchor 10 Dec, listing 18 Dec",
      "u": "https://freepressjournal.in/business/oyo-parent-prism-set-for-stock-market-debut-3350-crore-ipo-to-open-on-december-11"
+    },
+    {
+     "t": "Groww — Oravel Stays (OYO) IPO opens 11 Dec: dates and details",
+     "u": "https://groww.in/blog/oravel-stays-oyo-ipo-opening-on-december-11-2026"
     }
    ],
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "id": "carlsberg-india",
@@ -1975,9 +1983,137 @@
     }
    ],
    "updated": "2026-12-10"
+  },
+  {
+   "id": "atomberg",
+   "name": "Atomberg Technologies",
+   "ticker": "",
+   "exchange": "BSE and NSE",
+   "sector": "Consumer appliances",
+   "country": "India",
+   "region": "other",
+   "stage": "pricing",
+   "window": "now",
+   "priceDate": "2026-12-15",
+   "when": "Offer open 11–15 Dec; listing date not yet confirmed (may change)",
+   "valB": null,
+   "valText": "Not reported",
+   "raise": "Rs 1,329.36 crore: Rs 423.72 crore new shares plus Rs 905.64 crore sold by existing holders",
+   "range": "Rs 120–127 per share",
+   "about": "Indian maker of energy-saving ceiling fans and other home appliances such as mixers and smart locks. It earns money by selling these products through shops, distributors and online marketplaces.",
+   "facts": [
+    "The offer combines new shares with a larger sale of existing shares by current investors.",
+    "Bidding opened on 11 Dec and closes on 15 Dec.",
+    "Risks: a crowded appliance market with strong price competition, and most of the money raised goes to selling shareholders rather than the company."
+   ],
+   "fin": {
+    "rev": "Not reported in sources read",
+    "growth": "Not reported",
+    "net": "Not reported"
+   },
+   "sources": [
+    {
+     "t": "India IPO — daily IPO update 11 Dec 2026 (Atomberg size and price band)",
+     "u": "https://indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-11th-december-2026"
+    },
+    {
+     "t": "Groww — Atomberg Technologies IPO opening 11 Dec",
+     "u": "https://groww.in/blog/atomberg-technologies-ipo-opening-on-december-11-2026-price-band-issue-size-and-key-details"
+    }
+   ],
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "svatantra-microfin",
+   "name": "Svatantra Microfin",
+   "ticker": "",
+   "exchange": "BSE and NSE",
+   "sector": "Microfinance",
+   "country": "India",
+   "region": "other",
+   "stage": "pricing",
+   "window": "now",
+   "priceDate": "2026-12-18",
+   "when": "Offer open 16–18 Dec; listing date not yet confirmed (may change)",
+   "valB": null,
+   "valText": "Not reported",
+   "raise": "Rs 2,115 crore: Rs 1,365 crore new shares plus Rs 750 crore sold by existing holders",
+   "range": "Rs 104–110 per share",
+   "about": "Indian microfinance lender that makes small loans, mostly to women in rural and semi-urban areas who run small businesses. It earns interest on these loans.",
+   "facts": [
+    "One of the larger Indian offers scheduled for mid-December.",
+    "The offer mixes new shares with a sale of existing shares.",
+    "Risks: microfinance loans are unsecured and sensitive to local economic stress, and regulation of lending rates and borrower debt levels can tighten."
+   ],
+   "fin": {
+    "rev": "Not reported in sources read",
+    "growth": "Not reported",
+    "net": "Not reported"
+   },
+   "sources": [
+    {
+     "t": "India IPO — daily IPO update 11 Dec 2026 (Svatantra Microfin size, price band, dates)",
+     "u": "https://indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-11th-december-2026"
+    }
+   ],
+   "updated": "2026-12-11"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-11-oyo-ipo-opens",
+   "date": "2026-12-11",
+   "title": "OYO parent's Rs 3,350 crore IPO opens",
+   "summary": "PRISM (Oravel Stays) opened its all-new-share offer at Rs 12–13 per share; bidding closes 15 Dec with a tentative listing on 18 Dec.",
+   "ipo": "prism-oyo",
+   "source": "Groww",
+   "url": "https://groww.in/blog/oravel-stays-oyo-ipo-opening-on-december-11-2026"
+  },
+  {
+   "id": "2026-12-11-atomberg-ipo-opens",
+   "date": "2026-12-11",
+   "title": "Fan maker Atomberg opens Rs 1,329 crore IPO",
+   "summary": "Atomberg Technologies opened its offer at Rs 120–127 per share, mostly a sale by existing holders, closing 15 Dec.",
+   "ipo": "atomberg",
+   "source": "India IPO",
+   "url": "https://indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-11th-december-2026"
+  },
+  {
+   "id": "2026-12-11-svatantra-ipo-dates",
+   "date": "2026-12-11",
+   "title": "Svatantra Microfin sets Rs 2,115 crore IPO for 16 Dec",
+   "summary": "The microfinance lender will take bids at Rs 104–110 per share from 16 to 18 Dec.",
+   "ipo": "svatantra-microfin",
+   "source": "India IPO",
+   "url": "https://indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-11th-december-2026"
+  },
+  {
+   "id": "2026-12-11-three-india-listings",
+   "date": "2026-12-11",
+   "title": "TMC Transformers up 9% on debut; two others flat",
+   "summary": "TMC Transformers listed at Rs 700 against a Rs 642 offer price, while Integris MedTech and Travelstack opened close to their offer prices.",
+   "ipo": "",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/trending-stocks/story/3-ipo-listings-tmc-transformers-debuts-at-9-premium-intergris-travelstack-list-on-muted-note-572523-2026-12-11"
+  },
+  {
+   "id": "2026-12-10-ant-index-dates",
+   "date": "2026-12-10",
+   "title": "Anthropic index adds and lock-up dates line up",
+   "summary": "FTSE Russell is set to add Anthropic after the 11 Dec close and Nasdaq-100 entry follows on 21 Dec, around a 15 Dec lock-up release of up to 303m shares.",
+   "ipo": "anthropic",
+   "source": "AIStockWire",
+   "url": "https://aistockwire.com/blog/anthropic-ant-dario-amodei-time-person-of-the-year-ceo-stocks-december-2026"
+  },
+  {
+   "id": "2026-12-10-deepseek-shanghai-ipo",
+   "date": "2026-12-10",
+   "title": "DeepSeek reportedly eyes $250bn Shanghai IPO",
+   "summary": "Reuters, citing two people, reported that DeepSeek is seeking a valuation of about $250bn in a Shanghai listing and aims to file by early February; the company has not confirmed.",
+   "ipo": "",
+   "source": "The CODEW (citing Reuters)",
+   "url": "https://www.thecodew.com/2026/12/daily-news-coverage-december-11.html"
+  },
   {
    "id": "2026-12-09-tommy-flat-debut",
    "date": "2026-12-09",
