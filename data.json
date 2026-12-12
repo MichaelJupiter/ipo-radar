@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-11",
-  "brief": "India dominates the near-term calendar: OYO parent PRISM (Rs 3,350 crore) and fan maker Atomberg (Rs 1,329 crore) opened bids on 11 Dec, closing 15 Dec, with Svatantra Microfin (Rs 2,115 crore) following on 16 Dec. Anthropic faces its first lock-up release of up to 303m shares on 15 Dec, ahead of Nasdaq-100 entry on 21 Dec. The US calendar remains quiet."
+  "updated": "2026-12-12",
+  "brief": "India still leads the near-term calendar: Atomberg drew 2.42x demand on day 1 while OYO parent PRISM was 0.44x subscribed; both close 15 Dec with tentative debuts on 18 Dec, and Svatantra Microfin opens 16 Dec. Anthropic faces its first lock-up release of up to 303m shares on 15 Dec after joining the Russell 1000 on 14 Dec. The US IPO calendar is empty for the week ahead."
  },
  "ipos": [
   {
    "id": "anthropic",
-   "asOf": "Close 8 Dec 2026 (Stock Analysis)",
-   "chg": 40.7,
+   "asOf": "11 Dec 2026, post-close quote (Motley Fool)",
+   "chg": 46.6,
    "country": "US",
    "cur": "$",
    "date": "2026-11-19",
@@ -26,8 +26,8 @@
    },
    "ipoNum": 83,
    "ipoPrice": "$83.00",
-   "last": "$116.80",
-   "lastNum": 116.8,
+   "last": "$121.64",
+   "lastNum": 121.64,
    "lockNote": "Estimate: 180 days after pricing. Releases are staggered; the next is about 15 Dec 2026 (about 303m shares), then 5 Jan 2027",
    "lockupDate": "2027-05-17",
    "name": "Anthropic",
@@ -64,6 +64,14 @@
     "underwriters": "22 banks, led by Goldman Sachs and Morgan Stanley"
    },
    "sources": [
+    {
+     "t": "Stock Analysis: Russell 1000 entry",
+     "u": "https://stockanalysis.com/news/anthropic-joins-russell-1000-december-reshuffle/"
+    },
+    {
+     "t": "Motley Fool, 11 Dec 2026",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/"
+    },
     {
      "t": "24/7 Wall St. — ANT up about 3% in morning trade on 9 Dec; prior close $116.80",
      "u": "https://247wallst.com/investing/2026/12/09/very-glad-to-see-new-ai-safety-bills-says-anthropic-ceo-dario-amodei-anthropic-is-up-3-heres-what-it-means-for-a-65-year-old-with-150000-in-the-stock/"
@@ -203,7 +211,7 @@
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2026-12-11",
+   "updated": "2026-12-12",
    "valB": 1090,
    "valText": "About $1.09tn at the 24 Nov close (Kotak Neo)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
@@ -723,8 +731,8 @@
   },
   {
    "id": "spacex",
-   "asOf": "Close 9 Dec 2026",
-   "chg": 2.2,
+   "asOf": "Close 11 Dec 2026",
+   "chg": 7.2,
    "country": "US",
    "cur": "$",
    "date": "2026-06-12",
@@ -738,8 +746,8 @@
    ],
    "ipoNum": 135,
    "ipoPrice": "$135.00",
-   "last": "$137.98",
-   "lastNum": 137.98,
+   "last": "$144.76",
+   "lastNum": 144.76,
    "lockNote": "The standard 180-day lock-up ended after the 8 Dec 2026 close (up to 797.6m shares); Elon Musk's roughly 6.4bn shares stay locked until 12 Jun 2027",
    "lockupDate": "2027-06-12",
    "name": "SpaceX",
@@ -750,6 +758,10 @@
     "lockup": "180-day lock-up ends 8 Dec 2026 (up to 797.6m shares); Elon Musk's shares stay locked to 12 Jun 2027"
    },
    "sources": [
+    {
+     "t": "Motley Fool, 11 Dec 2026",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/"
+    },
     {
      "t": "JournalArta — SPCX closes at $137.98 on 9 Dec after lock-up expiry",
      "u": "https://journalarta.com/en/2026/12/10/spacex-spcx-rises-2-11-after-ipo-lockup-expiry-and-halted-tesla-merger-talks/"
@@ -849,13 +861,13 @@
    ],
    "stage": "listed",
    "ticker": "SPCX",
-   "updated": "2026-12-10",
+   "updated": "2026-12-12",
    "about": "US rocket and satellite company. It launches satellites and astronauts with its reusable Falcon rockets and runs Starlink, a satellite internet service with millions of subscribers."
   },
   {
    "id": "skhynix",
-   "asOf": "Close 30 Nov 2026",
-   "chg": -14.5,
+   "asOf": "Stock Analysis, 9 Dec 2026",
+   "chg": -10.2,
    "country": "South Korea",
    "cur": "$",
    "date": "2026-07-10",
@@ -868,8 +880,8 @@
    ],
    "ipoNum": 149,
    "ipoPrice": "$149.00",
-   "last": "$127.46",
-   "lastNum": 127.46,
+   "last": "$133.79",
+   "lastNum": 133.79,
    "name": "SK hynix (ADS)",
    "raise": "$26.51bn",
    "region": "other",
@@ -894,13 +906,13 @@
    ],
    "stage": "listed",
    "ticker": "SKHY",
-   "updated": "2026-12-01",
+   "updated": "2026-12-12",
    "about": "South Korean maker of memory chips (DRAM and NAND), including the high-bandwidth memory used in AI chips. The US listing is in ADS form: certificates that represent its Korean shares."
   },
   {
    "id": "cerebras",
-   "asOf": "Close 4 Dec 2026",
-   "chg": -43.0,
+   "asOf": "Stock Analysis, 9 Dec 2026",
+   "chg": -42.7,
    "country": "US",
    "cur": "$",
    "date": "2026-05-14",
@@ -917,13 +929,17 @@
    },
    "ipoNum": 185,
    "ipoPrice": "$185.00",
-   "last": "$105.36",
-   "lastNum": 105.36,
+   "last": "$106.02",
+   "lastNum": 106.02,
    "name": "Cerebras Systems",
    "raise": "$5.55bn",
    "region": "us",
    "sector": "AI chips",
    "sources": [
+    {
+     "t": "Trefis, 10 Dec 2026",
+     "u": "https://www.trefis.com/stock/cbrs/articles/633664/what-sent-cerebras-stock-higher/2026-12-10"
+    },
     {
      "t": "Stock Analysis — CBRS close 20 Nov",
      "u": "https://stockanalysis.com/stocks/cbrs/"
@@ -947,13 +963,13 @@
    ],
    "stage": "listed",
    "ticker": "CBRS",
-   "updated": "2026-12-05",
+   "updated": "2026-12-12",
    "about": "US chipmaker that builds very large, wafer-sized processors designed to train and run AI models, and sells AI computing as a cloud service."
   },
   {
    "id": "jerseymikes",
-   "asOf": "Stock Analysis, mid-Nov 2026",
-   "chg": -16.5,
+   "asOf": "Stock Analysis, 9 Dec 2026",
+   "chg": -14.4,
    "country": "US",
    "cur": "$",
    "date": "2026-07-30",
@@ -964,8 +980,8 @@
    ],
    "ipoNum": 23,
    "ipoPrice": "$23.00",
-   "last": "$19.21",
-   "lastNum": 19.21,
+   "last": "$19.68",
+   "lastNum": 19.68,
    "name": "Jersey Mike's Subs",
    "raise": "~$1.0bn",
    "region": "us",
@@ -982,7 +998,7 @@
    ],
    "stage": "listed",
    "ticker": "JMKE",
-   "updated": "2026-11-17",
+   "updated": "2026-12-12",
    "about": "US sandwich chain serving sub sandwiches, with thousands of mostly franchised restaurants. It earns from franchise royalties and fees."
   },
   {
@@ -1749,12 +1765,16 @@
    "cur": "₦",
    "ipoNum": 525,
    "day1Num": 629,
-   "lastNum": 563.2,
+   "lastNum": 555,
    "ipoPrice": "₦525",
-   "last": "₦563.20",
-   "chg": 7.3,
-   "asOf": "Close 8 Dec 2026 (Daba Finance)",
+   "last": "₦555.00",
+   "chg": 5.7,
+   "asOf": "Close 9 Dec 2026 (Billionaires.Africa)",
    "sources": [
+    {
+     "t": "Billionaires.Africa, 10 Dec 2026",
+     "u": "https://www.billionaires.africa/2026/12/10/africas-richest-man-aliko-dangote-loses-627-million-as-refinery-shares-slip-1-5/"
+    },
     {
      "t": "Daba Finance — DANGREF at ₦563.20 on 8 Dec",
      "u": "https://www.dabafinance.com/en/capitalmarkets/ngx/dangref"
@@ -1796,7 +1816,7 @@
      "u": "https://www.okaynews.com/dangote-refinery-shares-rebound-6-41-to-%E2%82%A6601-as-ngx-rises/"
     }
    ],
-   "updated": "2026-12-09"
+   "updated": "2026-12-12"
   },
   {
    "id": "memblaze",
@@ -1878,7 +1898,7 @@
    "window": "now",
    "priceDate": "2026-12-15",
    "date": "2026-12-18",
-   "when": "Offer open 11–15 Dec; allotment expected 16 Dec; debut expected 18 Dec on BSE and NSE (tentative, may change)",
+   "when": "Offer open 11–15 Dec; 0.44x subscribed after day 1; allotment expected 16 Dec; debut expected 18 Dec on BSE and NSE (tentative, may change)",
    "valB": 2.5,
    "valText": "About Rs 22,957 crore (about $2.5bn) at the top of the range",
    "raise": "Rs 3,350 crore, all new shares (cut from Rs 6,650 crore planned earlier)",
@@ -1927,6 +1947,14 @@
    },
    "sources": [
     {
+     "t": "YourStory, 11 Dec 2026",
+     "u": "https://yourstory.com/2026/12/oyo-ipo-subscribed-40-on-day-one-of-bidding"
+    },
+    {
+     "t": "Chittorgarh subscription status",
+     "u": "https://www.chittorgarh.com/ipo_subscription/oyo-ipo/2843/"
+    },
+    {
      "t": "Chanakya Nipothi — Oravel Stays IPO details and financials",
      "u": "https://chanakyanipothi.com/oravel-stays-ipo-review/"
     },
@@ -1947,7 +1975,7 @@
      "u": "https://groww.in/blog/oravel-stays-oyo-ipo-opening-on-december-11-2026"
     }
    ],
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "id": "carlsberg-india",
@@ -1995,7 +2023,7 @@
    "stage": "pricing",
    "window": "now",
    "priceDate": "2026-12-15",
-   "when": "Offer open 11–15 Dec; listing date not yet confirmed (may change)",
+   "when": "Offer open 11–15 Dec; 2.42x subscribed on day 1; allotment 16 Dec; tentative listing 18 Dec on BSE and NSE (may change)",
    "valB": null,
    "valText": "Not reported",
    "raise": "Rs 1,329.36 crore: Rs 423.72 crore new shares plus Rs 905.64 crore sold by existing holders",
@@ -2013,6 +2041,10 @@
    },
    "sources": [
     {
+     "t": "Chittorgarh Atomberg news",
+     "u": "https://www.chittorgarh.com/ipo_news/atomberg-technologies-ipo/3227/"
+    },
+    {
      "t": "India IPO — daily IPO update 11 Dec 2026 (Atomberg size and price band)",
      "u": "https://indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-11th-december-2026"
     },
@@ -2021,7 +2053,8 @@
      "u": "https://groww.in/blog/atomberg-technologies-ipo-opening-on-december-11-2026-price-band-issue-size-and-key-details"
     }
    ],
-   "updated": "2026-12-11"
+   "updated": "2026-12-12",
+   "date": "2026-12-18"
   },
   {
    "id": "svatantra-microfin",
@@ -2060,6 +2093,69 @@
   }
  ],
  "news": [
+  {
+   "id": "2026-12-11-oyo-day1-044x",
+   "date": "2026-12-11",
+   "title": "OYO IPO 0.44x subscribed on day 1",
+   "summary": "PRISM's offer drew bids for 0.44 times the shares on offer on day one, with the employee portion at 3.34x and retail at 0.52x.",
+   "ipo": "prism-oyo",
+   "source": "Chittorgarh",
+   "url": "https://www.chittorgarh.com/ipo_subscription/oyo-ipo/2843/"
+  },
+  {
+   "id": "2026-12-11-atomberg-day1-242x",
+   "date": "2026-12-11",
+   "title": "Atomberg IPO booked 2.42x on day 1",
+   "summary": "The fan and appliance maker's Rs 1,329.57 crore offer was oversubscribed 2.42 times on its first day after raising Rs 596.41 crore from anchor investors.",
+   "ipo": "atomberg",
+   "source": "Chittorgarh",
+   "url": "https://www.chittorgarh.com/ipo_news/atomberg-technologies-ipo/3227/"
+  },
+  {
+   "id": "2026-12-11-spacex-up-4-144",
+   "date": "2026-12-11",
+   "title": "SpaceX jumps 4% to $144.76",
+   "summary": "SPCX closed up 3.98% at $144.76 on heavy volume, about 7% above its $135 IPO price but still around 10% below its first-day close.",
+   "ipo": "spacex",
+   "source": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/"
+  },
+  {
+   "id": "2026-12-11-ant-russell-1000",
+   "date": "2026-12-11",
+   "title": "Anthropic enters the Russell 1000",
+   "summary": "FTSE Russell adds Anthropic to the Russell 1000 from the open on 14 Dec under its fast-entry rule for large IPOs, a week before its Nasdaq-100 entry on 21 Dec.",
+   "ipo": "anthropic",
+   "source": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/anthropic-joins-russell-1000-december-reshuffle/"
+  },
+  {
+   "id": "2026-12-11-us-december-empty",
+   "date": "2026-12-11",
+   "title": "US IPO calendar stays empty",
+   "summary": "Renaissance Capital sees no US IPOs scheduled for the week of 14 Dec, putting December on track to be the first fully quiet month since January 2016; four lock-ups expire, including one for Anthropic.",
+   "ipo": "",
+   "source": "Renaissance Capital",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/123087/us-ipo-week-ahead-quiet-december-ipo-market-continues"
+  },
+  {
+   "id": "2026-12-10-hk-india-boom-cools",
+   "date": "2026-12-10",
+   "title": "Rate rises cool Hong Kong and India IPO booms",
+   "summary": "Higher rates in India, the US and Hong Kong are weighing on two of the year's busiest listing markets, with average Hong Kong first-day returns turning negative by October.",
+   "ipo": "",
+   "source": "Wisevoter",
+   "url": "https://wisevoter.com/world/2026/12/11/hong-kong-india-ipo-boom-ends-rates-climb"
+  },
+  {
+   "id": "2026-12-09-dangote-555",
+   "date": "2026-12-09",
+   "title": "Dangote refinery slips to N555",
+   "summary": "DANGREF fell for a third straight session to close at N555 on 9 Dec, still above the N525 offer price.",
+   "ipo": "dangote",
+   "source": "Billionaires.Africa",
+   "url": "https://www.billionaires.africa/2026/12/10/africas-richest-man-aliko-dangote-loses-627-million-as-refinery-shares-slip-1-5/"
+  },
   {
    "id": "2026-12-11-oyo-ipo-opens",
    "date": "2026-12-11",
