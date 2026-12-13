@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-12",
-  "brief": "India still leads the near-term calendar: Atomberg drew 2.42x demand on day 1 while OYO parent PRISM was 0.44x subscribed; both close 15 Dec with tentative debuts on 18 Dec, and Svatantra Microfin opens 16 Dec. Anthropic faces its first lock-up release of up to 303m shares on 15 Dec after joining the Russell 1000 on 14 Dec. The US IPO calendar is empty for the week ahead."
+  "updated": "2026-12-13",
+  "brief": "Next week is busy in Asia: Atomberg and OYO parent PRISM close bidding on 15 Dec with tentative debuts on 18 Dec, Svatantra Microfin opens 16 Dec, and Hong Kong memory maker Rayson is set to start trading 18 Dec. Anthropic's first lock-up release of up to 303m shares falls on 15 Dec. Navi filed for a Rs 3,000 crore IPO, while Japan's WHI Holdings shelved its listing after a data breach; the US calendar remains empty."
  },
  "ipos": [
   {
@@ -2090,6 +2090,113 @@
     }
    ],
    "updated": "2026-12-11"
+  },
+  {
+   "id": "navi",
+   "name": "Navi Technologies",
+   "ticker": "",
+   "exchange": "India (exchanges not yet stated in sources read)",
+   "sector": "Fintech / consumer lending",
+   "country": "India",
+   "region": "other",
+   "stage": "filed",
+   "window": "2027",
+   "when": "Draft papers (DRHP) filed with SEBI, reported 11 Dec 2026; regulator review comes next",
+   "valB": null,
+   "valText": "Not reported",
+   "raise": "Rs 3,000 crore planned, including up to Rs 600 crore pre-IPO placement",
+   "range": "Not set",
+   "about": "Indian financial services firm founded by Flipkart co-founder Sachin Bansal. It earns most of its money from interest on personal and home loans made through its app, and also offers insurance, mutual funds and UPI payments.",
+   "facts": [
+    "Founder Sachin Bansal holds about 81% before the offer; Prosus holds about 12%.",
+    "Reports say most proceeds would fund the lending arm, repay borrowings and pay for customer acquisition.",
+    "Risks: in 2024 the Reserve Bank of India briefly barred its lending arm from making new loans over pricing concerns, and the company warns it may not sustain profitability."
+   ],
+   "fin": {
+    "rev": "Rs 3,006 crore operating revenue (FY26); Rs 2,533 crore (H1 FY27)",
+    "growth": "+16% (FY26); about +101% (H1 FY27 vs H1 FY26)",
+    "net": "Loss Rs 466 crore (FY26); profit Rs 131 crore (H1 FY27)"
+   },
+   "sources": [
+    {
+     "t": "Entrackr — Navi files DRHP for Rs 3,000 Cr IPO (11 Dec 2026)",
+     "u": "https://entrackr.com/news/navi-files-drhp-for-rs-3000-cr-ipo-to-infuse-rs-1200-cr-into-lending-arm-12897996"
+    },
+    {
+     "t": "Inc42 — Navi files DRHP (11 Dec 2026)",
+     "u": "https://inc42.com/buzz/sachin-bansals-navi-files-drhp-for-%e2%82%b93000-cr-ipo/"
+    }
+   ],
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "rayson",
+   "name": "Rayson Hi-Tech",
+   "ticker": "6800",
+   "exchange": "Hong Kong",
+   "sector": "Semiconductors / memory",
+   "country": "China",
+   "region": "other",
+   "stage": "pricing",
+   "window": "now",
+   "date": "2026-12-18",
+   "when": "Offer launched 10 Dec; trading set to start 18 Dec (may change)",
+   "valB": 3.1,
+   "valText": "About HK$24bn market value at launch (Bamboo Works estimate)",
+   "raise": "About HK$940m (≈US$120m) net at midpoint; 4.64m shares",
+   "range": "HK$216–230 per share",
+   "about": "Shenzhen company that designs and sells embedded memory products and memory controllers. It earns money selling these parts to makers of laptops, tablets, wearables, educational devices and some robots and industrial equipment.",
+   "facts": [
+    "Four cornerstone investors signed up, including an entity backed by Tencent and Hillhouse.",
+    "Profit jumped in the first half of 2026 as memory chip prices surged.",
+    "Risks: memory price gains have slowed and peers' margins fell in the third quarter, so second-half profit could drop sharply; it is a small player with about 1.5% market share."
+   ],
+   "fin": {
+    "rev": "About 12bn yuan (H1 2026)",
+    "growth": "About 6x vs H1 2025 (2.06bn yuan)",
+    "net": "Profit 4.03bn yuan (H1 2026)"
+   },
+   "sources": [
+    {
+     "t": "Bamboo Works — Rayson launches Hong Kong IPO into memory maelstrom (11 Dec 2026)",
+     "u": "https://thebambooworks.com/rayson-launches-hong-kong-ipo-into-memory-maelstrom/"
+    }
+   ],
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "whi",
+   "name": "WHI Holdings",
+   "ticker": "",
+   "exchange": "Tokyo Stock Exchange",
+   "sector": "HR software",
+   "country": "Japan",
+   "region": "other",
+   "stage": "paused",
+   "window": "paused",
+   "when": "Listing planned for 15 Dec 2026 was suspended on 7 Dec after a data breach; exchange approval withdrawn",
+   "valB": 2.36,
+   "valText": "About ¥380bn (≈$2.36bn) planned",
+   "raise": "About ¥105bn (≈$654m) planned",
+   "range": "¥2,340–2,460 per share (suspended)",
+   "about": "Tokyo-based developer of human resources software that companies use for payroll, staff records and talent management. It earns money from software subscriptions and related services.",
+   "facts": [
+    "It was set to be Japan's largest IPO of 2026.",
+    "The offer was halted after files were stolen from a cloud storage service used by its subsidiary CyDAS.",
+    "Risks: the breach could hurt customer trust and no new listing date has been set."
+   ],
+   "fin": {
+    "rev": "Not reported in sources read",
+    "growth": "Not reported",
+    "net": "Not reported"
+   },
+   "sources": [
+    {
+     "t": "Al Jazeera — Japan's biggest IPO of 2026 suspended after cyberattack (7 Dec 2026)",
+     "u": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack"
+    }
+   ],
+   "updated": "2026-12-13"
   }
  ],
  "news": [
@@ -3577,6 +3684,42 @@
    "summary": "OpenAI, Databricks, Kraken, Plaid and Monzo are now mostly 2027 stories; Oura postponed near quarter end.",
    "title": "Most of the big pipeline has slipped to 2027",
    "url": "https://dealroom.net/blog/upcoming-recent-ipos"
+  },
+  {
+   "id": "2026-12-11-navi-files-drhp",
+   "date": "2026-12-11",
+   "title": "Navi files for Rs 3,000 crore IPO",
+   "summary": "Sachin Bansal's lending app Navi filed draft papers with SEBI for a Rs 3,000 crore listing after swinging to a half-year profit.",
+   "ipo": "navi",
+   "source": "Entrackr",
+   "url": "https://entrackr.com/news/navi-files-drhp-for-rs-3000-cr-ipo-to-infuse-rs-1200-cr-into-lending-arm-12897996"
+  },
+  {
+   "id": "2026-12-11-rayson-hk-ipo",
+   "date": "2026-12-11",
+   "title": "Memory maker Rayson launches Hong Kong IPO",
+   "summary": "Rayson Hi-Tech is offering 4.64m shares at HK$216–230 to raise about US$120m, with trading set for 18 Dec.",
+   "ipo": "rayson",
+   "source": "Bamboo Works",
+   "url": "https://thebambooworks.com/rayson-launches-hong-kong-ipo-into-memory-maelstrom/"
+  },
+  {
+   "id": "2026-12-07-whi-ipo-suspended",
+   "date": "2026-12-07",
+   "title": "Japan's biggest IPO of 2026 halted by data breach",
+   "summary": "WHI Holdings suspended its ¥105bn Tokyo listing planned for 15 Dec after company files were stolen, and the exchange withdrew approval.",
+   "ipo": "whi",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack"
+  },
+  {
+   "id": "2026-12-12-ndr-invit-issue",
+   "date": "2026-12-12",
+   "title": "NDR InvIT sets Rs 750 crore unit issue",
+   "summary": "NDR InvIT Trust plans a Rs 750 crore public unit offer open from 18 to 22 Dec.",
+   "ipo": "",
+   "source": "India IPO",
+   "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-12th-december-2026"
   }
  ]
 }
