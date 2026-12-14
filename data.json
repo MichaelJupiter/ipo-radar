@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-13",
-  "brief": "Next week is busy in Asia: Atomberg and OYO parent PRISM close bidding on 15 Dec with tentative debuts on 18 Dec, Svatantra Microfin opens 16 Dec, and Hong Kong memory maker Rayson is set to start trading 18 Dec. Anthropic's first lock-up release of up to 303m shares falls on 15 Dec. Navi filed for a Rs 3,000 crore IPO, while Japan's WHI Holdings shelved its listing after a data breach; the US calendar remains empty."
+  "updated": "2026-12-14",
+  "brief": "A busy week in Asia: Atomberg and OYO parent PRISM close bidding on 15 Dec with debuts pencilled in for 18 Dec, Rayson prices in Hong Kong on 16 Dec for an 18 Dec start, and Svatantra Microfin opens 16 Dec. Anthropic's first lock-up release of up to 303m shares falls on 15 Dec. Plaid has reportedly hired banks for an IPO as soon as Q1 2027; the US calendar remains empty."
  },
  "ipos": [
   {
@@ -703,8 +703,9 @@
    "country": "US",
    "exchange": "Not announced",
    "facts": [
-    "Exploring an IPO; valued at $8bn in February 2026.",
-    "Revenue grew 25% in 2025; more than 150m connected consumers."
+    "Has hired banks for an IPO that could come as soon as the first quarter of 2027, the Wall Street Journal reported on 10 Dec.",
+    "The reported target valuation of about $15bn or more compares with $8bn in February 2026.",
+    "Visa agreed to buy Plaid for $5.3bn in 2020, but the deal was dropped after a US antitrust challenge."
    ],
    "fin": {
     "growth": "+25% (2025)"
@@ -716,17 +717,21 @@
    "sector": "Fintech infrastructure",
    "sources": [
     {
+     "t": "IPOX — Plaid plans IPO as soon as early 2027 (10 Dec 2026)",
+     "u": "https://www.ipox.com/news/ipo-news-plaid-plans-ipo-as-soon-as-early-2027"
+    },
+    {
      "t": "Value Add VC — IPO pipeline 2026",
      "u": "https://valueaddvc.com/blog/ipo-pipeline-2026-every-company-expected-to-go-public-this-year-and-current-status"
     }
    ],
-   "stage": "watch",
+   "stage": "prep",
    "ticker": "",
-   "updated": "2026-11-17",
-   "valB": 8,
-   "valText": "$8bn",
-   "when": "Not set",
-   "window": "later",
+   "updated": "2026-12-14",
+   "valB": 15,
+   "valText": "About $15bn or more (WSJ report)",
+   "when": "As soon as Q1 2027, per a WSJ report (not confirmed by the company)",
+   "window": "2027",
    "about": "US fintech company whose technology connects apps to people's bank accounts, so services like budgeting or payment apps can access account data with permission. It charges the apps that use it."
   },
   {
@@ -911,8 +916,8 @@
   },
   {
    "id": "cerebras",
-   "asOf": "Stock Analysis, 9 Dec 2026",
-   "chg": -42.7,
+   "asOf": "Close 11 Dec 2026",
+   "chg": -43.1,
    "country": "US",
    "cur": "$",
    "date": "2026-05-14",
@@ -929,13 +934,17 @@
    },
    "ipoNum": 185,
    "ipoPrice": "$185.00",
-   "last": "$106.02",
-   "lastNum": 106.02,
+   "last": "$105.31",
+   "lastNum": 105.31,
    "name": "Cerebras Systems",
    "raise": "$5.55bn",
    "region": "us",
    "sector": "AI chips",
    "sources": [
+    {
+     "t": "Yahoo Finance — CBRS close 11 Dec 2026",
+     "u": "https://finance.yahoo.com/quote/cbrs"
+    },
     {
      "t": "Trefis, 10 Dec 2026",
      "u": "https://www.trefis.com/stock/cbrs/articles/633664/what-sent-cerebras-stock-higher/2026-12-10"
@@ -963,7 +972,7 @@
    ],
    "stage": "listed",
    "ticker": "CBRS",
-   "updated": "2026-12-12",
+   "updated": "2026-12-14",
    "about": "US chipmaker that builds very large, wafer-sized processors designed to train and run AI models, and sells AI computing as a cloud service."
   },
   {
@@ -2067,7 +2076,7 @@
    "stage": "pricing",
    "window": "now",
    "priceDate": "2026-12-18",
-   "when": "Offer open 16–18 Dec; listing date not yet confirmed (may change)",
+   "when": "Anchor bids 15 Dec; offer open 16–18 Dec; allotment 21 Dec; tentative listing 23 Dec (may change)",
    "valB": null,
    "valText": "Not reported",
    "raise": "Rs 2,115 crore: Rs 1,365 crore new shares plus Rs 750 crore sold by existing holders",
@@ -2087,9 +2096,18 @@
     {
      "t": "India IPO — daily IPO update 11 Dec 2026 (Svatantra Microfin size, price band, dates)",
      "u": "https://indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-11th-december-2026"
+    },
+    {
+     "t": "IPO Market — Svatantra Microfin IPO timeline",
+     "u": "https://www.ipomarket.in/ipo/svatantra-microfin-ipo"
+    },
+    {
+     "t": "India IPO (Mint) — anchor book interest, 11 Dec 2026",
+     "u": "https://www.indiaipo.in/news/detail/norges-ifc-and-others-queue-up-for-svatantra-microfins-650-crore-anchor-book"
     }
    ],
-   "updated": "2026-12-11"
+   "updated": "2026-12-14",
+   "date": "2026-12-23"
   },
   {
    "id": "navi",
@@ -2140,7 +2158,7 @@
    "stage": "pricing",
    "window": "now",
    "date": "2026-12-18",
-   "when": "Offer launched 10 Dec; trading set to start 18 Dec (may change)",
+   "when": "Applications close noon 15 Dec; price set 16 Dec; trading set to start 18 Dec (may change)",
    "valB": 3.1,
    "valText": "About HK$24bn market value at launch (Bamboo Works estimate)",
    "raise": "About HK$940m (≈US$120m) net at midpoint; 4.64m shares",
@@ -2160,9 +2178,14 @@
     {
      "t": "Bamboo Works — Rayson launches Hong Kong IPO into memory maelstrom (11 Dec 2026)",
      "u": "https://thebambooworks.com/rayson-launches-hong-kong-ipo-into-memory-maelstrom/"
+    },
+    {
+     "t": "etnet — Rayson Hi-Tech (06800) IPO timetable",
+     "u": "https://www.etnet.com.hk/www/eng/stocks/ci_ipo_detail.php?code=06800"
     }
    ],
-   "updated": "2026-12-13"
+   "updated": "2026-12-14",
+   "priceDate": "2026-12-16"
   },
   {
    "id": "whi",
@@ -2200,6 +2223,60 @@
   }
  ],
  "news": [
+  {
+   "id": "2026-12-10-plaid-banks-2027",
+   "date": "2026-12-10",
+   "title": "Plaid lines up banks for a 2027 IPO",
+   "summary": "The bank-data fintech has hired underwriters for a listing as soon as the first quarter of 2027 at a valuation of about $15bn or more, the WSJ reported.",
+   "ipo": "plaid",
+   "source": "IPOX (WSJ)",
+   "url": "https://www.ipox.com/news/ipo-news-plaid-plans-ipo-as-soon-as-early-2027"
+  },
+  {
+   "id": "2026-12-09-kpmg-hk-second-best",
+   "date": "2026-12-09",
+   "title": "KPMG: Hong Kong IPO haul second-best on record",
+   "summary": "KPMG expects Hong Kong to finish 2026 with more than 130 listings raising over HK$410bn, up 45%, and about HK$300bn in 2027.",
+   "ipo": "",
+   "source": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/350883/Hong-Kong-IPO-proceeds-to-surge-45pc-to-410-bln-this-year-second-highest-on-record-KPMG"
+  },
+  {
+   "id": "2026-12-11-ubs-hk-2027-outlook",
+   "date": "2026-12-11",
+   "title": "UBS sees steady but smaller Hong Kong IPO year in 2027",
+   "summary": "UBS forecasts HK$300–350bn of Hong Kong IPO proceeds in 2027, below roughly HK$419bn this year, with fewer mega deals.",
+   "ipo": "",
+   "source": "SCMP",
+   "url": "https://scmp.com/business/markets/article/3377775/hong-kong-ipos-set-remain-steady-2027-investors-explore-beyond-ai-sector-ubs"
+  },
+  {
+   "id": "2026-12-10-germany-ipo-17yr-low",
+   "date": "2026-12-10",
+   "title": "German IPO proceeds hit 17-year low",
+   "summary": "Five German IPOs raised about €820m in 2026, the lowest volume since 2009, with Vincorion the largest; Kirchhoff expects up to ten listings in 2027.",
+   "ipo": "knds",
+   "source": "Börsen-Zeitung",
+   "url": "https://www.boersen-zeitung.de/unternehmen-branchen/ipo-volumen-in-deutschland-stuerzt-2026-auf-17-jahrestief"
+  },
+  {
+   "id": "2026-12-11-cerebras-105",
+   "date": "2026-12-11",
+   "title": "Cerebras ends week at $105.31",
+   "summary": "Cerebras closed up 4.6% on 11 Dec at $105.31, still about 43% below its $185 IPO price.",
+   "ipo": "cerebras",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/cbrs"
+  },
+  {
+   "id": "2026-12-11-svatantra-anchor-listing",
+   "date": "2026-12-11",
+   "title": "Svatantra Microfin sets anchor book and listing timetable",
+   "summary": "The Rs 2,115 crore microfinance IPO takes anchor bids on 15 Dec, is open 16–18 Dec and is tentatively due to list on 23 Dec.",
+   "ipo": "svatantra-microfin",
+   "source": "IPO Market / India IPO",
+   "url": "https://www.ipomarket.in/ipo/svatantra-microfin-ipo"
+  },
   {
    "id": "2026-12-11-oyo-day1-044x",
    "date": "2026-12-11",
@@ -3675,15 +3752,6 @@
    "summary": "Cohesity and Proofpoint are among possible 2027 candidates, with Illumio, Cyera and Veeam seen as longer-term prospects.",
    "title": "Cybersecurity names line up for 2027",
    "url": "https://ionanalytics.com/insights/mergermarket/cybersecurity-ipo-hopefuls-face-ai-test-as-2027-pipeline-takes-shape/"
-  },
-  {
-   "id": "2026-10-29-pipeline-slips",
-   "date": "2026-10-29",
-   "ipo": "",
-   "source": "Dealroom",
-   "summary": "OpenAI, Databricks, Kraken, Plaid and Monzo are now mostly 2027 stories; Oura postponed near quarter end.",
-   "title": "Most of the big pipeline has slipped to 2027",
-   "url": "https://dealroom.net/blog/upcoming-recent-ipos"
   },
   {
    "id": "2026-12-11-navi-files-drhp",
