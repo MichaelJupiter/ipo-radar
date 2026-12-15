@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-14",
-  "brief": "A busy week in Asia: Atomberg and OYO parent PRISM close bidding on 15 Dec with debuts pencilled in for 18 Dec, Rayson prices in Hong Kong on 16 Dec for an 18 Dec start, and Svatantra Microfin opens 16 Dec. Anthropic's first lock-up release of up to 303m shares falls on 15 Dec. Plaid has reportedly hired banks for an IPO as soon as Q1 2027; the US calendar remains empty."
+  "updated": "2026-12-15",
+  "brief": "Bidding for Atomberg (about 20x subscribed after day 2) and OYO parent PRISM (about 0.8x) closes today, with both debuts pencilled in for 18 Dec; Rayson prices in Hong Kong on 16 Dec and Svatantra Microfin opens 16 Dec. Anthropic's first big lock-up release of up to 303m shares takes effect today, a day after banks began coverage with targets of $148–175. Reuters reports Syngenta (≥$66bn) and DeepSeek (~$250bn) lining up 2027 listings."
  },
  "ipos": [
   {
@@ -28,7 +28,7 @@
    "ipoPrice": "$83.00",
    "last": "$121.64",
    "lastNum": 121.64,
-   "lockNote": "Estimate: 180 days after pricing. Releases are staggered; the next is about 15 Dec 2026 (about 303m shares), then 5 Jan 2027",
+   "lockNote": "Estimate: 180 days after pricing. Releases are staggered: up to 303m shares (174m Class A, 129m Class N) became eligible on 15 Dec 2026; further tranches are reported for 5 Jan and 19 Jan 2027",
    "lockupDate": "2027-05-17",
    "name": "Anthropic",
    "priceDate": "2026-11-18",
@@ -64,6 +64,14 @@
     "underwriters": "22 banks, led by Goldman Sachs and Morgan Stanley"
    },
    "sources": [
+    {
+     "t": "ROIC — shares slip as lock-up looms, 14 Dec 2026",
+     "u": "https://www.roic.ai/news/anthropic-shares-slip-as-lockup-expiry-looms-wall-street-optimism-fails-to-offset-selling-12-14-2026"
+    },
+    {
+     "t": "Reuters via WSAU — analysts initiate coverage, 14 Dec 2026",
+     "u": "https://wsau.com/2026/12/14/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo/"
+    },
     {
      "t": "Stock Analysis: Russell 1000 entry",
      "u": "https://stockanalysis.com/news/anthropic-joins-russell-1000-december-reshuffle/"
@@ -211,7 +219,7 @@
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2026-12-12",
+   "updated": "2026-12-15",
    "valB": 1090,
    "valText": "About $1.09tn at the 24 Nov close (Kotak Neo)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
@@ -471,16 +479,20 @@
    "sector": "Crypto exchange",
    "sources": [
     {
+     "t": "CoinDesk — crypto IPO market and 2027 outlook, 14 Dec 2026",
+     "u": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says"
+    },
+    {
      "t": "Value Add VC — IPO pipeline 2026",
      "u": "https://valueaddvc.com/blog/ipo-pipeline-2026-every-company-expected-to-go-public-this-year-and-current-status"
     }
    ],
    "stage": "paused",
    "ticker": "",
-   "updated": "2026-11-17",
+   "updated": "2026-12-15",
    "valB": 13.3,
    "valText": "~$13.3bn",
-   "when": "Slipping to 2027",
+   "when": "Parent Payward has pushed its US IPO to Q2 2027 at the earliest (Houlihan Lokey, via CoinDesk)",
    "window": "paused",
    "about": "US cryptocurrency exchange where people and institutions buy, sell and store crypto. It earns most of its money from trading fees."
   },
@@ -1907,7 +1919,7 @@
    "window": "now",
    "priceDate": "2026-12-15",
    "date": "2026-12-18",
-   "when": "Offer open 11–15 Dec; 0.44x subscribed after day 1; allotment expected 16 Dec; debut expected 18 Dec on BSE and NSE (tentative, may change)",
+   "when": "Offer open 11–15 Dec (closes today); about 0.8x subscribed after day 2, retail about 1.3x; allotment expected 16 Dec; debut expected 18 Dec on BSE and NSE (tentative, may change)",
    "valB": 2.5,
    "valText": "About Rs 22,957 crore (about $2.5bn) at the top of the range",
    "raise": "Rs 3,350 crore, all new shares (cut from Rs 6,650 crore planned earlier)",
@@ -1956,6 +1968,14 @@
    },
    "sources": [
     {
+     "t": "Alphave — IPO subscription tracker (15 Dec 2026)",
+     "u": "https://www.alphave.in/ipo"
+    },
+    {
+     "t": "India IPO — daily IPO update 15 Dec 2026",
+     "u": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-15th-december-2026"
+    },
+    {
      "t": "YourStory, 11 Dec 2026",
      "u": "https://yourstory.com/2026/12/oyo-ipo-subscribed-40-on-day-one-of-bidding"
     },
@@ -1984,7 +2004,7 @@
      "u": "https://groww.in/blog/oravel-stays-oyo-ipo-opening-on-december-11-2026"
     }
    ],
-   "updated": "2026-12-12"
+   "updated": "2026-12-15"
   },
   {
    "id": "carlsberg-india",
@@ -2032,7 +2052,7 @@
    "stage": "pricing",
    "window": "now",
    "priceDate": "2026-12-15",
-   "when": "Offer open 11–15 Dec; 2.42x subscribed on day 1; allotment 16 Dec; tentative listing 18 Dec on BSE and NSE (may change)",
+   "when": "Offer open 11–15 Dec (closes today); about 20x subscribed by end of day 2, with retail about 30x and NII about 39x; allotment 16 Dec; tentative listing 18 Dec on BSE and NSE (may change)",
    "valB": null,
    "valText": "Not reported",
    "raise": "Rs 1,329.36 crore: Rs 423.72 crore new shares plus Rs 905.64 crore sold by existing holders",
@@ -2050,6 +2070,10 @@
    },
    "sources": [
     {
+     "t": "IPOji — Atomberg subscription status (updated 14 Dec 2026)",
+     "u": "https://www.ipoji.com/ipo-subscription/atomberg-technologies-ipo"
+    },
+    {
      "t": "Chittorgarh Atomberg news",
      "u": "https://www.chittorgarh.com/ipo_news/atomberg-technologies-ipo/3227/"
     },
@@ -2062,7 +2086,7 @@
      "u": "https://groww.in/blog/atomberg-technologies-ipo-opening-on-december-11-2026-price-band-issue-size-and-key-details"
     }
    ],
-   "updated": "2026-12-12",
+   "updated": "2026-12-15",
    "date": "2026-12-18"
   },
   {
@@ -2077,8 +2101,8 @@
    "window": "now",
    "priceDate": "2026-12-18",
    "when": "Anchor bids 15 Dec; offer open 16–18 Dec; allotment 21 Dec; tentative listing 23 Dec (may change)",
-   "valB": null,
-   "valText": "Not reported",
+   "valB": 1.1,
+   "valText": "About Rs 10,200 crore (≈$1.1bn) after the offer at the top of the range (Mint, via India IPO)",
    "raise": "Rs 2,115 crore: Rs 1,365 crore new shares plus Rs 750 crore sold by existing holders",
    "range": "Rs 104–110 per share",
    "about": "Indian microfinance lender that makes small loans, mostly to women in rural and semi-urban areas who run small businesses. It earns interest on these loans.",
@@ -2106,7 +2130,7 @@
      "u": "https://www.indiaipo.in/news/detail/norges-ifc-and-others-queue-up-for-svatantra-microfins-650-crore-anchor-book"
     }
    ],
-   "updated": "2026-12-14",
+   "updated": "2026-12-15",
    "date": "2026-12-23"
   },
   {
@@ -2220,9 +2244,143 @@
     }
    ],
    "updated": "2026-12-13"
+  },
+  {
+   "id": "syngenta",
+   "name": "Syngenta",
+   "ticker": "",
+   "exchange": "Hong Kong",
+   "sector": "Crop protection & seeds",
+   "country": "China / Switzerland",
+   "region": "other",
+   "stage": "prep",
+   "window": "2027",
+   "when": "Hong Kong IPO targeted for early 2027 (Reuters)",
+   "valB": 66,
+   "valText": "At least $66bn targeted (Reuters)",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "about": "Swiss-based agricultural company owned by China's state chemicals group, selling pesticides, herbicides and seeds to farmers worldwide. It earns money from sales of these crop protection products and seeds.",
+   "facts": [
+    "Reuters reports the group is aiming for a Hong Kong listing in early 2027 at a valuation of at least $66bn.",
+    "It would be one of the largest Asian listings of 2027 if it goes ahead.",
+    "Risks: farm-input demand is cyclical and weather-dependent, and state ownership and earlier abandoned listing attempts add uncertainty."
+   ],
+   "sources": [
+    {
+     "t": "Reuters via Yahoo Finance — AI reality check shifts Asia 2027 IPO spotlight, 15 Dec 2026",
+     "u": "https://finance.yahoo.com/news/ai-reality-check-shifts-asia-021237773.html"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "deepseek",
+   "name": "DeepSeek",
+   "ticker": "",
+   "exchange": "Shanghai (planned)",
+   "sector": "AI models",
+   "country": "China",
+   "region": "other",
+   "stage": "prep",
+   "window": "2027",
+   "when": "Plans to file for a Shanghai IPO by early February 2027 (Reuters)",
+   "valB": 250,
+   "valText": "About $250bn sought (Reuters)",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "about": "Chinese artificial-intelligence lab that builds large language models, many released openly. It earns money mainly by charging developers and businesses to use its models through an online service.",
+   "facts": [
+    "Reuters reports DeepSeek is seeking a valuation of about $250bn for a Shanghai listing, with a filing by early February.",
+    "EY lists it among possible large listings in 2027.",
+    "Risks: Chinese approval for listings is uncertain, competition among AI labs is intense, and recent Asian AI listings have traded below their debut prices."
+   ],
+   "sources": [
+    {
+     "t": "Reuters via Yahoo Finance — AI reality check shifts Asia 2027 IPO spotlight, 15 Dec 2026",
+     "u": "https://finance.yahoo.com/news/ai-reality-check-shifts-asia-021237773.html"
+    },
+    {
+     "t": "Euronews — EY: Europe hosted more IPOs than the US in 2026, 14 Dec 2026",
+     "u": "https://www.euronews.com/2026/12/14/europe-hosted-more-ipos-than-the-us-in-2026-but-raised-far-less-money-ey-says"
+    }
+   ],
+   "updated": "2026-12-15"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-15-ant-lockup-today",
+   "date": "2026-12-15",
+   "title": "Anthropic's 303m-share lock-up release arrives",
+   "summary": "Up to 303 million Anthropic shares, split between Class A and Class N, become eligible for sale today, with further releases reported for January.",
+   "ipo": "anthropic",
+   "source": "ROIC",
+   "url": "https://www.roic.ai/news/anthropic-shares-slip-as-lockup-expiry-looms-wall-street-optimism-fails-to-offset-selling-12-14-2026"
+  },
+  {
+   "id": "2026-12-14-ant-analyst-initiations",
+   "date": "2026-12-14",
+   "title": "Wall Street starts covering Anthropic",
+   "summary": "Underwriting banks began coverage after the quiet period, mostly at buy or equivalent, with price targets reported between $148 and $175 and Barclays more cautious.",
+   "ipo": "anthropic",
+   "source": "Reuters (via WSAU)",
+   "url": "https://wsau.com/2026/12/14/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo/"
+  },
+  {
+   "id": "2026-12-14-spacex-up-1-5",
+   "date": "2026-12-14",
+   "title": "SpaceX gains as chip stocks slide",
+   "summary": "SpaceX shares rose about 1.5% on Monday while Nvidia and Intel led a broad chip sell-off.",
+   "ipo": "spacex",
+   "source": "Investopedia (via Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-133813134.html"
+  },
+  {
+   "id": "2026-12-14-atomberg-20x",
+   "date": "2026-12-14",
+   "title": "Atomberg book passes 20x before final day",
+   "summary": "The fan maker's offer was about 20 times subscribed by the end of day two, led by individual and non-institutional bidders, ahead of today's close.",
+   "ipo": "atomberg",
+   "source": "IPOji",
+   "url": "https://www.ipoji.com/ipo-subscription/atomberg-technologies-ipo"
+  },
+  {
+   "id": "2026-12-15-oyo-under-covered-day2",
+   "date": "2026-12-15",
+   "title": "OYO parent's IPO still under-covered on last day",
+   "summary": "PRISM's offer was about 0.8 times subscribed after two days of bidding, with retail demand ahead of institutions, going into the final day.",
+   "ipo": "prism-oyo",
+   "source": "Alphave / India IPO",
+   "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-15th-december-2026"
+  },
+  {
+   "id": "2026-12-15-asia-2027-safer-bets",
+   "date": "2026-12-15",
+   "title": "Asia's 2027 IPO pipeline tilts away from AI",
+   "summary": "Bankers expect healthcare, consumer and traditional firms such as Syngenta to gain ground in Asia next year as recent AI listings trade below their debuts.",
+   "ipo": "syngenta",
+   "source": "Reuters (via Yahoo Finance)",
+   "url": "https://finance.yahoo.com/news/ai-reality-check-shifts-asia-021237773.html"
+  },
+  {
+   "id": "2026-12-14-ey-europe-2026-tally",
+   "date": "2026-12-14",
+   "title": "EY: Europe led on IPO count, US on money",
+   "summary": "Europe hosted 125 IPOs in 2026 raising $15.7bn, while the US had 109 raising about $259bn, and BASF's agriculture unit is among Germany's 2027 candidates.",
+   "ipo": "basf-agri",
+   "source": "Euronews (EY)",
+   "url": "https://www.euronews.com/2026/12/14/europe-hosted-more-ipos-than-the-us-in-2026-but-raised-far-less-money-ey-says"
+  },
+  {
+   "id": "2026-12-14-kraken-q2-2027",
+   "date": "2026-12-14",
+   "title": "Kraken's IPO pushed to Q2 2027 at the earliest",
+   "summary": "A Houlihan Lokey report says Kraken's parent has delayed its US listing and expects more crypto firms to pick a sale over an IPO next year.",
+   "ipo": "kraken",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says"
+  },
   {
    "id": "2026-12-10-plaid-banks-2027",
    "date": "2026-12-10",
