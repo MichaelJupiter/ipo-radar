@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-15",
-  "brief": "Bidding for Atomberg (about 20x subscribed after day 2) and OYO parent PRISM (about 0.8x) closes today, with both debuts pencilled in for 18 Dec; Rayson prices in Hong Kong on 16 Dec and Svatantra Microfin opens 16 Dec. Anthropic's first big lock-up release of up to 303m shares takes effect today, a day after banks began coverage with targets of $148–175. Reuters reports Syngenta (≥$66bn) and DeepSeek (~$250bn) lining up 2027 listings."
+  "updated": "2026-12-16",
+  "brief": "Atomberg closed about 132x subscribed and OYO parent PRISM about 1.74x; both are set to debut 18 Dec, alongside Rayson in Hong Kong, which prices today. Anthropic rose 4.9% to a record $129.22 close as its first lock-up passed, and Carlsberg India opens its Rs 404–425 offer on 17 Dec. SGB-Smit is weighing a Frankfurt IPO as soon as January."
  },
  "ipos": [
   {
    "id": "anthropic",
-   "asOf": "11 Dec 2026, post-close quote (Motley Fool)",
-   "chg": 46.6,
+   "asOf": "Close 15 Dec 2026",
+   "chg": 55.7,
    "country": "US",
    "cur": "$",
    "date": "2026-11-19",
@@ -17,7 +17,7 @@
     "Began trading on Nasdaq as ANT on 19 Nov 2026 after pricing at $83.00, above the $70–$78 range; the upsized deal raised about $81.3bn before the banks' option.",
     "The first trade was $111.50, about 34% above the IPO price; the shares then faded and closed at $97.17, up 17.1%, on a day when the main US indices fell about 2%.",
     "On 20 Nov the shares fell 8.5% to $88.91 and the banks exercised their over-allotment option, lifting IPO proceeds to about $93.5bn. On 24 Nov they closed at $81.91, the first close below the $83 IPO price. On 25 Nov they dropped about 8% early to a low of $73.85, briefly taking the market value below $1tn, then recovered to close at $82.79, still just under the IPO price, as several brokers started coverage with buy-equivalent ratings. On 27 Nov, in a shortened session, they rose 11.0% to $91.88, the highest close since the debut and about 11% above the IPO price. On 30 Nov they jumped 15.9% to $106.45, the first close above $100 since the debut, after Dario Amodei said pretraining of the next frontier model would be pushed back by at least six weeks; the stock joins MSCI's global standard indexes from 1 Dec. On 1 Dec they rose 4.1% to $110.76, the highest close so far but below the $115.10 intraday high of the first day.",
-    "Q3 2026 revenue was reported at $17.0bn with a nine-month net loss of $104.0bn. Locked-up shares are released in stages: about 303m more (174m Class A, 129m Class N) become eligible on 15 Dec 2026 and another 303m on 5 Jan 2027, per the prospectus schedule as summarised by The Motley Fool; later releases are tied to earnings dates and can shift."
+    "Q3 2026 revenue was reported at $17.0bn with a nine-month net loss of $104.0bn. On 15 Dec, the day up to 303m locked-up shares became free to sell, the stock rose 4.9% to a $129.22 close after an intraday record of $131.84, on below-average volume; it joins the Nasdaq-100 on 21 Dec. Further releases follow on 5 Jan, 19 Jan and 2 Feb 2027, and later ones are tied to earnings dates and can shift."
    ],
    "fin": {
     "growth": "+1,127% YoY",
@@ -26,9 +26,9 @@
    },
    "ipoNum": 83,
    "ipoPrice": "$83.00",
-   "last": "$121.64",
-   "lastNum": 121.64,
-   "lockNote": "Estimate: 180 days after pricing. Releases are staggered: up to 303m shares (174m Class A, 129m Class N) became eligible on 15 Dec 2026; further tranches are reported for 5 Jan and 19 Jan 2027",
+   "last": "$129.22",
+   "lastNum": 129.22,
+   "lockNote": "Estimate: 180 days after pricing. Releases are staggered: the first, up to 303m shares, took effect 15 Dec 2026; up to 303m more on 5 Jan 2027 and up to 353m each on 19 Jan and 2 Feb 2027, per the prospectus as reported",
    "lockupDate": "2027-05-17",
    "name": "Anthropic",
    "priceDate": "2026-11-18",
@@ -64,6 +64,10 @@
     "underwriters": "22 banks, led by Goldman Sachs and Morgan Stanley"
    },
    "sources": [
+    {
+     "t": "BigGo Finance — Anthropic lockup passes without a selloff as shares hit record",
+     "u": "https://finance.biggo.com/news/5f7b89dd-9f78-48bb-bfbb-4216daa7e9ca"
+    },
     {
      "t": "ROIC — shares slip as lock-up looms, 14 Dec 2026",
      "u": "https://www.roic.ai/news/anthropic-shares-slip-as-lockup-expiry-looms-wall-street-optimism-fails-to-offset-selling-12-14-2026"
@@ -219,7 +223,7 @@
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "valB": 1090,
    "valText": "About $1.09tn at the 24 Nov close (Kotak Neo)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
@@ -1919,7 +1923,7 @@
    "window": "now",
    "priceDate": "2026-12-15",
    "date": "2026-12-18",
-   "when": "Offer open 11–15 Dec (closes today); about 0.8x subscribed after day 2, retail about 1.3x; allotment expected 16 Dec; debut expected 18 Dec on BSE and NSE (tentative, may change)",
+   "when": "Offer closed 15 Dec about 1.74x subscribed (retail about 2.6x, QIB 1.58x, NII 1.46x); allotment 16 Dec; listing expected 18 Dec on BSE and NSE (may change)",
    "valB": 2.5,
    "valText": "About Rs 22,957 crore (about $2.5bn) at the top of the range",
    "raise": "Rs 3,350 crore, all new shares (cut from Rs 6,650 crore planned earlier)",
@@ -1968,6 +1972,10 @@
    },
    "sources": [
     {
+     "t": "Millennium Post (PTI) — OYO parent PRISM IPO subscribed 1.74x on last day",
+     "u": "https://www.millenniumpost.in/business/oyo-parent-prisms-ipo-subscribed-174x-on-last-day-687031"
+    },
+    {
      "t": "Alphave — IPO subscription tracker (15 Dec 2026)",
      "u": "https://www.alphave.in/ipo"
     },
@@ -2004,42 +2012,62 @@
      "u": "https://groww.in/blog/oravel-stays-oyo-ipo-opening-on-december-11-2026"
     }
    ],
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "id": "carlsberg-india",
    "name": "Carlsberg India",
    "ticker": "",
-   "exchange": "India (exchange not named)",
+   "exchange": "BSE and NSE",
    "sector": "Beer / brewing",
    "country": "India",
    "region": "other",
-   "stage": "filed",
-   "window": "2026",
-   "when": "Bloomberg reports the offer may launch as early as the week of 14 Dec; no date fixed (may change)",
-   "valB": 2.7,
-   "valText": "About Rs 24,500 crore (about $2.7bn), per Bloomberg sources",
-   "raise": "About Rs 3,700 crore, all shares sold by the parent",
-   "range": "Not set",
+   "stage": "pricing",
+   "window": "now",
+   "when": "Anchor bids 16 Dec; offer open 17–21 Dec; allotment 22 Dec; tentative listing 24 Dec on BSE and NSE (may change)",
+   "valB": 2.65,
+   "valText": "Up to Rs 24,485 crore (about $2.65bn) at the top of the range",
+   "raise": "Up to about Rs 3,673 crore, all an offer for sale by the parent",
+   "range": "Rs 404–425 per share",
    "about": "Indian arm of Danish brewer Carlsberg, which brews and sells beer brands across India. It earns money from selling beer to distributors and retailers in the states where it operates.",
    "facts": [
     "Described as India's second-largest brewer, with a 21.9% market share across 16 states and union territories.",
     "The planned offer is entirely a sale of up to 86.42m existing shares (about 15%) by Carlsberg's South Asian Breweries; the company itself would receive no new money.",
     "Carlsberg filed confidentially in July and made the prospectus public on 27 Oct 2026; Kotak Mahindra Capital, Citigroup and JPMorgan are advising.",
-    "Risks: beer sales depend on state-by-state alcohol taxes and rules in India, and the parent stays in control after the sale."
+    "Risks: sales lean heavily on Tuborg Strong (nearly three-quarters of sales), it competes with market leader United Breweries, beer sales depend on state alcohol taxes and rules, and the parent stays in control after the sale."
    ],
    "fin": {
-    "rev": "Rs 8,709 crore (FY to Mar 2026)",
-    "growth": "Not reported",
-    "net": "Not reported"
+    "rev": "Rs 8,709 crore (FY to Mar 2026); Rs 5,497 crore (6 months to Sep 2026)",
+    "growth": "−2.2% (FY26); +23% (6 months to Sep 2026)",
+    "net": "Rs 534.5 crore (FY26); Rs 306.4 crore (6 months to Sep 2026)"
    },
    "sources": [
+    {
+     "t": "Business Today — Carlsberg IPO opens on 17 Dec: price band, size, key dates",
+     "u": "https://businesstoday.in/markets/ipo-corner/story/carlsberg-ipo-opens-on-december-17-check-price-band-issue-size-valuation-key-details-572987-2026-12-14"
+    },
+    {
+     "t": "ThePrint (Reuters) — Carlsberg India fixes IPO price band, seeks up to $2.65bn valuation",
+     "u": "https://theprint.in/india/carlsberg-india-fixes-ipo-price-band-seeks-valuation-of-up-to-2-65-bn-as-issue-opens-on-17-dec/3125945/"
+    },
     {
      "t": "Business Standard (Bloomberg) — Carlsberg values India business at Rs 24,500 crore ahead of IPO",
      "u": "https://www.business-standard.com/markets/ipo/carlsberg-values-india-business-at-24-500-crore-ahead-of-planned-ipo-126120900505_1.html"
     }
    ],
-   "updated": "2026-12-10"
+   "updated": "2026-12-16",
+   "priceDate": "2026-12-21",
+   "date": "2026-12-24",
+   "sheet": {
+    "underwriters": "Kotak Mahindra Capital, Citigroup Global Markets India, JP Morgan India",
+    "offer": "Up to 86,418,887 existing shares sold by South Asian Breweries (Carlsberg); no new shares",
+    "proceeds": "All proceeds go to the selling shareholder",
+    "risks": [
+     "Dependence on Tuborg Strong",
+     "Competition from United Breweries",
+     "State-level alcohol taxes and regulation"
+    ]
+   }
   },
   {
    "id": "atomberg",
@@ -2052,7 +2080,7 @@
    "stage": "pricing",
    "window": "now",
    "priceDate": "2026-12-15",
-   "when": "Offer open 11–15 Dec (closes today); about 20x subscribed by end of day 2, with retail about 30x and NII about 39x; allotment 16 Dec; tentative listing 18 Dec on BSE and NSE (may change)",
+   "when": "Offer closed 15 Dec about 132.6x subscribed (QIB 143.6x, NII 146.4x, retail 82.2x); allotment 16 Dec; tentative listing 18 Dec on BSE and NSE (may change)",
    "valB": null,
    "valText": "Not reported",
    "raise": "Rs 1,329.36 crore: Rs 423.72 crore new shares plus Rs 905.64 crore sold by existing holders",
@@ -2070,6 +2098,10 @@
    },
    "sources": [
     {
+     "t": "IPO Watch — Atomberg Technologies IPO subscription status",
+     "u": "https://ipowatch.in/atomberg-technologies-ipo-subscription-status/"
+    },
+    {
      "t": "IPOji — Atomberg subscription status (updated 14 Dec 2026)",
      "u": "https://www.ipoji.com/ipo-subscription/atomberg-technologies-ipo"
     },
@@ -2086,7 +2118,7 @@
      "u": "https://groww.in/blog/atomberg-technologies-ipo-opening-on-december-11-2026-price-band-issue-size-and-key-details"
     }
    ],
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "date": "2026-12-18"
   },
   {
@@ -2100,7 +2132,7 @@
    "stage": "pricing",
    "window": "now",
    "priceDate": "2026-12-18",
-   "when": "Anchor bids 15 Dec; offer open 16–18 Dec; allotment 21 Dec; tentative listing 23 Dec (may change)",
+   "when": "Offer open 16–18 Dec after an anchor book of about Rs 630 crore on 15 Dec (IFC, SBI and ICICI Prudential funds, Norway's pension fund among investors); allotment 21 Dec; tentative listing 23 Dec (may change)",
    "valB": 1.1,
    "valText": "About Rs 10,200 crore (≈$1.1bn) after the offer at the top of the range (Mint, via India IPO)",
    "raise": "Rs 2,115 crore: Rs 1,365 crore new shares plus Rs 750 crore sold by existing holders",
@@ -2118,6 +2150,10 @@
    },
    "sources": [
     {
+     "t": "Chittorgarh — Svatantra Microfin IPO subscription and anchor investors",
+     "u": "https://www.chittorgarh.com/ipo_subscription/svatantra-microfin-ipo/3220/"
+    },
+    {
      "t": "India IPO — daily IPO update 11 Dec 2026 (Svatantra Microfin size, price band, dates)",
      "u": "https://indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-11th-december-2026"
     },
@@ -2130,7 +2166,7 @@
      "u": "https://www.indiaipo.in/news/detail/norges-ifc-and-others-queue-up-for-svatantra-microfins-650-crore-anchor-book"
     }
    ],
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "date": "2026-12-23"
   },
   {
@@ -2182,7 +2218,7 @@
    "stage": "pricing",
    "window": "now",
    "date": "2026-12-18",
-   "when": "Applications close noon 15 Dec; price set 16 Dec; trading set to start 18 Dec (may change)",
+   "when": "Price to be set 16 Dec; trading set to start 18 Dec on the Hong Kong Main Board under code 6800 (may change)",
    "valB": 3.1,
    "valText": "About HK$24bn market value at launch (Bamboo Works estimate)",
    "raise": "About HK$940m (≈US$120m) net at midpoint; 4.64m shares",
@@ -2200,6 +2236,10 @@
    },
    "sources": [
     {
+     "t": "IPOX — Rayson IPO calendar entry",
+     "u": "https://www.ipox.com/ipo-calendar/rayson"
+    },
+    {
      "t": "Bamboo Works — Rayson launches Hong Kong IPO into memory maelstrom (11 Dec 2026)",
      "u": "https://thebambooworks.com/rayson-launches-hong-kong-ipo-into-memory-maelstrom/"
     },
@@ -2208,7 +2248,7 @@
      "u": "https://www.etnet.com.hk/www/eng/stocks/ci_ipo_detail.php?code=06800"
     }
    ],
-   "updated": "2026-12-14",
+   "updated": "2026-12-16",
    "priceDate": "2026-12-16"
   },
   {
@@ -2306,9 +2346,98 @@
     }
    ],
    "updated": "2026-12-15"
+  },
+  {
+   "id": "sgb-smit",
+   "name": "SGB-Smit",
+   "ticker": "",
+   "exchange": "Frankfurt",
+   "sector": "Power transformers",
+   "country": "Germany",
+   "region": "eu",
+   "stage": "prep",
+   "window": "2027",
+   "when": "Considering a Frankfurt IPO as soon as January 2027, per Bloomberg; no final decision (may change)",
+   "valB": 4.3,
+   "valText": "About €4bn ($4.3bn) or more (Bloomberg, reported)",
+   "raise": "About €1bn (Handelsblatt, reported in September)",
+   "range": "Not set",
+   "about": "German maker of power and distribution transformers, the equipment that steps voltage up and down on electricity grids. It earns money selling and servicing transformers for utilities, grid operators and industry from plants around the world.",
+   "facts": [
+    "Owned by private equity firm One Equity Partners; Goldman Sachs, JPMorgan and Morgan Stanley are reported to be organising the listing.",
+    "Its order backlog rose almost 22% in the first nine months of 2026 to a record €5.36bn, as grid investment rises.",
+    "Timing and size are press reports, not company announcements, and depend on market conditions.",
+    "Risks: demand depends on utility and grid spending cycles, and a private equity owner would remain a large seller."
+   ],
+   "fin": {
+    "rev": "€1.36bn (9 months 2026)",
+    "growth": "+13.5% (9 months 2026)",
+    "net": "Not reported"
+   },
+   "sources": [
+    {
+     "t": "IPOX — SGB-Smit eyes Frankfurt IPO launch as soon as January",
+     "u": "https://www.ipox.com/news/ipo-news-sgb-smit-eyes-frankfurt-ipo-launch-as-soon-as-january"
+    }
+   ],
+   "updated": "2026-12-16"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-16-atomberg-132x",
+   "date": "2026-12-16",
+   "title": "Atomberg IPO closes 132x subscribed",
+   "summary": "The fan and appliance maker's Rs 1,330 crore offer drew about 132.6 times the shares on sale, led by institutional and wealthy investors.",
+   "ipo": "atomberg",
+   "source": "IPO Watch",
+   "url": "https://ipowatch.in/atomberg-technologies-ipo-subscription-status/"
+  },
+  {
+   "id": "2026-12-16-oyo-1-74x",
+   "date": "2026-12-16",
+   "title": "OYO parent PRISM IPO ends 1.74x subscribed",
+   "summary": "After a slow start, the Rs 3,350 crore offer was covered 1.74 times on its last day, with retail bids at about 2.6 times.",
+   "ipo": "prism-oyo",
+   "source": "Millennium Post (PTI)",
+   "url": "https://www.millenniumpost.in/business/oyo-parent-prisms-ipo-subscribed-174x-on-last-day-687031"
+  },
+  {
+   "id": "2026-12-16-ant-lockup-record",
+   "date": "2026-12-16",
+   "title": "Anthropic hits record as first lock-up passes",
+   "summary": "On the day up to 303m shares were freed to sell, Anthropic closed up 4.9% at $129.22 after an intraday high of $131.84.",
+   "ipo": "anthropic",
+   "source": "BigGo Finance",
+   "url": "https://finance.biggo.com/news/5f7b89dd-9f78-48bb-bfbb-4216daa7e9ca"
+  },
+  {
+   "id": "2026-12-16-carlsberg-india-band",
+   "date": "2026-12-16",
+   "title": "Carlsberg India sets Rs 404–425 band",
+   "summary": "The Tuborg brewer's fully secondary offer of up to Rs 3,673 crore opens 17 Dec and values it at up to about $2.65bn.",
+   "ipo": "carlsberg-india",
+   "source": "ThePrint (Reuters)",
+   "url": "https://theprint.in/india/carlsberg-india-fixes-ipo-price-band-seeks-valuation-of-up-to-2-65-bn-as-issue-opens-on-17-dec/3125945/"
+  },
+  {
+   "id": "2026-12-16-sgb-smit-frankfurt",
+   "date": "2026-12-16",
+   "title": "SGB-Smit weighs Frankfurt IPO as soon as January",
+   "summary": "The One Equity Partners-owned transformer maker could seek a valuation of about €4bn or more, Bloomberg reported.",
+   "ipo": "sgb-smit",
+   "source": "IPOX",
+   "url": "https://www.ipox.com/news/ipo-news-sgb-smit-eyes-frankfurt-ipo-launch-as-soon-as-january"
+  },
+  {
+   "id": "2026-12-16-svatantra-anchor",
+   "date": "2026-12-16",
+   "title": "Svatantra Microfin opens after anchor round",
+   "summary": "The Ananya Birla-led lender's Rs 2,115 crore IPO opens 16–18 Dec after placing about Rs 630 crore with anchor investors including IFC.",
+   "ipo": "svatantra-microfin",
+   "source": "Chittorgarh",
+   "url": "https://www.chittorgarh.com/ipo_subscription/svatantra-microfin-ipo/3220/"
+  },
   {
    "id": "2026-12-15-ant-lockup-today",
    "date": "2026-12-15",
