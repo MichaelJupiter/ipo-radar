@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-16",
-  "brief": "Atomberg closed about 132x subscribed and OYO parent PRISM about 1.74x; both are set to debut 18 Dec, alongside Rayson in Hong Kong, which prices today. Anthropic rose 4.9% to a record $129.22 close as its first lock-up passed, and Carlsberg India opens its Rs 404–425 offer on 17 Dec. SGB-Smit is weighing a Frankfurt IPO as soon as January."
+  "updated": "2026-12-17",
+  "brief": "Atomberg and OYO parent PRISM are due to debut on 18 Dec alongside Rayson in Hong Kong, while Carlsberg India's Rs 404–425 offer opens today and Svatantra Microfin was 37% booked on day one. Sagar Defence Engineering will take bids at Rs 93–98 from 22 Dec. Anthropic rose in premarket trading on 16 Dec after a Citi Buy initiation, ahead of its Nasdaq-100 entry on 21 Dec."
  },
  "ipos": [
   {
@@ -752,8 +752,8 @@
   },
   {
    "id": "spacex",
-   "asOf": "Close 11 Dec 2026",
-   "chg": 7.2,
+   "asOf": "Close 14 Dec 2026",
+   "chg": 8.9,
    "country": "US",
    "cur": "$",
    "date": "2026-06-12",
@@ -767,8 +767,8 @@
    ],
    "ipoNum": 135,
    "ipoPrice": "$135.00",
-   "last": "$144.76",
-   "lastNum": 144.76,
+   "last": "$146.95",
+   "lastNum": 146.95,
    "lockNote": "The standard 180-day lock-up ended after the 8 Dec 2026 close (up to 797.6m shares); Elon Musk's roughly 6.4bn shares stay locked until 12 Jun 2027",
    "lockupDate": "2027-06-12",
    "name": "SpaceX",
@@ -878,17 +878,21 @@
     {
      "t": "Motley Fool via Mitrade — sizing up SpaceX's lock-up expiry (4 Dec)",
      "u": "https://www.mitrade.com/insights/news/live-news/article-8-2295846-20261204"
+    },
+    {
+     "t": "Gotrade — SpaceX stock news, 15 Dec 2026",
+     "u": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-15-2026/"
     }
    ],
    "stage": "listed",
    "ticker": "SPCX",
-   "updated": "2026-12-12",
+   "updated": "2026-12-17",
    "about": "US rocket and satellite company. It launches satellites and astronauts with its reusable Falcon rockets and runs Starlink, a satellite internet service with millions of subscribers."
   },
   {
    "id": "skhynix",
-   "asOf": "Stock Analysis, 9 Dec 2026",
-   "chg": -10.2,
+   "asOf": "Close 11 Dec 2026 (AktienCheck)",
+   "chg": -13.5,
    "country": "South Korea",
    "cur": "$",
    "date": "2026-07-10",
@@ -901,8 +905,8 @@
    ],
    "ipoNum": 149,
    "ipoPrice": "$149.00",
-   "last": "$133.79",
-   "lastNum": 133.79,
+   "last": "$128.85",
+   "lastNum": 128.85,
    "name": "SK hynix (ADS)",
    "raise": "$26.51bn",
    "region": "other",
@@ -923,11 +927,15 @@
     {
      "t": "IPOScoop — 2026 pricings",
      "u": "https://www.iposcoop.com/current-year-pricings/"
+    },
+    {
+     "t": "AktienCheck — IPO-Check KW 50 2026",
+     "u": "https://aktiencheck.de/artikel/ipo-check-ausgabepreis-kw-50-2026"
     }
    ],
    "stage": "listed",
    "ticker": "SKHY",
-   "updated": "2026-12-12",
+   "updated": "2026-12-17",
    "about": "South Korean maker of memory chips (DRAM and NAND), including the high-bandwidth memory used in AI chips. The US listing is in ADS form: certificates that represent its Korean shares."
   },
   {
@@ -1062,8 +1070,8 @@
   },
   {
    "id": "csg",
-   "asOf": "Close 24 Nov 2026 (MarketScreener)",
-   "chg": -64.4,
+   "asOf": "Close 11 Dec 2026 (AktienCheck)",
+   "chg": -66.1,
    "country": "Czech Republic",
    "cur": "€",
    "date": "2026-01-23",
@@ -1076,8 +1084,8 @@
    ],
    "ipoNum": 25,
    "ipoPrice": "€25.00",
-   "last": "€8.90",
-   "lastNum": 8.9,
+   "last": "€8.48",
+   "lastNum": 8.48,
    "name": "CSG (Czechoslovak Group)",
    "raise": "€3.8bn",
    "region": "eu",
@@ -1098,11 +1106,15 @@
     {
      "t": "Expats.cz — CSG shares plunge",
      "u": "https://www.expats.cz/czech-news/article/csg-shares-plunge-more-than-20-percent-as-czech-arms-giant-cuts-margin-outlook"
+    },
+    {
+     "t": "AktienCheck — IPO-Check KW 50 2026",
+     "u": "https://aktiencheck.de/artikel/ipo-check-ausgabepreis-kw-50-2026"
     }
    ],
    "stage": "listed",
    "ticker": "CSG",
-   "updated": "2026-11-27",
+   "updated": "2026-12-17",
    "about": "Czech defence and industrial group that makes ammunition, military vehicles and other defence equipment. It listed in Amsterdam."
   },
   {
@@ -2132,7 +2144,7 @@
    "stage": "pricing",
    "window": "now",
    "priceDate": "2026-12-18",
-   "when": "Offer open 16–18 Dec after an anchor book of about Rs 630 crore on 15 Dec (IFC, SBI and ICICI Prudential funds, Norway's pension fund among investors); allotment 21 Dec; tentative listing 23 Dec (may change)",
+   "when": "Offer open 16–18 Dec after an anchor book of about Rs 630 crore on 15 Dec (IFC, SBI and ICICI Prudential funds, Norway's pension fund among investors); allotment 21 Dec; tentative listing 23 Dec (may change); 37% subscribed on day one (16 Dec)",
    "valB": 1.1,
    "valText": "About Rs 10,200 crore (≈$1.1bn) after the offer at the top of the range (Mint, via India IPO)",
    "raise": "Rs 2,115 crore: Rs 1,365 crore new shares plus Rs 750 crore sold by existing holders",
@@ -2164,9 +2176,13 @@
     {
      "t": "India IPO (Mint) — anchor book interest, 11 Dec 2026",
      "u": "https://www.indiaipo.in/news/detail/norges-ifc-and-others-queue-up-for-svatantra-microfins-650-crore-anchor-book"
+    },
+    {
+     "t": "India IPO — daily IPO update 17 Dec 2026",
+     "u": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-17th-december-2026"
     }
    ],
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "date": "2026-12-23"
   },
   {
@@ -2381,6 +2397,45 @@
     }
    ],
    "updated": "2026-12-16"
+  },
+  {
+   "id": "sagar-defence",
+   "name": "Sagar Defence Engineering",
+   "ticker": "",
+   "exchange": "BSE and NSE",
+   "sector": "Defence / unmanned systems",
+   "country": "India",
+   "region": "other",
+   "stage": "pricing",
+   "window": "now",
+   "when": "Bidding 22–24 Dec 2026; listing date not yet confirmed (dates can change)",
+   "valText": "Not reported in sources read",
+   "raise": "About Rs 3,410 crore: about Rs 1,200 crore new shares plus about Rs 2,212 crore sold by existing holders",
+   "range": "Rs 93–98 per share",
+   "about": "Indian maker of unmanned and autonomous vehicles for use at sea, in the air and underwater. It sells these systems mainly to defence forces and also to commercial customers for maritime security and surveillance.",
+   "facts": [
+    "Media reports describe it as one of the largest Indian defence-sector IPOs in years.",
+    "Most of the money goes to selling shareholders rather than the company.",
+    "A Rs 300 crore pre-IPO placement was done at Rs 97.27 per share in November.",
+    "Risks: reliance on a few defence buyers, uneven order flow, and a valuation that is high relative to its revenue base."
+   ],
+   "fin": {
+    "rev": "About Rs 254.6 crore (FY26, as reported)",
+    "growth": "Not reported",
+    "net": "About Rs 87.9 crore (FY26, as reported)"
+   },
+   "sources": [
+    {
+     "t": "India IPO — daily IPO update 17 Dec 2026 (price band, dates, size)",
+     "u": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-17th-december-2026"
+    },
+    {
+     "t": "Univest — Sagar Defence IPO details, 14 Dec 2026",
+     "u": "https://univest.in/blogs/sagar-defence-ipo-rs-3412-crore-launch-next-week-fresh-issue-ofs-pre-ipo-price-biggest-defence-listing-since-hal"
+    }
+   ],
+   "updated": "2026-12-17",
+   "priceDate": "2026-12-24"
   }
  ],
  "news": [
@@ -4075,6 +4130,51 @@
    "ipo": "",
    "source": "India IPO",
    "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-12th-december-2026"
+  },
+  {
+   "id": "2026-12-17-svatantra-day-one",
+   "date": "2026-12-17",
+   "title": "Svatantra Microfin 37% booked on day one",
+   "summary": "Svatantra Microfin's Rs 2,115 crore IPO drew bids for about 53 million of 143 million shares on its first day.",
+   "ipo": "svatantra-microfin",
+   "source": "India IPO",
+   "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-17th-december-2026"
+  },
+  {
+   "id": "2026-12-17-sagar-defence-band",
+   "date": "2026-12-17",
+   "title": "Sagar Defence sets Rs 93–98 band",
+   "summary": "Drone and unmanned-vessel maker Sagar Defence Engineering will take bids for its roughly Rs 3,410 crore IPO from 22 to 24 Dec.",
+   "ipo": "sagar-defence",
+   "source": "India IPO",
+   "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-17th-december-2026"
+  },
+  {
+   "id": "2026-12-17-chandan-steel-drhp",
+   "date": "2026-12-17",
+   "title": "Chandan Steel refiles IPO papers",
+   "summary": "Chandan Steel filed updated draft papers for a Rs 530 crore new-share issue plus a sale by existing holders; pricing is not set.",
+   "ipo": "",
+   "source": "India IPO",
+   "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-17th-december-2026"
+  },
+  {
+   "id": "2026-12-16-anthropic-citi-premarket",
+   "date": "2026-12-16",
+   "title": "Anthropic jumps premarket on Citi Buy call",
+   "summary": "Anthropic traded about 4% higher before Wednesday's open after Citi started coverage at Buy with a $185 target, days before its Nasdaq-100 entry on 21 Dec.",
+   "ipo": "anthropic",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64201091/why-is-anthropic-stock-surging-wednesday"
+  },
+  {
+   "id": "2026-12-15-ey-germany-ipos",
+   "date": "2026-12-15",
+   "title": "EY: Germany had 11 IPOs in 2026",
+   "summary": "EY's barometer counts 11 German IPOs raising about €875 million this year and expects 10 to 12 in 2027.",
+   "ipo": "",
+   "source": "Netz-Trends (EY)",
+   "url": "https://www.netz-trends.de/ipo-barometer-boersengaenge-dezember-2026/"
   }
  ]
 }
