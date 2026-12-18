@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-17",
-  "brief": "Atomberg and OYO parent PRISM are due to debut on 18 Dec alongside Rayson in Hong Kong, while Carlsberg India's Rs 404–425 offer opens today and Svatantra Microfin was 37% booked on day one. Sagar Defence Engineering will take bids at Rs 93–98 from 22 Dec. Anthropic rose in premarket trading on 16 Dec after a Citi Buy initiation, ahead of its Nasdaq-100 entry on 21 Dec."
+  "updated": "2026-12-18",
+  "brief": "Three debuts on 18 Dec: Rayson was up about 51% at midday in Hong Kong, Atomberg opened about 30% above its price and OYO parent PRISM opened 3.85% up. Grafana Labs has filed confidentially for a US IPO, and OpenAI is reported to be weighing a public filing in late February. Anthropic, at a new high, joins the Nasdaq-100 on 21 Dec, the day Carlsberg India's offer closes."
  },
  "ipos": [
   {
    "id": "anthropic",
-   "asOf": "Close 15 Dec 2026",
-   "chg": 55.7,
+   "asOf": "17 Dec 2026, after the close (Motley Fool quote)",
+   "chg": 65.7,
    "country": "US",
    "cur": "$",
    "date": "2026-11-19",
@@ -17,7 +17,7 @@
     "Began trading on Nasdaq as ANT on 19 Nov 2026 after pricing at $83.00, above the $70–$78 range; the upsized deal raised about $81.3bn before the banks' option.",
     "The first trade was $111.50, about 34% above the IPO price; the shares then faded and closed at $97.17, up 17.1%, on a day when the main US indices fell about 2%.",
     "On 20 Nov the shares fell 8.5% to $88.91 and the banks exercised their over-allotment option, lifting IPO proceeds to about $93.5bn. On 24 Nov they closed at $81.91, the first close below the $83 IPO price. On 25 Nov they dropped about 8% early to a low of $73.85, briefly taking the market value below $1tn, then recovered to close at $82.79, still just under the IPO price, as several brokers started coverage with buy-equivalent ratings. On 27 Nov, in a shortened session, they rose 11.0% to $91.88, the highest close since the debut and about 11% above the IPO price. On 30 Nov they jumped 15.9% to $106.45, the first close above $100 since the debut, after Dario Amodei said pretraining of the next frontier model would be pushed back by at least six weeks; the stock joins MSCI's global standard indexes from 1 Dec. On 1 Dec they rose 4.1% to $110.76, the highest close so far but below the $115.10 intraday high of the first day.",
-    "Q3 2026 revenue was reported at $17.0bn with a nine-month net loss of $104.0bn. On 15 Dec, the day up to 303m locked-up shares became free to sell, the stock rose 4.9% to a $129.22 close after an intraday record of $131.84, on below-average volume; it joins the Nasdaq-100 on 21 Dec. Further releases follow on 5 Jan, 19 Jan and 2 Feb 2027, and later ones are tied to earnings dates and can shift."
+    "Q3 2026 revenue was reported at $17.0bn with a nine-month net loss of $104.0bn. On 15 Dec, the day up to 303m locked-up shares became free to sell, the stock rose 4.9% to a $129.22 close after an intraday record of $131.84, on below-average volume; it joins the Nasdaq-100 on 21 Dec. Further releases follow on 5 Jan, 19 Jan and 2 Feb 2027, and later ones are tied to earnings dates and can shift. It ended 16 Dec at $131.40 and rose about 4.6% on 17 Dec to around $137.50, a new high since the IPO, in a broad rally in AI shares."
    ],
    "fin": {
     "growth": "+1,127% YoY",
@@ -26,8 +26,8 @@
    },
    "ipoNum": 83,
    "ipoPrice": "$83.00",
-   "last": "$129.22",
-   "lastNum": 129.22,
+   "last": "$137.50",
+   "lastNum": 137.5,
    "lockNote": "Estimate: 180 days after pricing. Releases are staggered: the first, up to 303m shares, took effect 15 Dec 2026; up to 303m more on 5 Jan 2027 and up to 353m each on 19 Jan and 2 Feb 2027, per the prospectus as reported",
    "lockupDate": "2027-05-17",
    "name": "Anthropic",
@@ -64,6 +64,14 @@
     "underwriters": "22 banks, led by Goldman Sachs and Morgan Stanley"
    },
    "sources": [
+    {
+     "t": "Oninvest: 17 Dec market close",
+     "u": "https://en.oninvest.com/article/u-s-stocks-posted-their-strongest-gain-in-nearly-a-month-since-huang-returned-to-nvidia"
+    },
+    {
+     "t": "Motley Fool: 17 Dec market recap",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-spacex-rises-as-ceo-elon-musk-denies-ai-chip-report/"
+    },
     {
      "t": "BigGo Finance — Anthropic lockup passes without a selloff as shares hit record",
      "u": "https://finance.biggo.com/news/5f7b89dd-9f78-48bb-bfbb-4216daa7e9ca"
@@ -223,7 +231,7 @@
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2026-12-16",
+   "updated": "2026-12-18",
    "valB": 1090,
    "valText": "About $1.09tn at the 24 Nov close (Kotak Neo)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
@@ -325,7 +333,7 @@
    "exchange": "Not announced",
    "facts": [
     "Draft S-1 reported as confidentially filed on 8 Jun 2026.",
-    "The Wall Street Journal reported on 24 Nov 2026 that OpenAI plans to wait until 2027 to list; no date is set.",
+    "The Information reported on 16 Dec 2026 that executives discussed publishing IPO papers as early as late February 2027 for a spring listing; several schedules are still being weighed.",
     "$122bn was committed in its March 2026 funding round.",
     "Took in about $11bn of new funding by 6 Nov at a $1.25tn pre-money valuation, below the $1.4tn first sought; up to $9bn more could follow."
    ],
@@ -335,6 +343,10 @@
    "region": "us",
    "sector": "AI models",
    "sources": [
+    {
+     "t": "StockTwits via Yahoo, citing The Information",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/openai-weighs-spring-debut-executives-212659816.html"
+    },
     {
      "t": "PYMNTS — WSJ on the OpenAI IPO delay",
      "u": "https://pymnts.com/news/investment-tracker/ipo/2026/wsj-says-openai-ipo-delay-may-increase-exposure-to-potential-ai-downturn"
@@ -354,10 +366,10 @@
    ],
    "stage": "confidential",
    "ticker": "",
-   "updated": "2026-11-30",
+   "updated": "2026-12-18",
    "valB": 1250,
    "valText": "$1.25tn pre-money (Nov 2026 round)",
-   "when": "2027 at the earliest (reported)",
+   "when": "Public filing reportedly weighed for late Feb 2027, aiming for a spring listing (The Information); may change",
    "window": "2027",
    "about": "AI company behind ChatGPT and the GPT models. It makes money from ChatGPT subscriptions and from selling access to its models to businesses and developers."
   },
@@ -366,13 +378,13 @@
    "country": "US",
    "exchange": "Not announced",
    "facts": [
-    "Raised $5bn at a $190bn valuation in August 2026; reported on 20 Nov to be in early talks to raise several billion dollars at about $225bn. No IPO filing yet.",
-    "Revenue run rate reported above $7bn, growing more than 80%.",
+    "Announced a $4bn round led by TPG at a $236bn valuation on 16 Dec 2026, up 24% from $190bn in August. No IPO filing reported.",
+    "Revenue run rate has passed $8bn.",
     "The CEO chose to avoid listing in 2026, a year of very large offerings."
    ],
    "fin": {
     "growth": "80%+",
-    "rev": ">$7bn run rate"
+    "rev": ">$8bn run rate"
    },
    "name": "Databricks",
    "raise": "Not disclosed",
@@ -380,6 +392,10 @@
    "region": "us",
    "sector": "Data & AI platform",
    "sources": [
+    {
+     "t": "The Next Web: Databricks $236bn round",
+     "u": "https://thenextweb.com/news/databricks-valuation-236bn-4bn-tpg-revenue-8bn"
+    },
     {
      "t": "Yahoo Finance / 24/7 Wall St. — $225bn funding talks",
      "u": "https://finance.yahoo.com/markets/stocks/articles/databricks-wants-225-billion-valuation-143246522.html"
@@ -395,10 +411,10 @@
    ],
    "stage": "prep",
    "ticker": "",
-   "updated": "2026-11-24",
-   "valB": 190,
-   "valText": "~$190bn (talks at ~$225bn reported)",
-   "when": "2027",
+   "updated": "2026-12-18",
+   "valB": 236,
+   "valText": "$236bn (Dec 2026 round)",
+   "when": "Possibly 2027 (CEO); no date set",
    "window": "2027",
    "about": "Software company whose cloud platform lets businesses store, process and analyse large amounts of data and build AI applications on it. Customers pay mostly based on how much computing they use."
   },
@@ -752,8 +768,8 @@
   },
   {
    "id": "spacex",
-   "asOf": "Close 14 Dec 2026",
-   "chg": 8.9,
+   "asOf": "Close 17 Dec 2026",
+   "chg": 12.9,
    "country": "US",
    "cur": "$",
    "date": "2026-06-12",
@@ -767,8 +783,8 @@
    ],
    "ipoNum": 135,
    "ipoPrice": "$135.00",
-   "last": "$146.95",
-   "lastNum": 146.95,
+   "last": "$152.41",
+   "lastNum": 152.41,
    "lockNote": "The standard 180-day lock-up ended after the 8 Dec 2026 close (up to 797.6m shares); Elon Musk's roughly 6.4bn shares stay locked until 12 Jun 2027",
    "lockupDate": "2027-06-12",
    "name": "SpaceX",
@@ -779,6 +795,10 @@
     "lockup": "180-day lock-up ends 8 Dec 2026 (up to 797.6m shares); Elon Musk's shares stay locked to 12 Jun 2027"
    },
    "sources": [
+    {
+     "t": "Motley Fool: 17 Dec market recap",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-spacex-rises-as-ceo-elon-musk-denies-ai-chip-report/"
+    },
     {
      "t": "Motley Fool, 11 Dec 2026",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/"
@@ -886,13 +906,13 @@
    ],
    "stage": "listed",
    "ticker": "SPCX",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "about": "US rocket and satellite company. It launches satellites and astronauts with its reusable Falcon rockets and runs Starlink, a satellite internet service with millions of subscribers."
   },
   {
    "id": "skhynix",
-   "asOf": "Close 11 Dec 2026 (AktienCheck)",
-   "chg": -13.5,
+   "asOf": "Close 17 Dec 2026 (Tickeron)",
+   "chg": -8.2,
    "country": "South Korea",
    "cur": "$",
    "date": "2026-07-10",
@@ -905,13 +925,17 @@
    ],
    "ipoNum": 149,
    "ipoPrice": "$149.00",
-   "last": "$128.85",
-   "lastNum": 128.85,
+   "last": "$136.82",
+   "lastNum": 136.82,
    "name": "SK hynix (ADS)",
    "raise": "$26.51bn",
    "region": "other",
    "sector": "Memory chips",
    "sources": [
+    {
+     "t": "Tickeron: SK hynix session",
+     "u": "https://tickeron.com/blogs/sk-hynix-skhy-a-6-60-session-then-a-memory-sentiment-pause-67479/"
+    },
     {
      "t": "Massive — SKHY close 30 Nov",
      "u": "https://massive.com/quote/skhy"
@@ -935,13 +959,13 @@
    ],
    "stage": "listed",
    "ticker": "SKHY",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "about": "South Korean maker of memory chips (DRAM and NAND), including the high-bandwidth memory used in AI chips. The US listing is in ADS form: certificates that represent its Korean shares."
   },
   {
    "id": "cerebras",
-   "asOf": "Close 11 Dec 2026",
-   "chg": -43.1,
+   "asOf": "Close 17 Dec 2026 (Tickeron)",
+   "chg": -23.5,
    "country": "US",
    "cur": "$",
    "date": "2026-05-14",
@@ -950,7 +974,8 @@
    "facts": [
     "Closed its first day at $311.07 (+68%), then fell well below the $185 IPO price.",
     "Closed at $97.75 on 12 Nov before rebounding after third-quarter results; Q3 core revenue rose 70% to $230.9m.",
-    "Closed at $82.67 on 20 Nov (−4.9% on the day), about 55% below the IPO price, during a broad sell-off in AI and chip shares."
+    "Closed at $82.67 on 20 Nov (−4.9% on the day), about 55% below the IPO price, during a broad sell-off in AI and chip shares.",
+    "Rose 17.1% to $127.61 on 16 Dec as chip shares rebounded and Susquehanna began coverage with a positive rating, then about 11% more on 17 Dec; still well below the $185 IPO price."
    ],
    "fin": {
     "growth": "+76%",
@@ -958,13 +983,21 @@
    },
    "ipoNum": 185,
    "ipoPrice": "$185.00",
-   "last": "$105.31",
-   "lastNum": 105.31,
+   "last": "$141.50",
+   "lastNum": 141.5,
    "name": "Cerebras Systems",
    "raise": "$5.55bn",
    "region": "us",
    "sector": "AI chips",
    "sources": [
+    {
+     "t": "Tickeron: Cerebras move",
+     "u": "https://tickeron.com/blogs/why-is-cerebras-systems-cbrs-stock-up-7-36-today-66913/"
+    },
+    {
+     "t": "Trefis: Cerebras 16 Dec",
+     "u": "https://www.trefis.com/stock/cbrs/articles/635883/what-is-behind-the-move-in-cerebras-stock/2026-12-17"
+    },
     {
      "t": "Yahoo Finance — CBRS close 11 Dec 2026",
      "u": "https://finance.yahoo.com/quote/cbrs"
@@ -996,7 +1029,7 @@
    ],
    "stage": "listed",
    "ticker": "CBRS",
-   "updated": "2026-12-14",
+   "updated": "2026-12-18",
    "about": "US chipmaker that builds very large, wafer-sized processors designed to train and run AI models, and sells AI computing as a cloud service."
   },
   {
@@ -1070,8 +1103,8 @@
   },
   {
    "id": "csg",
-   "asOf": "Close 11 Dec 2026 (AktienCheck)",
-   "chg": -66.1,
+   "asOf": "Close 16 Dec 2026 (MarketScreener)",
+   "chg": -68.2,
    "country": "Czech Republic",
    "cur": "€",
    "date": "2026-01-23",
@@ -1084,13 +1117,17 @@
    ],
    "ipoNum": 25,
    "ipoPrice": "€25.00",
-   "last": "€8.48",
-   "lastNum": 8.48,
+   "last": "€7.94",
+   "lastNum": 7.94,
    "name": "CSG (Czechoslovak Group)",
    "raise": "€3.8bn",
    "region": "eu",
    "sector": "Defence",
    "sources": [
+    {
+     "t": "MarketScreener: CSG",
+     "u": "https://www.marketscreener.com/quote/stock/CSG-N-V-202536432/"
+    },
     {
      "t": "MarketScreener — CSG N.V. quotes",
      "u": "https://www.marketscreener.com/quote/stock/CSG-N-V-202536432/quotes/"
@@ -1114,13 +1151,13 @@
    ],
    "stage": "listed",
    "ticker": "CSG",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "about": "Czech defence and industrial group that makes ammunition, military vehicles and other defence equipment. It listed in Amsterdam."
   },
   {
    "id": "jio",
-   "asOf": "Close 27 Nov 2026",
-   "chg": 22.6,
+   "asOf": "17 Dec 2026, after the close (Screener)",
+   "chg": 22.0,
    "country": "India",
    "cur": "₹",
    "date": "2026-10-28",
@@ -1131,13 +1168,17 @@
    ],
    "ipoNum": 1119,
    "ipoPrice": "₹1,119",
-   "last": "₹1,371.40",
-   "lastNum": 1371.4,
+   "last": "₹1,365",
+   "lastNum": 1365,
    "name": "Jio Platforms",
    "raise": "₹30,213 crore",
    "region": "other",
    "sector": "Telecom / digital",
    "sources": [
+    {
+     "t": "Screener: Jio Platforms",
+     "u": "https://www.screener.in/company/JPL/consolidated/"
+    },
     {
      "t": "Choice India — Jio Platforms price history",
      "u": "https://choiceindia.com/stocks/jio-platforms-ltd-share-price-history"
@@ -1153,7 +1194,7 @@
    ],
    "stage": "listed",
    "ticker": "",
-   "updated": "2026-11-28",
+   "updated": "2026-12-18",
    "about": "Indian telecom and digital company, part of Reliance Industries, running India's largest mobile network (Jio) plus broadband and digital services."
   },
   {
@@ -1241,8 +1282,8 @@
   },
   {
    "id": "metka",
-   "asOf": "Close 27 Nov 2026",
-   "chg": -3,
+   "asOf": "Close 17 Dec 2026",
+   "chg": -10.3,
    "country": "Greece",
    "cur": "€",
    "date": "2026-11-26",
@@ -1261,8 +1302,8 @@
    },
    "ipoNum": 10,
    "ipoPrice": "€10.00",
-   "last": "€9.70",
-   "lastNum": 9.7,
+   "last": "€8.97",
+   "lastNum": 8.97,
    "name": "METKA",
    "priceDate": "2026-11-20",
    "raise": "€300m: €250m new shares plus €50m sold by Metlen",
@@ -1300,6 +1341,10 @@
    },
    "sources": [
     {
+     "t": "Capital.gr: METK quote",
+     "u": "https://www.capital.gr/finance/quote/metk/"
+    },
+    {
      "t": "Investing.com — METKA close 27 Nov",
      "u": "https://www.investing.com/equities/metka-of-companies"
     },
@@ -1334,7 +1379,7 @@
    ],
    "stage": "listed",
    "ticker": "METK",
-   "updated": "2026-11-28",
+   "updated": "2026-12-18",
    "valB": 1.3,
    "valText": "About €1.25bn at the €10.00 offer price; roughly €1.19bn at the first-day close",
    "about": "Greek engineering and construction company, part of Metlen Energy & Metals, that builds power plants and other infrastructure and runs concessions."
@@ -1802,12 +1847,16 @@
    "cur": "₦",
    "ipoNum": 525,
    "day1Num": 629,
-   "lastNum": 555,
+   "lastNum": 530.3,
    "ipoPrice": "₦525",
-   "last": "₦555.00",
-   "chg": 5.7,
-   "asOf": "Close 9 Dec 2026 (Billionaires.Africa)",
+   "last": "₦530.30",
+   "chg": 1.0,
+   "asOf": "Session of 17 Dec 2026 (Mansa Markets)",
    "sources": [
+    {
+     "t": "Mansa Markets: DANGREF",
+     "u": "https://www.mansamarkets.com/nigeria/dangref"
+    },
     {
      "t": "Billionaires.Africa, 10 Dec 2026",
      "u": "https://www.billionaires.africa/2026/12/10/africas-richest-man-aliko-dangote-loses-627-million-as-refinery-shares-slip-1-5/"
@@ -1853,7 +1902,7 @@
      "u": "https://www.okaynews.com/dangote-refinery-shares-rebound-6-41-to-%E2%82%A6601-as-ngx-rises/"
     }
    ],
-   "updated": "2026-12-12"
+   "updated": "2026-12-18"
   },
   {
    "id": "memblaze",
@@ -1931,19 +1980,18 @@
    "sector": "Travel and hospitality platform",
    "country": "India",
    "region": "other",
-   "stage": "pricing",
-   "window": "now",
+   "stage": "listed",
    "priceDate": "2026-12-15",
    "date": "2026-12-18",
-   "when": "Offer closed 15 Dec about 1.74x subscribed (retail about 2.6x, QIB 1.58x, NII 1.46x); allotment 16 Dec; listing expected 18 Dec on BSE and NSE (may change)",
+   "when": "Listed on BSE and NSE on 18 Dec 2026",
    "valB": 2.5,
-   "valText": "About Rs 22,957 crore (about $2.5bn) at the top of the range",
+   "valText": "About Rs 23,840 crore (about $2.5bn) at the opening price (Inc42)",
    "raise": "Rs 3,350 crore, all new shares (cut from Rs 6,650 crore planned earlier)",
-   "range": "Rs 12–13 per share",
+   "range": "Priced at ₹13 (range was ₹12–13)",
    "about": "Parent of OYO, which signs up independent hotels and homes under its brand and lists them on its booking app and website. It earns mainly from commissions and fees on stays booked through the platform.",
    "facts": [
     "SoftBank-backed parent of OYO, formerly called Oravel Stays.",
-    "The offer is entirely new shares with no sale by existing holders; it was roughly halved from the earlier plan.",
+    "Opened at ₹13.50 on both exchanges on 18 Dec 2026, 3.85% above the ₹13 offer price, after an offer of new shares only that drew about 1.74 times the shares on sale.",
     "SoftBank's Vision Fund vehicle would hold about 35.9% after the offer.",
     "Risks: a long record of losses before recent growth, dependence on hotel partners and travel demand, and a large single shareholder."
    ],
@@ -1983,6 +2031,14 @@
     ]
    },
    "sources": [
+    {
+     "t": "Inc42: PRISM debut",
+     "u": "https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price/"
+    },
+    {
+     "t": "Upstox: OYO lists",
+     "u": "https://upstox.com/news/market-news/ipo/oyo-shares-list-at-nearly-4-premium-on-nse-bse-here-s-how-much-investors-made-per-lot/article-205258/"
+    },
     {
      "t": "Millennium Post (PTI) — OYO parent PRISM IPO subscribed 1.74x on last day",
      "u": "https://www.millenniumpost.in/business/oyo-parent-prisms-ipo-subscribed-174x-on-last-day-687031"
@@ -2024,7 +2080,14 @@
      "u": "https://groww.in/blog/oravel-stays-oyo-ipo-opening-on-december-11-2026"
     }
    ],
-   "updated": "2026-12-16"
+   "updated": "2026-12-18",
+   "lastNum": 13.5,
+   "last": "₹13.50",
+   "asOf": "Opening price 18 Dec 2026 (first close not yet available)",
+   "chg": 3.8,
+   "cur": "₹",
+   "ipoNum": 13,
+   "ipoPrice": "₹13"
   },
   {
    "id": "carlsberg-india",
@@ -2036,7 +2099,7 @@
    "region": "other",
    "stage": "pricing",
    "window": "now",
-   "when": "Anchor bids 16 Dec; offer open 17–21 Dec; allotment 22 Dec; tentative listing 24 Dec on BSE and NSE (may change)",
+   "when": "Offer open 17–21 Dec; 0.80x subscribed on day one (NII 1.46x, retail 0.85x, QIB 0.22x) after Rs 1,102 crore from anchors; allotment 22 Dec; tentative listing 24 Dec on BSE and NSE (may change)",
    "valB": 2.65,
    "valText": "Up to Rs 24,485 crore (about $2.65bn) at the top of the range",
    "raise": "Up to about Rs 3,673 crore, all an offer for sale by the parent",
@@ -2055,6 +2118,10 @@
    },
    "sources": [
     {
+     "t": "IPO Watch: Carlsberg subscription",
+     "u": "https://ipowatch.in/carlsberg-india-ipo-subscription-status/"
+    },
+    {
      "t": "Business Today — Carlsberg IPO opens on 17 Dec: price band, size, key dates",
      "u": "https://businesstoday.in/markets/ipo-corner/story/carlsberg-ipo-opens-on-december-17-check-price-band-issue-size-valuation-key-details-572987-2026-12-14"
     },
@@ -2067,7 +2134,7 @@
      "u": "https://www.business-standard.com/markets/ipo/carlsberg-values-india-business-at-24-500-crore-ahead-of-planned-ipo-126120900505_1.html"
     }
    ],
-   "updated": "2026-12-16",
+   "updated": "2026-12-18",
    "priceDate": "2026-12-21",
    "date": "2026-12-24",
    "sheet": {
@@ -2089,18 +2156,17 @@
    "sector": "Consumer appliances",
    "country": "India",
    "region": "other",
-   "stage": "pricing",
-   "window": "now",
+   "stage": "listed",
    "priceDate": "2026-12-15",
-   "when": "Offer closed 15 Dec about 132.6x subscribed (QIB 143.6x, NII 146.4x, retail 82.2x); allotment 16 Dec; tentative listing 18 Dec on BSE and NSE (may change)",
-   "valB": null,
-   "valText": "Not reported",
+   "when": "Listed on BSE and NSE on 18 Dec 2026",
+   "valB": 1.1,
+   "valText": "About Rs 10,041 crore when the shares traded at ₹182.67 on debut morning (Upstox); dollar ranking figure is approximate",
    "raise": "Rs 1,329.36 crore: Rs 423.72 crore new shares plus Rs 905.64 crore sold by existing holders",
-   "range": "Rs 120–127 per share",
+   "range": "Priced at ₹127 (range was ₹120–127)",
    "about": "Indian maker of energy-saving ceiling fans and other home appliances such as mixers and smart locks. It earns money by selling these products through shops, distributors and online marketplaces.",
    "facts": [
     "The offer combines new shares with a larger sale of existing shares by current investors.",
-    "Bidding opened on 11 Dec and closes on 15 Dec.",
+    "Opened at ₹166 on NSE and ₹164.90 on BSE on 18 Dec 2026, about 30% above the ₹127 offer price, after the offer closed about 132.6 times subscribed.",
     "Risks: a crowded appliance market with strong price competition, and most of the money raised goes to selling shareholders rather than the company."
    ],
    "fin": {
@@ -2109,6 +2175,10 @@
     "net": "Not reported"
    },
    "sources": [
+    {
+     "t": "Upstox: Atomberg listing live",
+     "u": "https://upstox.com/news/market-news/ipo/atomberg-technologies-ipo-listing-live-updates-share-price-nse-bse-december-18-2026/liveblog-205244/"
+    },
     {
      "t": "IPO Watch — Atomberg Technologies IPO subscription status",
      "u": "https://ipowatch.in/atomberg-technologies-ipo-subscription-status/"
@@ -2130,8 +2200,15 @@
      "u": "https://groww.in/blog/atomberg-technologies-ipo-opening-on-december-11-2026-price-band-issue-size-and-key-details"
     }
    ],
-   "updated": "2026-12-16",
-   "date": "2026-12-18"
+   "updated": "2026-12-18",
+   "date": "2026-12-18",
+   "lastNum": 178.66,
+   "last": "₹178.66",
+   "asOf": "Intraday 18 Dec 2026, 11:39 IST, NSE (first close not yet available)",
+   "chg": 40.7,
+   "cur": "₹",
+   "ipoNum": 127,
+   "ipoPrice": "₹127"
   },
   {
    "id": "svatantra-microfin",
@@ -2144,7 +2221,7 @@
    "stage": "pricing",
    "window": "now",
    "priceDate": "2026-12-18",
-   "when": "Offer open 16–18 Dec after an anchor book of about Rs 630 crore on 15 Dec (IFC, SBI and ICICI Prudential funds, Norway's pension fund among investors); allotment 21 Dec; tentative listing 23 Dec (may change); 37% subscribed on day one (16 Dec)",
+   "when": "Offer open 16–18 Dec; 0.50x subscribed after day two (QIB 1.14x, retail 0.27x, NII 0.16x) after about Rs 631 crore from anchors; allotment 21 Dec; tentative listing 23 Dec (may change)",
    "valB": 1.1,
    "valText": "About Rs 10,200 crore (≈$1.1bn) after the offer at the top of the range (Mint, via India IPO)",
    "raise": "Rs 2,115 crore: Rs 1,365 crore new shares plus Rs 750 crore sold by existing holders",
@@ -2161,6 +2238,10 @@
     "net": "Not reported"
    },
    "sources": [
+    {
+     "t": "HDFC Sky: Svatantra day 2",
+     "u": "https://hdfcsky.com/news/svatantra-microfin-ipo-subscription-status-day-2"
+    },
     {
      "t": "Chittorgarh — Svatantra Microfin IPO subscription and anchor investors",
      "u": "https://www.chittorgarh.com/ipo_subscription/svatantra-microfin-ipo/3220/"
@@ -2182,7 +2263,7 @@
      "u": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-17th-december-2026"
     }
    ],
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "date": "2026-12-23"
   },
   {
@@ -2231,17 +2312,17 @@
    "sector": "Semiconductors / memory",
    "country": "China",
    "region": "other",
-   "stage": "pricing",
-   "window": "now",
+   "stage": "listed",
    "date": "2026-12-18",
-   "when": "Price to be set 16 Dec; trading set to start 18 Dec on the Hong Kong Main Board under code 6800 (may change)",
+   "when": "Listed in Hong Kong on 18 Dec 2026",
    "valB": 3.1,
    "valText": "About HK$24bn market value at launch (Bamboo Works estimate)",
-   "raise": "About HK$940m (≈US$120m) net at midpoint; 4.64m shares",
-   "range": "HK$216–230 per share",
+   "raise": "About HK$1.01bn (US$129m) gross, about HK$929m net; 4.64m shares at HK$218",
+   "range": "Priced at HK$218 (range was HK$216–230)",
    "about": "Shenzhen company that designs and sells embedded memory products and memory controllers. It earns money selling these parts to makers of laptops, tablets, wearables, educational devices and some robots and industrial equipment.",
    "facts": [
     "Four cornerstone investors signed up, including an entity backed by Tencent and Hillhouse.",
+    "Opened at HK$279.80 on 18 Dec 2026 and stood at HK$328.60 at the midday break, about 51% above the offer price; the Hong Kong retail portion was more than 700 times subscribed.",
     "Profit jumped in the first half of 2026 as memory chip prices surged.",
     "Risks: memory price gains have slowed and peers' margins fell in the third quarter, so second-half profit could drop sharply; it is a small player with about 1.5% market share."
    ],
@@ -2251,6 +2332,14 @@
     "net": "Profit 4.03bn yuan (H1 2026)"
    },
    "sources": [
+    {
+     "t": "Bamboo Works: Rayson debut",
+     "u": "https://thebambooworks.com/rayson-surges-in-hong-kong-trading-debut/"
+    },
+    {
+     "t": "SCMP: Rayson debut",
+     "u": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million"
+    },
     {
      "t": "IPOX — Rayson IPO calendar entry",
      "u": "https://www.ipox.com/ipo-calendar/rayson"
@@ -2264,8 +2353,15 @@
      "u": "https://www.etnet.com.hk/www/eng/stocks/ci_ipo_detail.php?code=06800"
     }
    ],
-   "updated": "2026-12-16",
-   "priceDate": "2026-12-16"
+   "updated": "2026-12-18",
+   "priceDate": "2026-12-16",
+   "lastNum": 328.6,
+   "last": "HK$328.60",
+   "asOf": "Midday 18 Dec 2026 (first close not yet available; Bamboo Works)",
+   "chg": 50.7,
+   "cur": "HK$",
+   "ipoNum": 218,
+   "ipoPrice": "HK$218"
   },
   {
    "id": "whi",
@@ -2309,26 +2405,31 @@
    "sector": "Crop protection & seeds",
    "country": "China / Switzerland",
    "region": "other",
-   "stage": "prep",
+   "stage": "confidential",
    "window": "2027",
    "when": "Hong Kong IPO targeted for early 2027 (Reuters)",
    "valB": 66,
    "valText": "At least $66bn targeted (Reuters)",
-   "raise": "Not disclosed",
+   "raise": "About $5bn considered (Bloomberg, reported)",
    "range": "Not set",
    "about": "Swiss-based agricultural company owned by China's state chemicals group, selling pesticides, herbicides and seeds to farmers worldwide. It earns money from sales of these crop protection products and seeds.",
    "facts": [
     "Reuters reports the group is aiming for a Hong Kong listing in early 2027 at a valuation of at least $66bn.",
+    "Bloomberg reported that it has confidentially filed for the Hong Kong IPO; Reuters said it could not immediately verify this.",
     "It would be one of the largest Asian listings of 2027 if it goes ahead.",
     "Risks: farm-input demand is cyclical and weather-dependent, and state ownership and earlier abandoned listing attempts add uncertainty."
    ],
    "sources": [
     {
+     "t": "Reuters via TradingView, citing Bloomberg",
+     "u": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N45706U:0-syngenta-files-for-hong-kong-ipo-that-could-raise-5-billion-bloomberg-news-reports/"
+    },
+    {
      "t": "Reuters via Yahoo Finance — AI reality check shifts Asia 2027 IPO spotlight, 15 Dec 2026",
      "u": "https://finance.yahoo.com/news/ai-reality-check-shifts-asia-021237773.html"
     }
    ],
-   "updated": "2026-12-15"
+   "updated": "2026-12-18"
   },
   {
    "id": "deepseek",
@@ -2408,8 +2509,8 @@
    "region": "other",
    "stage": "pricing",
    "window": "now",
-   "when": "Bidding 22–24 Dec 2026; listing date not yet confirmed (dates can change)",
-   "valText": "Not reported in sources read",
+   "when": "Anchor bids 21 Dec; offer open 22–24 Dec; allotment 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
+   "valText": "Rs 20,609–21,653 crore across the price range (ETV Bharat)",
    "raise": "About Rs 3,410 crore: about Rs 1,200 crore new shares plus about Rs 2,212 crore sold by existing holders",
    "range": "Rs 93–98 per share",
    "about": "Indian maker of unmanned and autonomous vehicles for use at sea, in the air and underwater. It sells these systems mainly to defence forces and also to commercial customers for maritime security and surveillance.",
@@ -2426,6 +2527,10 @@
    },
    "sources": [
     {
+     "t": "ETV Bharat: Sagar Defence dates",
+     "u": "https://www.etvbharat.com/en/business/sagar-defence-engineering-ipo-and-supreet-chemicals-ipo-subscription-date-price-band-allotment-business-financial-details-enn26121702661"
+    },
+    {
      "t": "India IPO — daily IPO update 17 Dec 2026 (price band, dates, size)",
      "u": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-17th-december-2026"
     },
@@ -2434,8 +2539,44 @@
      "u": "https://univest.in/blogs/sagar-defence-ipo-rs-3412-crore-launch-next-week-fresh-issue-ofs-pre-ipo-price-biggest-defence-listing-since-hal"
     }
    ],
-   "updated": "2026-12-17",
-   "priceDate": "2026-12-24"
+   "updated": "2026-12-18",
+   "priceDate": "2026-12-24",
+   "date": "2026-12-30",
+   "valB": 2.4
+  },
+  {
+   "id": "grafana",
+   "name": "Grafana Labs",
+   "ticker": "",
+   "exchange": "Not announced",
+   "sector": "Software",
+   "country": "United States",
+   "region": "us",
+   "stage": "confidential",
+   "window": "later",
+   "when": "Draft S-1 submitted confidentially (announced 17 Dec 2026); timing depends on SEC review and markets",
+   "valB": 0,
+   "valText": "Not disclosed",
+   "raise": "Not disclosed",
+   "range": "Not set",
+   "about": "Makes software that lets engineering teams see how their systems are running through dashboards and alerts. The core tools are free and open source; it earns money from paid cloud and enterprise versions.",
+   "facts": [
+    "Announced on 17 Dec 2026 that it has confidentially submitted a draft S-1 for a proposed IPO.",
+    "The number of shares and the price range have not been decided.",
+    "Risks: the offering may not go ahead, and no financial details are public yet."
+   ],
+   "fin": {
+    "rev": "Not disclosed",
+    "growth": "Not disclosed",
+    "net": "Not disclosed"
+   },
+   "sources": [
+    {
+     "t": "Grafana Labs press release (Business Wire via Yahoo)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/grafana-labs-announces-confidential-submission-030000785.html"
+    }
+   ],
+   "updated": "2026-12-18"
   }
  ],
  "news": [
@@ -4175,6 +4316,78 @@
    "ipo": "",
    "source": "Netz-Trends (EY)",
    "url": "https://www.netz-trends.de/ipo-barometer-boersengaenge-dezember-2026/"
+  },
+  {
+   "id": "2026-12-18-oyo-debut",
+   "date": "2026-12-18",
+   "title": "OYO parent PRISM opens 3.85% up",
+   "summary": "The shares began trading at ₹13.50 on both Indian exchanges, against an offer price of ₹13.",
+   "ipo": "prism-oyo",
+   "source": "Upstox",
+   "url": "https://upstox.com/news/market-news/ipo/oyo-shares-list-at-nearly-4-premium-on-nse-bse-here-s-how-much-investors-made-per-lot/article-205258/"
+  },
+  {
+   "id": "2026-12-18-atomberg-debut",
+   "date": "2026-12-18",
+   "title": "Atomberg opens about 30% above its IPO price",
+   "summary": "The appliance maker started at ₹166 on NSE, against a ₹127 offer price, and climbed further in the morning.",
+   "ipo": "atomberg",
+   "source": "Upstox",
+   "url": "https://upstox.com/news/market-news/ipo/atomberg-technologies-ipo-listing-live-updates-share-price-nse-bse-december-18-2026/liveblog-205244/"
+  },
+  {
+   "id": "2026-12-18-rayson-debut",
+   "date": "2026-12-18",
+   "title": "Rayson up about 51% at midday in Hong Kong debut",
+   "summary": "The memory maker stood at HK$328.60 at the midday break after selling shares at HK$218.",
+   "ipo": "rayson",
+   "source": "Bamboo Works",
+   "url": "https://thebambooworks.com/rayson-surges-in-hong-kong-trading-debut/"
+  },
+  {
+   "id": "2026-12-17-grafana-files",
+   "date": "2026-12-17",
+   "title": "Grafana Labs files confidentially for an IPO",
+   "summary": "The monitoring-software company submitted a draft S-1 to the SEC, with size and price still undecided.",
+   "ipo": "grafana",
+   "source": "Business Wire via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/grafana-labs-announces-confidential-submission-030000785.html"
+  },
+  {
+   "id": "2026-12-17-ant-new-high",
+   "date": "2026-12-17",
+   "title": "Anthropic hits a new high in AI rally",
+   "summary": "The stock rose about 4.6% on 17 Dec as the Nasdaq 100 gained 4.4%.",
+   "ipo": "anthropic",
+   "source": "Oninvest",
+   "url": "https://en.oninvest.com/article/u-s-stocks-posted-their-strongest-gain-in-nearly-a-month-since-huang-returned-to-nvidia"
+  },
+  {
+   "id": "2026-12-17-spacex-152",
+   "date": "2026-12-17",
+   "title": "SpaceX closes 3.5% higher at $152.41",
+   "summary": "The shares rose in a tech rally as Elon Musk denied a report about an in-house AI chip project.",
+   "ipo": "spacex",
+   "source": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-spacex-rises-as-ceo-elon-musk-denies-ai-chip-report/"
+  },
+  {
+   "id": "2026-12-16-openai-february",
+   "date": "2026-12-16",
+   "title": "OpenAI may publish IPO papers in February",
+   "summary": "The Information reports executives discussed a late-February filing for a spring listing, with several timetables still open.",
+   "ipo": "openai",
+   "source": "StockTwits via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/openai-weighs-spring-debut-executives-212659816.html"
+  },
+  {
+   "id": "2026-12-17-databricks-236",
+   "date": "2026-12-17",
+   "title": "Databricks valued at $236bn in new round",
+   "summary": "The data company raised $4bn in a TPG-led round, while its CEO said a listing might happen next year.",
+   "ipo": "databricks",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/databricks-valuation-236bn-4bn-tpg-revenue-8bn"
   }
  ]
 }
