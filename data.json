@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-20",
-  "brief": "Anthropic joins the Nasdaq-100 on 21 Dec after a record $155.07 close; JPMorgan estimates index ETFs could buy about $18.7bn of the stock. BK Holding is due to start trading in London on 21 Dec, followed by Svatantra Microfin (23 Dec) and Carlsberg India (24 Dec), while Sagar Defence takes orders from 22 to 24 Dec. No US IPOs are scheduled for Christmas week, and all dates can change."
+  "updated": "2026-12-21",
+  "brief": "Anthropic joins the Nasdaq-100 today (21 Dec) and BK Holding is due to start trading on London's AIM. In India, Carlsberg India's offer closes today at 3.82x by mid-morning, with listings due for Svatantra Microfin (23 Dec) and Carlsberg (24 Dec), and Sagar Defence opens bids on 22 Dec. Maharashtra power distributor MSEDCL is aiming for a Rs 10,000 crore IPO by March 2027; all dates can change."
  },
  "ipos": [
   {
@@ -2190,7 +2190,7 @@
    "region": "other",
    "stage": "pricing",
    "window": "now",
-   "when": "Offer closes 21 Dec; 2.32x subscribed after day two (NII 5.44x, retail 2.15x, QIB 0.28x); allotment 22 Dec; tentative listing 24 Dec on BSE and NSE (may change)",
+   "when": "Offer closes 21 Dec; 3.82x subscribed by 10:25 IST on the final day (NII 10.85x, retail 2.83x, QIB 0.29x); allotment 22 Dec; tentative listing 24 Dec on BSE and NSE (may change)",
    "valB": 2.65,
    "valText": "Up to Rs 24,485 crore (about $2.65bn) at the top of the range",
    "raise": "Up to about Rs 3,673 crore, all an offer for sale by the parent",
@@ -2208,6 +2208,10 @@
     "net": "Rs 534.5 crore (FY26); Rs 306.4 crore (6 months to Sep 2026)"
    },
    "sources": [
+    {
+     "t": "Groww — Carlsberg India IPO day 3 subscription (21 Dec 2026)",
+     "u": "https://groww.in/blog/carlsberg-india-ipo-day-3-subscription-status-timeline-and-key-issue-details"
+    },
     {
      "t": "Business Today — IPOs this week, 20 Dec 2026",
      "u": "https://www.businesstoday.in/markets/ipo-corner/story/ipos-this-week-9-issues-worth-rs-10500-crore-to-close-carlsberg-sagar-defence-among-key-names-574554-2026-12-20"
@@ -2233,7 +2237,7 @@
      "u": "https://www.ipoguru.in/ipo-subscription/carlsberg-india-ipo"
     }
    ],
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "priceDate": "2026-12-21",
    "date": "2026-12-24",
    "sheet": {
@@ -2644,6 +2648,10 @@
    },
    "sources": [
     {
+     "t": "CNBC TV18 via TradingView — IPOs this week (20 Dec 2026)",
+     "u": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+    },
+    {
      "t": "IPO Index — Sagar Defence details",
      "u": "https://ipoindex.in/ipo/sagar-defence-engineering-ipo/"
     },
@@ -2664,7 +2672,7 @@
      "u": "https://univest.in/blogs/sagar-defence-ipo-rs-3412-crore-launch-next-week-fresh-issue-ofs-pre-ipo-price-biggest-defence-listing-since-hal"
     }
    ],
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
    "valB": 2.4
@@ -2702,9 +2710,71 @@
     }
    ],
    "updated": "2026-12-18"
+  },
+  {
+   "id": "msedcl",
+   "name": "Maharashtra State Electricity Distribution Co. (MSEDCL)",
+   "ticker": "",
+   "exchange": "India (exchanges not stated in sources read)",
+   "sector": "Electricity distribution",
+   "country": "India",
+   "region": "other",
+   "stage": "filed",
+   "window": "2027",
+   "when": "Draft papers filed with SEBI in Dec 2026; company aims to launch by March 2027 after a court ruling on a capital reduction expected in February (indicative, may change)",
+   "valB": null,
+   "valText": "Not reported",
+   "raise": "Rs 10,000 crore, all new shares; about Rs 9,500 crore earmarked to repay debt",
+   "range": "Not set",
+   "about": "State-owned power distributor that delivers electricity to homes, farms and businesses across the Indian state of Maharashtra. It earns money by selling electricity to more than 28 million customers, with industrial and commercial users bringing in most of its revenue.",
+   "facts": [
+    "Wholly owned by the Maharashtra government, which plans to sell no shares of its own; the offer would consist only of new shares.",
+    "The chairman says proceeds would cut borrowings from about Rs 52,000 crore to about Rs 43,000 crore.",
+    "Industrial and commercial customers account for about 62% of power use and 67% of revenue.",
+    "Risks: the company carries accumulated losses and heavy debt, tariffs are set by a regulator, and the state remains in control after the listing."
+   ],
+   "fin": {
+    "rev": "Not reported in sources read",
+    "growth": "Not reported",
+    "net": "Accumulated losses (amount not reported)"
+   },
+   "sources": [
+    {
+     "t": "Business Standard (PTI) — MSEDCL targets March 2027 IPO (20 Dec 2026)",
+     "u": "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
+    }
+   ],
+   "updated": "2026-12-21"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-21-carlsberg-day3",
+   "date": "2026-12-21",
+   "title": "Carlsberg India book at 3.82x on final morning",
+   "summary": "By 10:25 IST on the last bidding day, Carlsberg India's Rs 3,673 crore offer was 3.82 times covered, led by non-institutional bids at 10.85 times, while institutions stood at 0.29 times.",
+   "ipo": "carlsberg-india",
+   "source": "Groww",
+   "url": "https://groww.in/blog/carlsberg-india-ipo-day-3-subscription-status-timeline-and-key-issue-details"
+  },
+  {
+   "id": "2026-12-20-msedcl-march",
+   "date": "2026-12-20",
+   "title": "Maharashtra power distributor MSEDCL eyes March IPO",
+   "summary": "The state-owned utility plans a Rs 10,000 crore offer of new shares by March 2027, mainly to pay down debt, once SEBI and a court approve its plans.",
+   "ipo": "msedcl",
+   "source": "Business Standard (PTI)",
+   "url": "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
+  },
+  {
+   "id": "2026-12-20-india-three-open",
+   "date": "2026-12-20",
+   "title": "Three Indian mainboard IPOs open 22 December",
+   "summary": "Sagar Defence, Supreet Chemicals and Krishna Buildspace take bids from 22 to 24 Dec, while six issues including Svatantra Microfin (23 Dec) and Carlsberg India (24 Dec) are set to list this week.",
+   "ipo": "sagar-defence",
+   "source": "CNBC TV18 via TradingView",
+   "url": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+  },
   {
    "id": "2026-12-20-india-week-ahead",
    "date": "2026-12-20",
@@ -4648,15 +4718,6 @@
    "summary": "American Barrick Gold plans an NYSE listing as ABGC in a deal Renaissance Capital estimates could raise up to $6bn.",
    "title": "Barrick files to float its North American gold mines",
    "url": "https://www.renaissancecapital.com/IPO-Center/News/122666/gold-mining-carve-out-american-barrick-gold-files-for-an-estimated-6"
-  },
-  {
-   "id": "2026-11-05-cyber-2027",
-   "date": "2026-11-05",
-   "ipo": "",
-   "source": "ION Analytics",
-   "summary": "Cohesity and Proofpoint are among possible 2027 candidates, with Illumio, Cyera and Veeam seen as longer-term prospects.",
-   "title": "Cybersecurity names line up for 2027",
-   "url": "https://ionanalytics.com/insights/mergermarket/cybersecurity-ipo-hopefuls-face-ai-test-as-2027-pipeline-takes-shape/"
   }
  ]
 }
