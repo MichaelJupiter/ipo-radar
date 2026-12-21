@@ -109,7 +109,7 @@ input.in::placeholder{color:var(--sub)}
 <script>
 (function(){
 var app=document.getElementById('app');
-var S={tab:'radar',detail:null,skin:'navy',lang:'en',fav:{},trk:{},alerts:{},paper:[],cmp:[],newsSeen:'',newsF:'all',pipeV:'list',listV:'prices',q:'',region:'all',sector:'',stageF:'',calM:0,cv:'new',cnet:'all',cmin:25000,cw:{},cdet:null};
+var S={tab:'radar',detail:null,skin:'navy',lang:'en',fav:{},trk:{},alerts:{},paper:[],cmp:[],newsSeen:'',newsF:'all',pipeV:'list',listV:'prices',q:'',region:'all',size:'all',sector:'',stageF:'',calM:0,cv:'new',cnet:'all',cmin:25000,cw:{},cdet:null};
 var PK=['skin','lang','fav','trk','alerts','paper','cmp','newsSeen','cw','cnet','cmin'];
 var IPOS=[],NEWS=[],META=null,ready=false,slow=false,db=null,uid=null,userDoc=null,refocus=false;
 var KEY='ipo-radar-state';
@@ -138,6 +138,8 @@ function money(i,n){return n==null?'—':esc(i.cur||'')+Number(n).toLocaleString
 function match(i){
   if(S.region!=='all'&&(i.region||'other')!==S.region)return false;
   if(S.sector&&i.sector!==S.sector)return false;
+  if(S.size==='small'&&!i.small)return false;
+  if(S.size==='major'&&i.small)return false;
   var q=S.q.trim().toLowerCase();
   if(q&&[i.name,i.ticker,i.sector,i.country,i.exchange].join(' ').toLowerCase().indexOf(q)<0)return false;
   return true;
@@ -169,7 +171,7 @@ function events(){var out=[];IPOS.forEach(function(i){
 function row(i,rank){
   var isL=i.stage==='listed',p=pct(i);
   var right=isL?'<span class="num" style="color:'+pcol(p)+'">'+fp(p)+'</span>':'<span class="num">'+score(i)+'</span>';
-  var tags=(changes(i).length?' <span class="badge">'+L('UPDATED','GEWIJZIGD')+'</span>':'')+(hit(i.id)?' <span class="badge">'+L('ALERT','ALERT')+'</span>':'');
+  var tags=(changes(i).length?' <span class="badge">'+L('UPDATED','GEWIJZIGD')+'</span>':'')+(hit(i.id)?' <span class="badge">'+L('ALERT','ALERT')+'</span>':'')+(i.small?' <span class="badge">SMALL CAP</span>':'');
   var meta=isL?(esc(i.ticker||i.exchange||'')+' · '+esc(i.ipoPrice||'')+' → '+esc(i.last||'')):(stageLbl(i.stage)+' · '+esc(i.when||''));
   return '<div class="row"><button class="open" data-act="open" data-id="'+esc(i.id)+'">'+(rank?'<span class="num" style="width:22px;color:var(--sub)">'+rank+'</span>':'')+'<span class="col"><span class="t">'+esc(i.name)+tags+'</span><span class="m">'+meta+'</span></span>'+right+'</button><button class="star'+(S.fav[i.id]?' on':'')+'" data-act="fav" data-id="'+esc(i.id)+'" aria-pressed="'+!!S.fav[i.id]+'" aria-label="'+L('Favorite: ','Favoriet: ')+esc(i.name)+'">'+(S.fav[i.id]?'★':'☆')+'</button></div>';
 }
@@ -183,7 +185,7 @@ function loadingMsg(){return slow?L('The data can’t be reached yet. It will ap
 function seg(act,cur,opts){return '<div class="grid'+opts.length+'" style="flex:none">'+opts.map(function(o){var on=cur===o[0];return '<button class="pill'+(on?' on':'')+'" data-act="'+act+'" data-id="'+o[0]+'" aria-pressed="'+on+'" style="padding:0 6px">'+o[1]+'</button>';}).join('')+'</div>';}
 function filters(withStage){
   var sectors={};IPOS.forEach(function(i){if(i.sector&&((i.stage==='listed')!==withStage))sectors[i.sector]=1;});
-  var h='<section><input id="q" class="in" type="search" autocomplete="off" value="'+esc(S.q)+'" placeholder="'+L('Search name, ticker, sector…','Zoek naam, ticker, sector…')+'" aria-label="'+L('Search','Zoeken')+'">'+seg('region',S.region,[['all',L('ALL','ALLES')],['eu',L('EUROPE','EUROPA')],['us','US'],['other',L('OTHER','OVERIG')]]);
+  var h='<section><input id="q" class="in" type="search" autocomplete="off" value="'+esc(S.q)+'" placeholder="'+L('Search name, ticker, sector…','Zoek naam, ticker, sector…')+'" aria-label="'+L('Search','Zoeken')+'">'+seg('region',S.region,[['all',L('ALL','ALLES')],['eu',L('EUROPE','EUROPA')],['us','US'],['other',L('OTHER','OVERIG')]])+seg('size',S.size,[['all',L('ALL SIZES','ALLE GROOTTES')],['major',L('MAJOR','GROOT')],['small','SMALL CAP']]);
   h+='<div class="grid2"><select id="sector" class="in" aria-label="Sector"><option value="">'+L('ALL SECTORS','ALLE SECTOREN')+'</option>'+Object.keys(sectors).sort().map(function(s){return '<option value="'+esc(s)+'"'+(S.sector===s?' selected':'')+'>'+esc(s.toUpperCase())+'</option>';}).join('')+'</select>';
   h+=withStage?'<select id="stageF" class="in" aria-label="Status"><option value="">'+L('ALL STAGES','ALLE STADIA')+'</option>'+['pricing','filed','confidential','prep','watch','paused'].map(function(s){return '<option value="'+s+'"'+(S.stageF===s?' selected':'')+'>'+stageLbl(s)+'</option>';}).join('')+'</select>':'<button class="pill" data-act="clearf">'+L('CLEAR FILTERS','WIS FILTERS')+'</button>';
   return h+'</div></section>';
@@ -196,7 +198,9 @@ function vRadar(){
   var next=IPOS.filter(function(i){return i.stage!=='listed'&&isD(i.date)&&daysTo(i.date)>=0;}).sort(function(a,b){return a.date<b.date?-1:1;})[0];
   if(next){var d=daysTo(next.date);
     h+='<section style="flex-direction:row;align-items:center;gap:12px"><div class="col" style="gap:4px"><h2>'+L('NEXT LISTING','VOLGENDE NOTERING')+'</h2><div style="display:flex;align-items:baseline;gap:8px"><span style="font-size:40px;font-weight:500;line-height:1;color:var(--accent)">'+(d===0?L('TODAY','VANDAAG'):d)+'</span>'+(d===0?'':'<span class="cap">'+(d===1?L('DAY','DAG'):L('DAYS','DAGEN'))+'</span>')+'</div><span class="t">'+esc(next.name)+' · '+esc(next.ticker||'')+'</span><span class="m">'+fmtDate(next.date)+' · '+esc(next.exchange||'')+(next.range?' · '+esc(next.range):'')+'</span></div><button class="pill on" data-act="open" data-id="'+esc(next.id)+'">OPEN</button></section>';}
-  h+='<section><div class="hd"><h2>'+L('TOP OF THE RADAR','BOVENAAN DE RADAR')+'</h2><span class="cap">SCORE</span></div>'+up.slice(0,6).map(function(i,k){return row(i,k+1);}).join('')+'<div class="grid2" style="margin-top:4px"><button class="pill" data-act="tab" data-id="pipe">'+L('PIPELINE','PIJPLIJN')+' · '+up.length+'</button><button class="pill" data-act="tab" data-id="cmp">'+L('COMPARE','VERGELIJK')+' · '+S.cmp.length+'</button></div><div class="note" style="color:var(--sub)">'+L('Score = how far along the listing is (max 60) plus how large it is (max 40). It ranks attention, not quality — this is not investment advice.','Score = hoe ver de beursgang is (max 60) plus hoe groot (max 40). Het rangschikt aandacht, niet kwaliteit — dit is geen beleggingsadvies.')+'</div></section>';
+  h+='<section><div class="hd"><h2>'+L('TOP OF THE RADAR','BOVENAAN DE RADAR')+'</h2><span class="cap">SCORE</span></div>'+up.filter(function(i){return !i.small;}).slice(0,6).map(function(i,k){return row(i,k+1);}).join('')+'<div class="grid2" style="margin-top:4px"><button class="pill" data-act="tab" data-id="pipe">'+L('PIPELINE','PIJPLIJN')+' · '+up.length+'</button><button class="pill" data-act="tab" data-id="cmp">'+L('COMPARE','VERGELIJK')+' · '+S.cmp.length+'</button></div><div class="note" style="color:var(--sub)">'+L('Score = how far along the listing is (max 60) plus how large it is (max 40). It ranks attention, not quality — this is not investment advice.','Score = hoe ver de beursgang is (max 60) plus hoe groot (max 40). Het rangschikt aandacht, niet kwaliteit — dit is geen beleggingsadvies.')+'</div></section>';
+  var su=up.filter(function(i){return i.small;}),sl=listed().filter(function(i){return i.small;});
+  if(su.length||sl.length)h+='<section><div class="hd"><h2>'+L('SMALL CAPS','SMALL CAPS')+'</h2><span class="cap">'+(su.length+sl.length)+'</span></div>'+su.slice(0,3).map(function(i){return row(i);}).join('')+sl.slice(0,3).map(function(i){return row(i);}).join('')+'<div class="grid2" style="margin-top:4px"><button class="pill" data-act="smalls" data-id="pipe">'+L('UPCOMING','KOMEND')+' · '+su.length+'</button><button class="pill" data-act="smalls" data-id="listed">'+L('LISTED','GENOTEERD')+' · '+sl.length+'</button></div><div class="note" style="color:var(--sub)">'+L('Small caps raise under about $100m or are worth under $1bn. Their prices often swing sharply on little trading; treat moves with extra care.','Small caps halen minder dan circa $100m op of zijn minder dan $1 mrd waard. Hun koersen schieten vaak hard op en neer bij weinig handel; kijk extra kritisch naar bewegingen.')+'</div></section>';
   var ev=events().filter(function(e){var n=daysTo(e.d);return n>=0&&n<=45;}).slice(0,4);
   if(ev.length)h+='<section><div class="hd"><h2>'+L('COMING DATES','KOMENDE DATA')+'</h2><button class="pill" data-act="cal">'+L('CALENDAR','KALENDER')+'</button></div>'+ev.map(evRow).join('')+'</section>';
   var nw=NEWS.slice(0,3);
@@ -525,7 +529,9 @@ app.addEventListener('click',function(e){
   else if(a==='listv'){S.listV=id;}
   else if(a==='calm'){S.calM+=Number(id);}
   else if(a==='region'){S.region=id;}
-  else if(a==='clearf'){S.q='';S.region='all';S.sector='';S.stageF='';}
+  else if(a==='size'){S.size=id;}
+  else if(a==='smalls'){S.size='small';S.tab=id;S.detail=null;}
+  else if(a==='clearf'){S.q='';S.region='all';S.size='all';S.sector='';S.stageF='';}
   else if(a==='fav'){o=Object.assign({},S.fav);if(o[id])delete o[id];else o[id]=true;S.fav=o;save();}
   else if(a==='trk'){o=Object.assign({},S.trk);i=byId(id);if(o[id])delete o[id];else if(i)o[id]={since:today(),note:'',snap:snap(i)};S.trk=o;save();}
   else if(a==='seen'){o=Object.assign({},S.trk);i=byId(id);if(o[id]&&i){o[id]=Object.assign({},o[id],{snap:snap(i)});S.trk=o;save();}}

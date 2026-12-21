@@ -1557,7 +1557,8 @@
    "lastNum": 83,
    "last": "€83.00",
    "chg": 0,
-   "asOf": "Debut 9 Dec 2026 (held at offer price, IntelliNews)"
+   "asOf": "Debut 9 Dec 2026 (held at offer price, IntelliNews)",
+   "small": true
   },
   {
    "id": "sb-energy",
@@ -2056,7 +2057,8 @@
     }
    ],
    "updated": "2026-12-20",
-   "date": "2026-12-21"
+   "date": "2026-12-21",
+   "small": true
   },
   {
    "id": "prism-oyo",
@@ -2742,6 +2744,160 @@
     {
      "t": "Business Standard (PTI) — MSEDCL targets March 2027 IPO (20 Dec 2026)",
      "u": "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
+    }
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "enigmatig",
+   "name": "Enigmatig",
+   "ticker": "EGG",
+   "exchange": "NYSE American",
+   "sector": "Regulatory consulting",
+   "country": "Singapore",
+   "region": "other",
+   "stage": "listed",
+   "small": true,
+   "date": "2025-06-18",
+   "priceDate": "2025-06-17",
+   "cur": "$",
+   "ipoNum": 5,
+   "ipoPrice": "$5.00",
+   "day1Num": 6.53,
+   "lastNum": 12.88,
+   "last": "≈$12.88",
+   "chg": 157.6,
+   "asOf": "Quote 15 Dec 2026, 13:01 ET",
+   "raise": "$15.0m including the over-allotment",
+   "valText": "~$334m market cap (Benzinga, 7 Dec 2026)",
+   "valB": 0.33,
+   "when": "Listed 18 Jun 2025",
+   "about": "A Singapore-based consultancy that helps businesses get and keep the licences they need to operate in other countries, such as financial or corporate licences, and earns fees for that work.",
+   "facts": [
+    "Priced at $5.00, the top of its $4–$5 range, after cutting the number of shares offered; first-day close $6.53 (+30.6%) after an intraday high of $13.34.",
+    "A very small company: revenue of about $4m in the 12 months before its IPO.",
+    "The share price has swung widely, with a 52-week range of about $2.04 to $13.07.",
+    "Tiny float and thin trading make the price prone to sharp moves in both directions."
+   ],
+   "fin": {
+    "rev": "~$4.0m (12 months before IPO)",
+    "net": "~$0.8m (12 months before IPO)"
+   },
+   "sheet": {
+    "underwriters": "Prime Number Capital (sole bookrunner)",
+    "offer": "2,845,200 Class A shares at $5.00, plus 160,000 over-allotment shares (3,005,200 in total)"
+   },
+   "sources": [
+    {
+     "t": "IPOScoop — Enigmatig's NYSE American debut",
+     "u": "https://www.iposcoop.com/the-ipo-buzz-enigmatig-egg-scores-a-moonshot-in-nyse-amex-debut/"
+    },
+    {
+     "t": "Stock Titan — IPO closing",
+     "u": "https://www.stocktitan.net/news/EGG/enigmatig-limited-announces-closing-of-us-15-million-initial-public-5a4ldtmi4s28.html"
+    },
+    {
+     "t": "FinancialContent — EGG quote",
+     "u": "https://markets.financialcontent.com/wss/quote?Symbol=NY%3AEGG"
+    },
+    {
+     "t": "Benzinga — EGG report",
+     "u": "https://www.benzinga.com/quote/EGG/report"
+    }
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "lis-technologies",
+   "name": "LIS Technologies",
+   "ticker": "LIS",
+   "exchange": "Nasdaq Capital Market",
+   "sector": "Nuclear fuel technology",
+   "country": "US",
+   "region": "us",
+   "stage": "listed",
+   "small": true,
+   "date": "2026-12-16",
+   "priceDate": "2026-12-15",
+   "cur": "$",
+   "ipoNum": 6,
+   "ipoPrice": "$6.00",
+   "day1Num": 7.03,
+   "lastNum": 7.03,
+   "last": "$7.03",
+   "chg": 17.2,
+   "asOf": "Close 16 Dec 2026 (first day)",
+   "lockupDate": "2027-06-13",
+   "lockNote": "Estimate: about 180 days after listing",
+   "raise": "$18.6m (3.1m shares at $6.00)",
+   "valText": "~$449m at the IPO price",
+   "valB": 0.45,
+   "when": "Listed 16 Dec 2026",
+   "about": "An Oak Ridge, Tennessee company developing a laser-based way to enrich uranium for nuclear fuel; it has no revenue yet and aims to sell enrichment services to reactor operators.",
+   "facts": [
+    "Priced at $6.00, the midpoint of its $5–$7 range; opened at $6.50, reached $8.08 and closed day one at $7.03.",
+    "Pre-revenue: the IPO funds testing, and the company says it will need much more capital for a full plant.",
+    "Plans to submit a licence application to the US nuclear regulator in early 2027."
+   ],
+   "sheet": {
+    "underwriters": "Titan Partners (lead bookrunner)",
+    "offer": "3.1m shares at $6.00; option for 465,000 more",
+    "proceeds": "About $16.4m net at $6.00"
+   },
+   "sources": [
+    {
+     "t": "Companies History — LIS prices $18.6m IPO",
+     "u": "https://www.companieshistory.com/lis-technologies-prices-18-6m-ipo-at-6-a-share-set-for-nasdaq-debut-as-lis/"
+    },
+    {
+     "t": "Panabee — LIS IPO raises $16.4m net",
+     "u": "https://www.panabee.com/news/lis-technologies-ipo-raises-16-4-million-at-449-million-valuation"
+    },
+    {
+     "t": "Massive — LIS first day and lock-up estimate",
+     "u": "https://massive.com/quote/lis/ipo.md"
+    }
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "kat-construction",
+   "name": "KAT Construction Services",
+   "ticker": "KATX",
+   "exchange": "NYSE American · NYSE Texas",
+   "sector": "Construction / stone fabrication",
+   "country": "US",
+   "region": "us",
+   "stage": "filed",
+   "small": true,
+   "window": "2026",
+   "when": "Terms set ($5–$7); listing date not confirmed",
+   "range": "$5–$7",
+   "raise": "~$20m (3.3m shares)",
+   "valText": "~$51m at the midpoint",
+   "valB": 0.051,
+   "about": "A Dallas–Fort Worth company that cuts and installs stone countertops and other stone surfaces for apartment, home and commercial building projects, earning money on each job it fits.",
+   "facts": [
+    "Filed on 29 Oct 2026 to raise about $20m; one calendar showed an expected listing around 17 Dec, which has not been confirmed.",
+    "Revenue of about $12.6m and a small loss in the 12 months to June 2026.",
+    "Home Depot brought in about 27% of 2025 revenue, so losing that customer would hurt."
+   ],
+   "fin": {
+    "rev": "~$12.6m (12 months to Jun 2026)",
+    "net": "~−$0.1m (12 months to Jun 2026)"
+   },
+   "sheet": {
+    "underwriters": "Z2 Capital",
+    "offer": "About 3.3m shares at $5–$7"
+   },
+   "sources": [
+    {
+     "t": "Renaissance Capital — KAT files for a $20m IPO",
+     "u": "https://www.renaissancecapital.com/IPO-Center/News/122481/dallas-area-stone-countertop-fabricator-kat-construction-services-files"
+    },
+    {
+     "t": "IPOScoop — KAT Construction Services",
+     "u": "https://www.iposcoop.com/ipo/kat-construction-services/"
     }
    ],
    "updated": "2026-12-21"
@@ -4718,6 +4874,15 @@
    "summary": "American Barrick Gold plans an NYSE listing as ABGC in a deal Renaissance Capital estimates could raise up to $6bn.",
    "title": "Barrick files to float its North American gold mines",
    "url": "https://www.renaissancecapital.com/IPO-Center/News/122666/gold-mining-carve-out-american-barrick-gold-files-for-an-estimated-6"
+  },
+  {
+   "id": "2026-12-16-lis-debut",
+   "date": "2026-12-16",
+   "ipo": "lis-technologies",
+   "source": "Companies History",
+   "title": "Uranium-enrichment start-up LIS ends first day up 17%",
+   "summary": "The $18.6m Nasdaq listing priced at $6 and closed its first session at $7.03.",
+   "url": "https://www.companieshistory.com/lis-technologies-prices-18-6m-ipo-at-6-a-share-set-for-nasdaq-debut-as-lis/"
   }
  ]
 }
