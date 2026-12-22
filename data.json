@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-21",
-  "brief": "Anthropic joins the Nasdaq-100 today (21 Dec) and BK Holding is due to start trading on London's AIM. In India, Carlsberg India's offer closes today at 3.82x by mid-morning, with listings due for Svatantra Microfin (23 Dec) and Carlsberg (24 Dec), and Sagar Defence opens bids on 22 Dec. Maharashtra power distributor MSEDCL is aiming for a Rs 10,000 crore IPO by March 2027; all dates can change."
+  "updated": "2026-12-22",
+  "brief": "Anthropic fell 4.2% to $148.50 on its first day in the Nasdaq-100, and BK Holding started trading on AIM slightly above its 307p placing price. In India, Carlsberg India's offer closed 64.75 times covered ahead of a 24 Dec listing, Svatantra Microfin lists on 23 Dec and Sagar Defence takes bids until 24 Dec; Acko filed for an IPO. US deal flow has paused for the holidays; all dates can change."
  },
  "ipos": [
   {
    "id": "anthropic",
-   "asOf": "Close 18 Dec 2026",
-   "chg": 86.8,
+   "asOf": "Close 21 Dec 2026",
+   "chg": 78.9,
    "country": "US",
    "cur": "$",
    "date": "2026-11-19",
@@ -17,7 +17,7 @@
     "Began trading on Nasdaq as ANT on 19 Nov 2026 after pricing at $83.00, above the $70–$78 range; the upsized deal raised about $81.3bn before the banks' option.",
     "The first trade was $111.50, about 34% above the IPO price; the shares then faded and closed at $97.17, up 17.1%, on a day when the main US indices fell about 2%.",
     "On 20 Nov the shares fell 8.5% to $88.91 and the banks exercised their over-allotment option, lifting IPO proceeds to about $93.5bn. On 24 Nov they closed at $81.91, the first close below the $83 IPO price. On 25 Nov they dropped about 8% early to a low of $73.85, briefly taking the market value below $1tn, then recovered to close at $82.79, still just under the IPO price, as several brokers started coverage with buy-equivalent ratings. On 27 Nov, in a shortened session, they rose 11.0% to $91.88, the highest close since the debut and about 11% above the IPO price. On 30 Nov they jumped 15.9% to $106.45, the first close above $100 since the debut, after Dario Amodei said pretraining of the next frontier model would be pushed back by at least six weeks; the stock joins MSCI's global standard indexes from 1 Dec. On 1 Dec they rose 4.1% to $110.76, the highest close so far but below the $115.10 intraday high of the first day.",
-    "Q3 2026 revenue was reported at $17.0bn with a nine-month net loss of $104.0bn. On 15 Dec, the day up to 303m locked-up shares became free to sell, the stock rose 4.9% to a $129.22 close after an intraday record of $131.84, on below-average volume; it joins the Nasdaq-100 on 21 Dec. Further releases follow on 5 Jan, 19 Jan and 2 Feb 2027, and later ones are tied to earnings dates and can shift. It ended 16 Dec at $131.40 and rose about 4.6% on 17 Dec to around $137.50, a new high since the IPO, in a broad rally in AI shares. On 18 Dec it jumped 12.8% to a record close of $155.07 as index funds bought ahead of its Nasdaq-100 entry; it is also reported to be in talks to borrow about $17bn for Nvidia chips. JPMorgan estimates that ETFs tracking the Nasdaq-100 could buy about $18.7bn of the stock."
+    "Q3 2026 revenue was reported at $17.0bn with a nine-month net loss of $104.0bn. On 15 Dec, the day up to 303m locked-up shares became free to sell, the stock rose 4.9% to a $129.22 close after an intraday record of $131.84, on below-average volume; it joins the Nasdaq-100 on 21 Dec. Further releases follow on 5 Jan, 19 Jan and 2 Feb 2027, and later ones are tied to earnings dates and can shift. It ended 16 Dec at $131.40 and rose about 4.6% on 17 Dec to around $137.50, a new high since the IPO, in a broad rally in AI shares. On 18 Dec it jumped 12.8% to a record close of $155.07 as index funds bought ahead of its Nasdaq-100 entry; it is also reported to be in talks to borrow about $17bn for Nvidia chips. JPMorgan estimates that ETFs tracking the Nasdaq-100 could buy about $18.7bn of the stock. On 21 Dec, its first day in the Nasdaq-100, it fell 4.2% to $148.50, ending a six-day winning streak after trading as much as about 10% lower in the morning."
    ],
    "fin": {
     "growth": "+1,127% YoY",
@@ -26,8 +26,8 @@
    },
    "ipoNum": 83,
    "ipoPrice": "$83.00",
-   "last": "$155.07",
-   "lastNum": 155.07,
+   "last": "$148.50",
+   "lastNum": 148.5,
    "lockNote": "Estimate: 180 days after pricing. Releases are staggered: the first, up to 303m shares, took effect 15 Dec 2026; up to 303m more on 5 Jan 2027 and up to 353m each on 19 Jan and 2 Feb 2027, per the prospectus as reported",
    "lockupDate": "2027-05-17",
    "name": "Anthropic",
@@ -64,6 +64,14 @@
     "underwriters": "22 banks, led by Goldman Sachs and Morgan Stanley"
    },
    "sources": [
+    {
+     "t": "Stock Analysis — falls 10% intraday on first Nasdaq-100 day",
+     "u": "https://stockanalysis.com/news/anthropic-worst-day-since-ipo-below-2-trillion/"
+    },
+    {
+     "t": "Yahoo Finance — ANT closes at $148.50 on 21 Dec",
+     "u": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
+    },
     {
      "t": "IBTimes — Nasdaq-100 entry and estimated ETF buying",
      "u": "https://www.ibtimes.com/anthropic-nasdaq-100-index-inclusion-etf-demand-3811067"
@@ -243,9 +251,9 @@
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2026-12-20",
-   "valB": 2073,
-   "valText": "About $2.07tn at the 18 Dec close (Company Chronicle, citing Yahoo Finance)",
+   "updated": "2026-12-22",
+   "valB": 1982,
+   "valText": "About $1.98tn at the 21 Dec close (estimated from the $2.07tn value at the 18 Dec close)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
   },
   {
@@ -2020,25 +2028,33 @@
    "sector": "Residential real estate and construction",
    "country": "Georgia",
    "region": "eu",
-   "stage": "pricing",
-   "window": "now",
-   "when": "Trading on AIM expected to start 21 Dec 2026 at 8:00 London time (may change)",
+   "stage": "listed",
+   "when": "Listed on AIM 21 Dec 2026",
    "valB": 0.087,
    "valText": "About £67.6m on admission (roughly $87m)",
    "raise": "About £7.7m ($9.87m) through a placing of new shares",
    "range": "Placed at 307p per share",
    "about": "London-registered group that builds and develops housing in Tbilisi, Georgia. It makes money by selling apartments it develops under its White Square brand and by doing construction work through BK Construction.",
    "facts": [
-    "Plans to join AIM, the London Stock Exchange market for smaller growth companies.",
+    "Began trading on AIM, the London Stock Exchange market for smaller growth companies, as BKH on 21 Dec 2026, with a market value of about £67.6m at admission.",
     "Has conditionally placed new shares at 307p to raise about £7.7m; each placed share comes with a two-year warrant at the same price. The two founders keep 44.3% each.",
     "Revenue was $86.6m in 2025; the first ten months of 2026 brought an operating loss of about $0.9m, and net debt was about $49m at the end of October.",
-    "Risks: a small-cap listing tied to a single property market (Tbilisi), exposure to Georgian economic and currency conditions, and thin trading typical of AIM."
+    "Risks: a small-cap listing tied to a single property market (Tbilisi), exposure to Georgian economic and currency conditions, and thin trading typical of AIM.",
+    "On its first afternoon the shares were quoted at 315p, about 2.6% above the 307p placing price (MarketScreener); a closing price was not found."
    ],
    "fin": {
     "rev": "$86.6m (2025); $66.9m (Jan–Oct 2026, unaudited)",
     "net": "Operating profit $2.9m (2025); operating loss $0.9m (Jan–Oct 2026)"
    },
    "sources": [
+    {
+     "t": "MarketScreener — BK Holding shares rise on first day of trading",
+     "u": "https://www.marketscreener.com/news/bk-holding-shares-rise-on-first-day-of-trading-on-aim-ce7850d3db8bff24"
+    },
+    {
+     "t": "London Stock Exchange — welcomes BK Holding Group to AIM",
+     "u": "https://www.londonstockexchange.com/en/news/new-listings/2026/london-stock-exchange-welcomes-bk-holding-group-plc-to-aim"
+    },
     {
      "t": "Forbes Georgia — founders’ stakes and admission time",
      "u": "https://forbes.ge/en/bk-in-london-how-much-are-berekashvili-s-and-burdiladze-s-stakes-worth/"
@@ -2056,9 +2072,16 @@
      "u": "https://propnewstime.com/latestnewsstories/NDMwMTQ=/bk-holding-plans-usd9-87-million-fundraising-through-london-aim-listing-to-expand-georgia-housing-portfolio"
     }
    ],
-   "updated": "2026-12-20",
+   "updated": "2026-12-22",
    "date": "2026-12-21",
-   "small": true
+   "small": true,
+   "cur": "£",
+   "ipoNum": 3.07,
+   "ipoPrice": "307p",
+   "lastNum": 3.15,
+   "last": "315p",
+   "chg": 2.6,
+   "asOf": "Afternoon quote 21 Dec 2026, not a close (MarketScreener)"
   },
   {
    "id": "prism-oyo",
@@ -2192,7 +2215,7 @@
    "region": "other",
    "stage": "pricing",
    "window": "now",
-   "when": "Offer closes 21 Dec; 3.82x subscribed by 10:25 IST on the final day (NII 10.85x, retail 2.83x, QIB 0.29x); allotment 22 Dec; tentative listing 24 Dec on BSE and NSE (may change)",
+   "when": "Offer closed 21 Dec, 64.75x subscribed (QIB 178x, NII 46.57x, retail 7.84x); allotment 22 Dec; tentative listing 24 Dec on BSE and NSE (may change)",
    "valB": 2.65,
    "valText": "Up to Rs 24,485 crore (about $2.65bn) at the top of the range",
    "raise": "Up to about Rs 3,673 crore, all an offer for sale by the parent",
@@ -2210,6 +2233,10 @@
     "net": "Rs 534.5 crore (FY26); Rs 306.4 crore (6 months to Sep 2026)"
    },
    "sources": [
+    {
+     "t": "Chittorgarh — Carlsberg India IPO details and final subscription",
+     "u": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/"
+    },
     {
      "t": "Groww — Carlsberg India IPO day 3 subscription (21 Dec 2026)",
      "u": "https://groww.in/blog/carlsberg-india-ipo-day-3-subscription-status-timeline-and-key-issue-details"
@@ -2239,7 +2266,7 @@
      "u": "https://www.ipoguru.in/ipo-subscription/carlsberg-india-ipo"
     }
    ],
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "priceDate": "2026-12-21",
    "date": "2026-12-24",
    "sheet": {
@@ -2349,6 +2376,10 @@
    },
    "sources": [
     {
+     "t": "IPO Guru — Svatantra Microfin final subscription",
+     "u": "https://www.ipoguru.in/news/svatantra-microfin-ipo-final-subscription"
+    },
+    {
      "t": "HDFC Sky: Svatantra day 2",
      "u": "https://hdfcsky.com/news/svatantra-microfin-ipo-subscription-status-day-2"
     },
@@ -2371,13 +2402,9 @@
     {
      "t": "India IPO — daily IPO update 17 Dec 2026",
      "u": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-17th-december-2026"
-    },
-    {
-     "t": "IPO Guru — final subscription",
-     "u": "https://www.ipoguru.in/news/svatantra-microfin-ipo-final-subscription"
     }
    ],
-   "updated": "2026-12-19",
+   "updated": "2026-12-22",
    "date": "2026-12-23"
   },
   {
@@ -2632,7 +2659,7 @@
    "region": "other",
    "stage": "pricing",
    "window": "now",
-   "when": "Anchor bids 21 Dec; offer open 22–24 Dec; allotment 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
+   "when": "Offer open 22–24 Dec (0.04x by 10:54 IST on day 1; retail 0.16x); anchor book Rs 1,508 crore on 21 Dec; allotment 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
    "valText": "Rs 20,609–21,653 crore across the price range (ETV Bharat)",
    "raise": "About Rs 3,409 crore: Rs 1,199.8 crore new shares plus Rs 2,209.5 crore sold by existing holders",
    "range": "Rs 93–98 per share",
@@ -2649,6 +2676,10 @@
     "net": "Rs 87.9 crore (FY26); Rs 101.6 crore (6 months to Sep 2026)"
    },
    "sources": [
+    {
+     "t": "Chittorgarh — Sagar Defence Engineering IPO details",
+     "u": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/"
+    },
     {
      "t": "CNBC TV18 via TradingView — IPOs this week (20 Dec 2026)",
      "u": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
@@ -2674,7 +2705,7 @@
      "u": "https://univest.in/blogs/sagar-defence-ipo-rs-3412-crore-launch-next-week-fresh-issue-ofs-pre-ipo-price-biggest-defence-listing-since-hal"
     }
    ],
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
    "valB": 2.4
@@ -2901,9 +2932,154 @@
     }
    ],
    "updated": "2026-12-21"
+  },
+  {
+   "id": "acko",
+   "name": "Acko",
+   "ticker": "",
+   "exchange": "BSE and NSE",
+   "sector": "Digital insurance",
+   "country": "India",
+   "region": "other",
+   "stage": "filed",
+   "window": "2027",
+   "when": "Draft papers filed with SEBI, reported 22 Dec 2026; Reuters reported in April a listing aim of early 2027 (may change)",
+   "valB": 2.25,
+   "valText": "Reuters reported a $2–2.5bn target in April (not confirmed in the filing)",
+   "raise": "Rs 1,250 crore (about $135m) of new shares plus up to 19m shares sold by existing investors",
+   "range": "Not set",
+   "about": "Indian online insurer that sells car, health and life cover directly through its app and website and through partner platforms. It earns money from insurance premiums and the investment income on them.",
+   "facts": [
+    "Founded in 2016 and led by Varun Dua; backers include General Atlantic, Accel and Amazon.",
+    "About Rs 800 crore of the new money would strengthen the capital of its insurance units and Rs 150 crore would pay product, AI and technology staff.",
+    "Competes with ICICI Lombard and Go Digit.",
+    "Risks: insurance claims and pricing are tightly regulated, competition for online customers is intense, and existing investors are also selling shares."
+   ],
+   "fin": {
+    "rev": "Not reported in sources read",
+    "growth": "Not reported",
+    "net": "Not reported"
+   },
+   "sources": [
+    {
+     "t": "Business Standard (Reuters) — Acko files draft papers for Rs 1,250 crore IPO",
+     "u": "https://www.business-standard.com/companies/news/acko-files-draft-papers-for-1-250-crore-ipo-plans-fresh-share-issue-126122200076_1.html"
+    }
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "pernod-ricard-india",
+   "name": "Pernod Ricard India",
+   "ticker": "",
+   "exchange": "India (mainboard)",
+   "sector": "Spirits",
+   "country": "India",
+   "region": "other",
+   "stage": "confidential",
+   "window": "later",
+   "when": "Reported to have filed confidential draft papers with SEBI around 18 Dec 2026; timing not announced",
+   "valB": null,
+   "valText": "Not reported",
+   "raise": "Up to about $1bn (about Rs 8,500 crore), all shares sold by the French parent (reported)",
+   "range": "Not set",
+   "about": "Indian arm of French drinks group Pernod Ricard, which makes and sells whisky and other spirits such as Royal Stag and Blenders Pride in India. It earns money selling bottled spirits to distributors and retailers.",
+   "facts": [
+    "The offer is reported to be entirely a sale of existing shares by Pernod Ricard SA, so the Indian company would receive no new money.",
+    "Bloomberg first reported the plan; banks named include Kotak Mahindra Capital, Goldman Sachs, HSBC, JPMorgan, BofA Securities, BNP Paribas and Nomura.",
+    "Risks: alcohol is taxed and regulated state by state in India, and the parent would keep control after the sale."
+   ],
+   "fin": {
+    "rev": "Not reported in sources read",
+    "growth": "Not reported",
+    "net": "Not reported"
+   },
+   "sources": [
+    {
+     "t": "IPO Guru — Pernod Ricard India confidential filing, $1bn OFS",
+     "u": "https://www.ipoguru.in/news/pernod-ricard-india-ipo-confidential-filing-1-billion-ofs"
+    },
+    {
+     "t": "India IPO — daily update 22 Dec 2026",
+     "u": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-22th-december-2026"
+    }
+   ],
+   "updated": "2026-12-22"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-22-carlsberg-64x",
+   "date": "2026-12-22",
+   "title": "Carlsberg India book closes 64.75x covered",
+   "summary": "Institutional bids reached 178 times their portion as the Rs 3,673 crore offer closed; listing is set for 24 Dec.",
+   "ipo": "carlsberg-india",
+   "source": "Chittorgarh",
+   "url": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/"
+  },
+  {
+   "id": "2026-12-22-acko-drhp",
+   "date": "2026-12-22",
+   "title": "Insurer Acko files for Rs 1,250 crore IPO",
+   "summary": "The Amazon- and General Atlantic-backed online insurer filed draft papers for new shares plus a sale by existing investors.",
+   "ipo": "acko",
+   "source": "Business Standard (Reuters)",
+   "url": "https://www.business-standard.com/companies/news/acko-files-draft-papers-for-1-250-crore-ipo-plans-fresh-share-issue-126122200076_1.html"
+  },
+  {
+   "id": "2026-12-22-pernod-india-confidential",
+   "date": "2026-12-22",
+   "title": "Pernod Ricard India said to file confidentially",
+   "summary": "The spirits maker's Indian arm is reported to have filed draft papers for an IPO of up to $1bn, all sold by the French parent.",
+   "ipo": "pernod-ricard-india",
+   "source": "India IPO",
+   "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-22th-december-2026"
+  },
+  {
+   "id": "2026-12-22-sebi-sme-reforms",
+   "date": "2026-12-22",
+   "title": "SEBI board weighs SME IPO rule changes",
+   "summary": "Proposals on the 22 Dec agenda include a smaller minimum SME application and market-value tests for which platform a company lists on.",
+   "ipo": "",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/sebi-board-meeting-december-22-fpi-relief-sme-ipo-reforms-agenda-126122200154_1.html"
+  },
+  {
+   "id": "2026-12-22-sagar-opens",
+   "date": "2026-12-22",
+   "title": "Sagar Defence offer opens slowly",
+   "summary": "The Rs 3,409 crore defence IPO was 0.04 times subscribed in the first hours of its 22–24 Dec bidding window.",
+   "ipo": "sagar-defence",
+   "source": "Chittorgarh",
+   "url": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/"
+  },
+  {
+   "id": "2026-12-21-ant-nasdaq100-day1",
+   "date": "2026-12-21",
+   "title": "Anthropic drops 4.2% on first Nasdaq-100 day",
+   "summary": "The shares closed at $148.50 after falling about 10% in the morning, ending a six-day run of gains.",
+   "ipo": "anthropic",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
+  },
+  {
+   "id": "2026-12-21-bk-holding-debut",
+   "date": "2026-12-21",
+   "title": "BK Holding edges up on AIM debut",
+   "summary": "The Georgian housing developer was quoted 2.6% above its 307p placing price on its first afternoon, valued at about £67.6m at admission.",
+   "ipo": "bk-holding",
+   "source": "MarketScreener",
+   "url": "https://www.marketscreener.com/news/bk-holding-shares-rise-on-first-day-of-trading-on-aim-ce7850d3db8bff24"
+  },
+  {
+   "id": "2026-12-21-hk-six-next-week",
+   "date": "2026-12-21",
+   "title": "Six Hong Kong listings due next week",
+   "summary": "Kunlun New Energy Materials, Alkaidsemi and four others aim to raise about HK$2.1bn combined, bringing December to 13 listings.",
+   "ipo": "",
+   "source": "IndexBox (citing SCMP)",
+   "url": "https://www.indexbox.io/blog/hong-kong-ipo-market-faces-a-subdued-year-end/"
+  },
   {
    "id": "2026-12-21-carlsberg-day3",
    "date": "2026-12-21",
@@ -3227,6 +3403,15 @@
    "ipo": "openai",
    "source": "StockTwits via Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/stocks/articles/openai-weighs-spring-debut-executives-212659816.html"
+  },
+  {
+   "id": "2026-12-16-lis-debut",
+   "date": "2026-12-16",
+   "ipo": "lis-technologies",
+   "source": "Companies History",
+   "title": "Uranium-enrichment start-up LIS ends first day up 17%",
+   "summary": "The $18.6m Nasdaq listing priced at $6 and closed its first session at $7.03.",
+   "url": "https://www.companieshistory.com/lis-technologies-prices-18-6m-ipo-at-6-a-share-set-for-nasdaq-debut-as-lis/"
   },
   {
    "id": "2026-12-15-ant-lockup-today",
@@ -4874,15 +5059,6 @@
    "summary": "American Barrick Gold plans an NYSE listing as ABGC in a deal Renaissance Capital estimates could raise up to $6bn.",
    "title": "Barrick files to float its North American gold mines",
    "url": "https://www.renaissancecapital.com/IPO-Center/News/122666/gold-mining-carve-out-american-barrick-gold-files-for-an-estimated-6"
-  },
-  {
-   "id": "2026-12-16-lis-debut",
-   "date": "2026-12-16",
-   "ipo": "lis-technologies",
-   "source": "Companies History",
-   "title": "Uranium-enrichment start-up LIS ends first day up 17%",
-   "summary": "The $18.6m Nasdaq listing priced at $6 and closed its first session at $7.03.",
-   "url": "https://www.companieshistory.com/lis-technologies-prices-18-6m-ipo-at-6-a-share-set-for-nasdaq-debut-as-lis/"
   }
  ]
 }
