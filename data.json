@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-22",
-  "brief": "Anthropic fell 4.2% to $148.50 on its first day in the Nasdaq-100, and BK Holding started trading on AIM slightly above its 307p placing price. In India, Carlsberg India's offer closed 64.75 times covered ahead of a 24 Dec listing, Svatantra Microfin lists on 23 Dec and Sagar Defence takes bids until 24 Dec; Acko filed for an IPO. US deal flow has paused for the holidays; all dates can change."
+  "updated": "2026-12-23",
+  "brief": "Anthropic fell 7.2% to $137.85 on 22 Dec, its second day in the Nasdaq-100, still about 66% above its $83 IPO price. In India, Svatantra Microfin is scheduled to list today and Carlsberg India (64.75x subscribed) on 24 Dec, while Sagar Defence drew only 0.08x on day 1 of bidding that closes 24 Dec. US deal flow remains paused for the holidays; all dates can change."
  },
  "ipos": [
   {
    "id": "anthropic",
-   "asOf": "Close 21 Dec 2026",
-   "chg": 78.9,
+   "asOf": "Close 22 Dec 2026",
+   "chg": 66.1,
    "country": "US",
    "cur": "$",
    "date": "2026-11-19",
@@ -26,8 +26,8 @@
    },
    "ipoNum": 83,
    "ipoPrice": "$83.00",
-   "last": "$148.50",
-   "lastNum": 148.5,
+   "last": "$137.85",
+   "lastNum": 137.85,
    "lockNote": "Estimate: 180 days after pricing. Releases are staggered: the first, up to 303m shares, took effect 15 Dec 2026; up to 303m more on 5 Jan 2027 and up to 353m each on 19 Jan and 2 Feb 2027, per the prospectus as reported",
    "lockupDate": "2027-05-17",
    "name": "Anthropic",
@@ -64,6 +64,10 @@
     "underwriters": "22 banks, led by Goldman Sachs and Morgan Stanley"
    },
    "sources": [
+    {
+     "t": "FinancialContent — ANT daily closes (22 Dec: $137.85)",
+     "u": "https://www.financialcontent.com/quote/NQ%3AANT/historical"
+    },
     {
      "t": "Stock Analysis — falls 10% intraday on first Nasdaq-100 day",
      "u": "https://stockanalysis.com/news/anthropic-worst-day-since-ipo-below-2-trillion/"
@@ -251,7 +255,7 @@
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2026-12-22",
+   "updated": "2026-12-23",
    "valB": 1982,
    "valText": "About $1.98tn at the 21 Dec close (estimated from the $2.07tn value at the 18 Dec close)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
@@ -2215,7 +2219,7 @@
    "region": "other",
    "stage": "pricing",
    "window": "now",
-   "when": "Offer closed 21 Dec, 64.75x subscribed (QIB 178x, NII 46.57x, retail 7.84x); allotment 22 Dec; tentative listing 24 Dec on BSE and NSE (may change)",
+   "when": "Offer closed 21 Dec, 64.75x subscribed; allotment done 22 Dec; scheduled to list on BSE and NSE on 24 Dec at an issue price of Rs 425 (may change)",
    "valB": 2.65,
    "valText": "Up to Rs 24,485 crore (about $2.65bn) at the top of the range",
    "raise": "Up to about Rs 3,673 crore, all an offer for sale by the parent",
@@ -2233,6 +2237,10 @@
     "net": "Rs 534.5 crore (FY26); Rs 306.4 crore (6 months to Sep 2026)"
    },
    "sources": [
+    {
+     "t": "Arthneeti — Carlsberg India listing page",
+     "u": "https://www.arthneeti.com/ipo/carlsberg-india-ipo/listing"
+    },
     {
      "t": "Chittorgarh — Carlsberg India IPO details and final subscription",
      "u": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/"
@@ -2266,7 +2274,7 @@
      "u": "https://www.ipoguru.in/ipo-subscription/carlsberg-india-ipo"
     }
    ],
-   "updated": "2026-12-22",
+   "updated": "2026-12-23",
    "priceDate": "2026-12-21",
    "date": "2026-12-24",
    "sheet": {
@@ -2358,7 +2366,7 @@
    "stage": "pricing",
    "window": "now",
    "priceDate": "2026-12-18",
-   "when": "Offer closed 18 Dec, 2.31x subscribed (QIB 5.06x, NII 1.59x, retail 1.07x); allotment 21 Dec; tentative listing 23 Dec (may change). Final price not yet reported",
+   "when": "Offer closed 18 Dec (2.31x per IPO Guru; 2.45x per Arthneeti); scheduled to list on BSE and NSE on 23 Dec. First-day prices not yet available in sources read",
    "valB": 1.1,
    "valText": "About Rs 10,200 crore (≈$1.1bn) after the offer at the top of the range (Mint, via India IPO)",
    "raise": "Rs 2,115 crore: Rs 1,365 crore new shares plus Rs 750 crore sold by existing holders",
@@ -2375,6 +2383,10 @@
     "net": "Not reported"
    },
    "sources": [
+    {
+     "t": "Arthneeti — Svatantra Microfin listing page",
+     "u": "https://www.arthneeti.com/ipo/svatantra-microfin-ipo/listing"
+    },
     {
      "t": "IPO Guru — Svatantra Microfin final subscription",
      "u": "https://www.ipoguru.in/news/svatantra-microfin-ipo-final-subscription"
@@ -2404,7 +2416,7 @@
      "u": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-17th-december-2026"
     }
    ],
-   "updated": "2026-12-22",
+   "updated": "2026-12-23",
    "date": "2026-12-23"
   },
   {
@@ -2659,7 +2671,7 @@
    "region": "other",
    "stage": "pricing",
    "window": "now",
-   "when": "Offer open 22–24 Dec (0.04x by 10:54 IST on day 1; retail 0.16x); anchor book Rs 1,508 crore on 21 Dec; allotment 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
+   "when": "Offer open 22–24 Dec (0.08x overall at end of day 1; retail 0.34x, employees 1.68x); anchor book Rs 1,508 crore on 21 Dec; allotment 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
    "valText": "Rs 20,609–21,653 crore across the price range (ETV Bharat)",
    "raise": "About Rs 3,409 crore: Rs 1,199.8 crore new shares plus Rs 2,209.5 crore sold by existing holders",
    "range": "Rs 93–98 per share",
@@ -2676,6 +2688,10 @@
     "net": "Rs 87.9 crore (FY26); Rs 101.6 crore (6 months to Sep 2026)"
    },
    "sources": [
+    {
+     "t": "Arthneeti — Sagar Defence subscription, day 1",
+     "u": "https://www.arthneeti.com/ipo/sagar-defence-engineering-ipo/subscription-status"
+    },
     {
      "t": "Chittorgarh — Sagar Defence Engineering IPO details",
      "u": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/"
@@ -2705,7 +2721,7 @@
      "u": "https://univest.in/blogs/sagar-defence-ipo-rs-3412-crore-launch-next-week-fresh-issue-ofs-pre-ipo-price-biggest-defence-listing-since-hal"
     }
    ],
-   "updated": "2026-12-22",
+   "updated": "2026-12-23",
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
    "valB": 2.4
@@ -2854,10 +2870,10 @@
    "ipoNum": 6,
    "ipoPrice": "$6.00",
    "day1Num": 7.03,
-   "lastNum": 7.03,
-   "last": "$7.03",
-   "chg": 17.2,
-   "asOf": "Close 16 Dec 2026 (first day)",
+   "lastNum": 11.0,
+   "last": "$11.00",
+   "chg": 83.3,
+   "asOf": "Close 21 Dec 2026 (Wedbush)",
    "lockupDate": "2027-06-13",
    "lockNote": "Estimate: about 180 days after listing",
    "raise": "$18.6m (3.1m shares at $6.00)",
@@ -2868,7 +2884,8 @@
    "facts": [
     "Priced at $6.00, the midpoint of its $5–$7 range; opened at $6.50, reached $8.08 and closed day one at $7.03.",
     "Pre-revenue: the IPO funds testing, and the company says it will need much more capital for a full plant.",
-    "Plans to submit a licence application to the US nuclear regulator in early 2027."
+    "Plans to submit a licence application to the US nuclear regulator in early 2027.",
+    "Very volatile: closed at $11.00 on 21 Dec, then traded about 23% lower early on 22 Dec; thin trading and big swings are a risk."
    ],
    "sheet": {
     "underwriters": "Titan Partners (lead bookrunner)",
@@ -2876,6 +2893,10 @@
     "proceeds": "About $16.4m net at $6.00"
    },
    "sources": [
+    {
+     "t": "Wedbush — LIS quote (prior close $11.00, 22 Dec intraday)",
+     "u": "https://investor.wedbush.com/wedbush/quote?Symbol=NQ%3ALIS"
+    },
     {
      "t": "Companies History — LIS prices $18.6m IPO",
      "u": "https://www.companieshistory.com/lis-technologies-prices-18-6m-ipo-at-6-a-share-set-for-nasdaq-debut-as-lis/"
@@ -2889,7 +2910,7 @@
      "u": "https://massive.com/quote/lis/ipo.md"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-23"
   },
   {
    "id": "kat-construction",
@@ -3005,9 +3026,125 @@
     }
    ],
    "updated": "2026-12-22"
+  },
+  {
+   "id": "supreet-chemicals",
+   "name": "Supreet Chemicals",
+   "ticker": "",
+   "exchange": "BSE and NSE",
+   "sector": "Speciality chemicals",
+   "country": "India",
+   "region": "other",
+   "stage": "pricing",
+   "window": "now",
+   "small": true,
+   "priceDate": "2026-12-24",
+   "date": "2026-12-30",
+   "when": "Offer open 22–24 Dec; allotment expected 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
+   "valB": 0.15,
+   "valText": "Over Rs 1,400 crore at the top of the range (ETV Bharat); roughly $0.15bn",
+   "raise": "Rs 400 crore, all new shares (about 2.82 crore shares)",
+   "range": "Rs 134–142 per share",
+   "about": "Indian manufacturer of speciality chemicals, which it sells to industrial customers that use them as ingredients in their own products.",
+   "facts": [
+    "A mainboard offer made up entirely of new shares, so the money goes to the company.",
+    "One of three Indian mainboard offers open in the same week as the much larger Sagar Defence deal.",
+    "Risks: speciality chemical makers face swings in raw-material costs and customer demand; as a small listing the shares may trade thinly and move sharply."
+   ],
+   "fin": {
+    "rev": "Not reported in sources read",
+    "growth": "Not reported",
+    "net": "Not reported"
+   },
+   "sources": [
+    {
+     "t": "ETV Bharat — six IPOs this week (21 Dec 2026)",
+     "u": "https://www.etvbharat.com/en/business/sagar-defense-engineering-ipo-krishna-buildspace-ipo-supreet-chemicals-ipo-ecofuel-systems-ipo-neptune-holidays-ipo-maharaja-polyfab-ipo-enn26122102163"
+    },
+    {
+     "t": "Angel One — upcoming IPOs 21–25 Dec 2026",
+     "u": "https://www.angelone.in/news/ipos/upcoming-ipos-this-week-december-21-december-25-2026-in-india-krishna-buildspace-sagar-defence-engineering-and-others"
+    }
+   ],
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "krishna-buildspace",
+   "name": "Krishna Buildspace",
+   "ticker": "",
+   "exchange": "BSE and NSE",
+   "sector": "Construction / infrastructure",
+   "country": "India",
+   "region": "other",
+   "stage": "pricing",
+   "window": "now",
+   "small": true,
+   "priceDate": "2026-12-24",
+   "date": "2026-12-30",
+   "when": "Offer open 22–24 Dec; allotment expected 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
+   "valText": "Not reported in sources read",
+   "raise": "About Rs 134.6 crore: Rs 122.4 crore new shares plus Rs 12.2 crore sold by existing holders",
+   "range": "Rs 129–136 per share",
+   "about": "Indian construction and infrastructure company that builds projects under contract and earns revenue from the work it completes.",
+   "facts": [
+    "A small mainboard offer, mostly new shares with a small sale by existing holders.",
+    "Risks: construction firms depend on winning contracts and getting paid on time; as a very small listing the shares may trade thinly and move sharply."
+   ],
+   "fin": {
+    "rev": "Not reported in sources read",
+    "growth": "Not reported",
+    "net": "Not reported"
+   },
+   "sources": [
+    {
+     "t": "Angel One — upcoming IPOs 21–25 Dec 2026",
+     "u": "https://www.angelone.in/news/ipos/upcoming-ipos-this-week-december-21-december-25-2026-in-india-krishna-buildspace-sagar-defence-engineering-and-others"
+    },
+    {
+     "t": "ETV Bharat — six IPOs this week (21 Dec 2026)",
+     "u": "https://www.etvbharat.com/en/business/sagar-defense-engineering-ipo-krishna-buildspace-ipo-supreet-chemicals-ipo-ecofuel-systems-ipo-neptune-holidays-ipo-maharaja-polyfab-ipo-enn26122102163"
+    }
+   ],
+   "updated": "2026-12-23"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-23-svatantra-listing-day",
+   "date": "2026-12-23",
+   "title": "Svatantra Microfin due to debut today",
+   "summary": "The Ananya Birla-led microlender is scheduled to start trading on BSE and NSE on 23 Dec after its Rs 110 top-of-range offer.",
+   "ipo": "svatantra-microfin",
+   "source": "Arthneeti",
+   "url": "https://www.arthneeti.com/ipo/svatantra-microfin-ipo/listing"
+  },
+  {
+   "id": "2026-12-22-ant-falls-7pct",
+   "date": "2026-12-22",
+   "title": "Anthropic drops 7% on second Nasdaq-100 day",
+   "summary": "Shares closed at $137.85 on 22 Dec, down from $148.50, though still about 66% above the $83 IPO price.",
+   "ipo": "anthropic",
+   "source": "FinancialContent",
+   "url": "https://www.financialcontent.com/quote/NQ%3AANT/historical"
+  },
+  {
+   "id": "2026-12-22-sagar-day1",
+   "date": "2026-12-22",
+   "title": "Slow first day for Sagar Defence offer",
+   "summary": "The Rs 3,409 crore issue was 0.08 times subscribed by the end of day 1, with retail at 0.34 times; bidding runs to 24 Dec.",
+   "ipo": "sagar-defence",
+   "source": "Arthneeti",
+   "url": "https://www.arthneeti.com/ipo/sagar-defence-engineering-ipo/subscription-status"
+  },
+  {
+   "id": "2026-12-22-lis-swing",
+   "date": "2026-12-22",
+   "title": "LIS Technologies swings sharply",
+   "summary": "The uranium-enrichment newcomer closed at $11.00 on 21 Dec, nearly double its $6 IPO price, then traded about 23% lower early on 22 Dec.",
+   "ipo": "lis-technologies",
+   "source": "Wedbush",
+   "url": "https://investor.wedbush.com/wedbush/quote?Symbol=NQ%3ALIS"
+  },
   {
    "id": "2026-12-22-carlsberg-64x",
    "date": "2026-12-22",
@@ -3052,6 +3189,15 @@
    "ipo": "sagar-defence",
    "source": "Chittorgarh",
    "url": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/"
+  },
+  {
+   "id": "2026-12-21-bluglass-us-ipo",
+   "date": "2026-12-21",
+   "title": "BluGlass files for small US IPO",
+   "summary": "The Australian laser diode maker filed for a $23 million US listing, according to Renaissance Capital.",
+   "ipo": "",
+   "source": "Renaissance Capital",
+   "url": "https://www.renaissancecapital.com/IPO-Search?searchtext=2026"
   },
   {
    "id": "2026-12-21-ant-nasdaq100-day1",
