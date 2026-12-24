@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-23",
-  "brief": "Anthropic fell 7.2% to $137.85 on 22 Dec, its second day in the Nasdaq-100, still about 66% above its $83 IPO price. In India, Svatantra Microfin is scheduled to list today and Carlsberg India (64.75x subscribed) on 24 Dec, while Sagar Defence drew only 0.08x on day 1 of bidding that closes 24 Dec. US deal flow remains paused for the holidays; all dates can change."
+  "updated": "2026-12-24",
+  "brief": "Carlsberg India opened about 20% above its ₹425 issue price on 24 Dec, while Svatantra Microfin listed only 1.8% higher at ₹112 on 23 Dec. Anthropic rebounded about 11% to $152.91 on 23 Dec. Sagar Defence closes today still under-subscribed (0.42x at midday); US deal flow is paused for the holidays and all dates can change."
  },
  "ipos": [
   {
    "id": "anthropic",
-   "asOf": "Close 22 Dec 2026",
-   "chg": 66.1,
+   "asOf": "Close 23 Dec 2026",
+   "chg": 84.2,
    "country": "US",
    "cur": "$",
    "date": "2026-11-19",
@@ -26,8 +26,8 @@
    },
    "ipoNum": 83,
    "ipoPrice": "$83.00",
-   "last": "$137.85",
-   "lastNum": 137.85,
+   "last": "$152.91",
+   "lastNum": 152.91,
    "lockNote": "Estimate: 180 days after pricing. Releases are staggered: the first, up to 303m shares, took effect 15 Dec 2026; up to 303m more on 5 Jan 2027 and up to 353m each on 19 Jan and 2 Feb 2027, per the prospectus as reported",
    "lockupDate": "2027-05-17",
    "name": "Anthropic",
@@ -251,13 +251,17 @@
     {
      "t": "Closing Look — 18 Dec market close",
      "u": "https://closinglook.substack.com/p/friday-december-18-2026"
+    },
+    {
+     "t": "FinancialContent — ANT historical prices",
+     "u": "https://www.financialcontent.com/quote/NQ%3AANT/historical"
     }
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2026-12-23",
-   "valB": 1982,
-   "valText": "About $1.98tn at the 21 Dec close (estimated from the $2.07tn value at the 18 Dec close)",
+   "updated": "2026-12-24",
+   "valB": 2041,
+   "valText": "About $2.04tn at the 23 Dec close (estimated from the $2.07tn value at the 18 Dec close)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
   },
   {
@@ -2217,17 +2221,16 @@
    "sector": "Beer / brewing",
    "country": "India",
    "region": "other",
-   "stage": "pricing",
-   "window": "now",
-   "when": "Offer closed 21 Dec, 64.75x subscribed; allotment done 22 Dec; scheduled to list on BSE and NSE on 24 Dec at an issue price of Rs 425 (may change)",
+   "stage": "listed",
+   "when": "Listed on BSE and NSE on 24 Dec 2026",
    "valB": 2.65,
    "valText": "Up to Rs 24,485 crore (about $2.65bn) at the top of the range",
    "raise": "Up to about Rs 3,673 crore, all an offer for sale by the parent",
-   "range": "Rs 404–425 per share",
+   "range": "Priced at ₹425 (range was ₹404–425)",
    "about": "Indian arm of Danish brewer Carlsberg, which brews and sells beer brands across India. It earns money from selling beer to distributors and retailers in the states where it operates.",
    "facts": [
-    "Described as India's second-largest brewer, with a 21.9% market share across 16 states and union territories.",
-    "The planned offer is entirely a sale of up to 86.42m existing shares (about 15%) by Carlsberg's South Asian Breweries; the company itself would receive no new money.",
+    "Opened at ₹509 on NSE and ₹510 on BSE on 24 Dec 2026, about 20% above the ₹425 offer price, after the offer drew about 65 times the shares on sale.",
+    "The offer was entirely a sale of about 86.4m existing shares (about 15%) by the parent group, so the company received no new money.",
     "Carlsberg filed confidentially in July and made the prospectus public on 27 Oct 2026; Kotak Mahindra Capital, Citigroup and JPMorgan are advising.",
     "Risks: sales lean heavily on Tuborg Strong (nearly three-quarters of sales), it competes with market leader United Breweries, beer sales depend on state alcohol taxes and rules, and the parent stays in control after the sale."
    ],
@@ -2237,6 +2240,14 @@
     "net": "Rs 534.5 crore (FY26); Rs 306.4 crore (6 months to Sep 2026)"
    },
    "sources": [
+    {
+     "t": "Business Standard — Carlsberg India lists at 20% premium (24 Dec 2026)",
+     "u": "https://www.business-standard.com/markets/news/carlsberg-india-shares-makes-strong-d-street-debut-lists-at-20-premium-126122400182_1.html"
+    },
+    {
+     "t": "HDFC Sky — Carlsberg India shares rise to ₹524.55 after debut",
+     "u": "https://hdfcsky.com/news/carlsberg-india-shares-rise-3-06-percent-to-rs-524-55-after-nse-debut"
+    },
     {
      "t": "Arthneeti — Carlsberg India listing page",
      "u": "https://www.arthneeti.com/ipo/carlsberg-india-ipo/listing"
@@ -2274,7 +2285,7 @@
      "u": "https://www.ipoguru.in/ipo-subscription/carlsberg-india-ipo"
     }
    ],
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "priceDate": "2026-12-21",
    "date": "2026-12-24",
    "sheet": {
@@ -2286,7 +2297,14 @@
      "Competition from United Breweries",
      "State-level alcohol taxes and regulation"
     ]
-   }
+   },
+   "cur": "₹",
+   "ipoNum": 425,
+   "ipoPrice": "₹425",
+   "lastNum": 524.55,
+   "last": "₹524.55",
+   "chg": 23.4,
+   "asOf": "Intraday 10:01 IST 24 Dec 2026, NSE — not a close (HDFC Sky)"
   },
   {
    "id": "atomberg",
@@ -2363,17 +2381,16 @@
    "sector": "Microfinance",
    "country": "India",
    "region": "other",
-   "stage": "pricing",
-   "window": "now",
+   "stage": "listed",
    "priceDate": "2026-12-18",
-   "when": "Offer closed 18 Dec (2.31x per IPO Guru; 2.45x per Arthneeti); scheduled to list on BSE and NSE on 23 Dec. First-day prices not yet available in sources read",
+   "when": "Listed on BSE and NSE on 23 Dec 2026",
    "valB": 1.1,
    "valText": "About Rs 10,200 crore (≈$1.1bn) after the offer at the top of the range (Mint, via India IPO)",
    "raise": "Rs 2,115 crore: Rs 1,365 crore new shares plus Rs 750 crore sold by existing holders",
-   "range": "Rs 104–110 per share",
+   "range": "Priced at ₹110 (range was ₹104–110)",
    "about": "Indian microfinance lender that makes small loans, mostly to women in rural and semi-urban areas who run small businesses. It earns interest on these loans.",
    "facts": [
-    "One of the larger Indian offers scheduled for mid-December.",
+    "Listed at ₹112 on NSE and BSE on 23 Dec 2026, about 1.8% above the ₹110 offer price; first-day closing price not found in sources read.",
     "The offer mixes new shares with a sale of existing shares.",
     "Risks: microfinance loans are unsecured and sensitive to local economic stress, and regulation of lending rates and borrower debt levels can tighten."
    ],
@@ -2386,6 +2403,10 @@
     {
      "t": "Arthneeti — Svatantra Microfin listing page",
      "u": "https://www.arthneeti.com/ipo/svatantra-microfin-ipo/listing"
+    },
+    {
+     "t": "GMP IPO Watch — Svatantra Microfin listing price",
+     "u": "https://www.gmpipowatch.in/ipo/svatantra-microfin/listing-price"
     },
     {
      "t": "IPO Guru — Svatantra Microfin final subscription",
@@ -2416,8 +2437,15 @@
      "u": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-17th-december-2026"
     }
    ],
-   "updated": "2026-12-23",
-   "date": "2026-12-23"
+   "updated": "2026-12-24",
+   "date": "2026-12-23",
+   "cur": "₹",
+   "ipoNum": 110,
+   "ipoPrice": "₹110",
+   "lastNum": 112,
+   "last": "₹112",
+   "chg": 1.8,
+   "asOf": "Listing price 23 Dec 2026 — not a close (Arthneeti)"
   },
   {
    "id": "navi",
@@ -2671,7 +2699,7 @@
    "region": "other",
    "stage": "pricing",
    "window": "now",
-   "when": "Offer open 22–24 Dec (0.08x overall at end of day 1; retail 0.34x, employees 1.68x); anchor book Rs 1,508 crore on 21 Dec; allotment 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
+   "when": "Offer open 22–24 Dec (0.42x overall at midday on day 3 per IPO Guru: retail 1.43x, NII 0.51x, QIB 0.04x); allotment 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
    "valText": "Rs 20,609–21,653 crore across the price range (ETV Bharat)",
    "raise": "About Rs 3,409 crore: Rs 1,199.8 crore new shares plus Rs 2,209.5 crore sold by existing holders",
    "range": "Rs 93–98 per share",
@@ -2688,6 +2716,10 @@
     "net": "Rs 87.9 crore (FY26); Rs 101.6 crore (6 months to Sep 2026)"
    },
    "sources": [
+    {
+     "t": "IPO Guru — Sagar Defence subscription (24 Dec 2026, midday)",
+     "u": "https://www.ipoguru.in/ipo-subscription/sagar-defence-engineering-ipo"
+    },
     {
      "t": "Arthneeti — Sagar Defence subscription, day 1",
      "u": "https://www.arthneeti.com/ipo/sagar-defence-engineering-ipo/subscription-status"
@@ -2721,7 +2753,7 @@
      "u": "https://univest.in/blogs/sagar-defence-ipo-rs-3412-crore-launch-next-week-fresh-issue-ofs-pre-ipo-price-biggest-defence-listing-since-hal"
     }
    ],
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
    "valB": 2.4
@@ -3109,6 +3141,42 @@
   }
  ],
  "news": [
+  {
+   "id": "2026-12-24-carlsberg-debut",
+   "date": "2026-12-24",
+   "title": "Carlsberg India opens about 20% above offer price",
+   "summary": "The brewer opened at ₹509 on NSE and ₹510 on BSE versus its ₹425 issue price, and traded near ₹524.55 shortly after the open.",
+   "ipo": "carlsberg-india",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/carlsberg-india-shares-makes-strong-d-street-debut-lists-at-20-premium-126122400182_1.html"
+  },
+  {
+   "id": "2026-12-24-sagar-day3",
+   "date": "2026-12-24",
+   "title": "Sagar Defence still under-subscribed on final day",
+   "summary": "By midday on 24 Dec the ₹3,409 crore offer was 0.42 times covered overall, with retail at 1.43x and institutions at 0.04x.",
+   "ipo": "sagar-defence",
+   "source": "IPO Guru",
+   "url": "https://www.ipoguru.in/ipo-subscription/sagar-defence-engineering-ipo"
+  },
+  {
+   "id": "2026-12-23-ant-rebounds-11pct",
+   "date": "2026-12-23",
+   "title": "Anthropic rebounds about 11% to $152.91",
+   "summary": "Anthropic shares closed at $152.91 on 23 Dec, up from $137.85 the day before and about 84% above the $83 IPO price.",
+   "ipo": "anthropic",
+   "source": "FinancialContent",
+   "url": "https://www.financialcontent.com/quote/NQ%3AANT/historical"
+  },
+  {
+   "id": "2026-12-23-svatantra-lists",
+   "date": "2026-12-23",
+   "title": "Svatantra Microfin lists slightly above issue price",
+   "summary": "The microlender listed at ₹112 on NSE and BSE, about 1.8% above its ₹110 offer price.",
+   "ipo": "svatantra-microfin",
+   "source": "Arthneeti",
+   "url": "https://www.arthneeti.com/ipo/svatantra-microfin-ipo/listing"
+  },
   {
    "id": "2026-12-23-svatantra-listing-day",
    "date": "2026-12-23",
