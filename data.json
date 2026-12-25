@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-24",
-  "brief": "Carlsberg India opened about 20% above its ₹425 issue price on 24 Dec, while Svatantra Microfin listed only 1.8% higher at ₹112 on 23 Dec. Anthropic rebounded about 11% to $152.91 on 23 Dec. Sagar Defence closes today still under-subscribed (0.42x at midday); US deal flow is paused for the holidays and all dates can change."
+  "updated": "2026-12-25",
+  "brief": "Anthropic set a record close of $157.05 on 24 Dec and Carlsberg India ended its debut 18.5% above its ₹425 issue price. Quest Global (up to about $1.2bn) and Straive (up to about $323m) filed for Indian IPOs; Sagar Defence and Supreet Chemicals list on 30 Dec. Markets are closed for Christmas and all dates can change."
  },
  "ipos": [
   {
    "id": "anthropic",
-   "asOf": "Close 23 Dec 2026",
-   "chg": 84.2,
+   "asOf": "Close 24 Dec 2026",
+   "chg": 89.2,
    "country": "US",
    "cur": "$",
    "date": "2026-11-19",
@@ -17,7 +17,7 @@
     "Began trading on Nasdaq as ANT on 19 Nov 2026 after pricing at $83.00, above the $70–$78 range; the upsized deal raised about $81.3bn before the banks' option.",
     "The first trade was $111.50, about 34% above the IPO price; the shares then faded and closed at $97.17, up 17.1%, on a day when the main US indices fell about 2%.",
     "On 20 Nov the shares fell 8.5% to $88.91 and the banks exercised their over-allotment option, lifting IPO proceeds to about $93.5bn. On 24 Nov they closed at $81.91, the first close below the $83 IPO price. On 25 Nov they dropped about 8% early to a low of $73.85, briefly taking the market value below $1tn, then recovered to close at $82.79, still just under the IPO price, as several brokers started coverage with buy-equivalent ratings. On 27 Nov, in a shortened session, they rose 11.0% to $91.88, the highest close since the debut and about 11% above the IPO price. On 30 Nov they jumped 15.9% to $106.45, the first close above $100 since the debut, after Dario Amodei said pretraining of the next frontier model would be pushed back by at least six weeks; the stock joins MSCI's global standard indexes from 1 Dec. On 1 Dec they rose 4.1% to $110.76, the highest close so far but below the $115.10 intraday high of the first day.",
-    "Q3 2026 revenue was reported at $17.0bn with a nine-month net loss of $104.0bn. On 15 Dec, the day up to 303m locked-up shares became free to sell, the stock rose 4.9% to a $129.22 close after an intraday record of $131.84, on below-average volume; it joins the Nasdaq-100 on 21 Dec. Further releases follow on 5 Jan, 19 Jan and 2 Feb 2027, and later ones are tied to earnings dates and can shift. It ended 16 Dec at $131.40 and rose about 4.6% on 17 Dec to around $137.50, a new high since the IPO, in a broad rally in AI shares. On 18 Dec it jumped 12.8% to a record close of $155.07 as index funds bought ahead of its Nasdaq-100 entry; it is also reported to be in talks to borrow about $17bn for Nvidia chips. JPMorgan estimates that ETFs tracking the Nasdaq-100 could buy about $18.7bn of the stock. On 21 Dec, its first day in the Nasdaq-100, it fell 4.2% to $148.50, ending a six-day winning streak after trading as much as about 10% lower in the morning."
+    "Q3 2026 revenue was reported at $17.0bn with a nine-month net loss of $104.0bn. On 15 Dec, the day up to 303m locked-up shares became free to sell, the stock rose 4.9% to a $129.22 close after an intraday record of $131.84, on below-average volume; it joins the Nasdaq-100 on 21 Dec. Further releases follow on 5 Jan, 19 Jan and 2 Feb 2027, and later ones are tied to earnings dates and can shift. It ended 16 Dec at $131.40 and rose about 4.6% on 17 Dec to around $137.50, a new high since the IPO, in a broad rally in AI shares. On 18 Dec it jumped 12.8% to a record close of $155.07 as index funds bought ahead of its Nasdaq-100 entry; it is also reported to be in talks to borrow about $17bn for Nvidia chips. JPMorgan estimates that ETFs tracking the Nasdaq-100 could buy about $18.7bn of the stock. On 21 Dec, its first day in the Nasdaq-100, it fell 4.2% to $148.50, ending a six-day winning streak after trading as much as about 10% lower in the morning. It rebounded about 11% to $152.91 on 23 Dec and added 2.7% to a record close of $157.05 on 24 Dec, a shortened pre-holiday session."
    ],
    "fin": {
     "growth": "+1,127% YoY",
@@ -26,8 +26,8 @@
    },
    "ipoNum": 83,
    "ipoPrice": "$83.00",
-   "last": "$152.91",
-   "lastNum": 152.91,
+   "last": "$157.05",
+   "lastNum": 157.05,
    "lockNote": "Estimate: 180 days after pricing. Releases are staggered: the first, up to 303m shares, took effect 15 Dec 2026; up to 303m more on 5 Jan 2027 and up to 353m each on 19 Jan and 2 Feb 2027, per the prospectus as reported",
    "lockupDate": "2027-05-17",
    "name": "Anthropic",
@@ -65,7 +65,7 @@
    },
    "sources": [
     {
-     "t": "FinancialContent — ANT daily closes (22 Dec: $137.85)",
+     "t": "FinancialContent — ANT daily closes (24 Dec: $157.05)",
      "u": "https://www.financialcontent.com/quote/NQ%3AANT/historical"
     },
     {
@@ -255,7 +255,7 @@
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "valB": 2041,
    "valText": "About $2.04tn at the 23 Dec close (estimated from the $2.07tn value at the 18 Dec close)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
@@ -2225,7 +2225,7 @@
    "range": "Priced at ₹425 (range was ₹404–425)",
    "about": "Indian arm of Danish brewer Carlsberg, which brews and sells beer brands across India. It earns money from selling beer to distributors and retailers in the states where it operates.",
    "facts": [
-    "Opened at ₹509 on NSE and ₹510 on BSE on 24 Dec 2026, about 20% above the ₹425 offer price, after the offer drew about 65 times the shares on sale.",
+    "Opened at ₹509 on NSE and ₹510 on BSE on 24 Dec 2026, about 20% above the ₹425 offer price, touched ₹526 and closed the first day at ₹503.80, up 18.5%, after the offer drew about 65 times the shares on sale.",
     "The offer was entirely a sale of about 86.4m existing shares (about 15%) by the parent group, so the company received no new money.",
     "Carlsberg filed confidentially in July and made the prospectus public on 27 Oct 2026; Kotak Mahindra Capital, Citigroup and JPMorgan are advising.",
     "Risks: sales lean heavily on Tuborg Strong (nearly three-quarters of sales), it competes with market leader United Breweries, beer sales depend on state alcohol taxes and rules, and the parent stays in control after the sale."
@@ -2236,6 +2236,10 @@
     "net": "Rs 534.5 crore (FY26); Rs 306.4 crore (6 months to Sep 2026)"
    },
    "sources": [
+    {
+     "t": "Multibagg — Carlsberg India ends first day at ₹503.80 (24 Dec 2026)",
+     "u": "https://www.multibagg.ai/market-pulse/articles/carlsberg-india-listing-investment-outlook"
+    },
     {
      "t": "Business Standard — Carlsberg India lists at 20% premium (24 Dec 2026)",
      "u": "https://www.business-standard.com/markets/news/carlsberg-india-shares-makes-strong-d-street-debut-lists-at-20-premium-126122400182_1.html"
@@ -2281,7 +2285,7 @@
      "u": "https://www.ipoguru.in/ipo-subscription/carlsberg-india-ipo"
     }
    ],
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "priceDate": "2026-12-21",
    "date": "2026-12-24",
    "sheet": {
@@ -2297,10 +2301,11 @@
    "cur": "₹",
    "ipoNum": 425,
    "ipoPrice": "₹425",
-   "lastNum": 524.55,
-   "last": "₹524.55",
-   "chg": 23.4,
-   "asOf": "Intraday 10:01 IST 24 Dec 2026, NSE — not a close (HDFC Sky)"
+   "lastNum": 503.8,
+   "last": "₹503.80",
+   "chg": 18.5,
+   "asOf": "Close 24 Dec 2026, BSE and NSE (Multibagg)",
+   "day1Num": 503.8
   },
   {
    "id": "atomberg",
@@ -2695,7 +2700,7 @@
    "region": "other",
    "stage": "pricing",
    "window": "now",
-   "when": "Offer open 22–24 Dec (0.42x overall at midday on day 3 per IPO Guru: retail 1.43x, NII 0.51x, QIB 0.04x); allotment 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
+   "when": "Offer closed 24 Dec, about 1.72x subscribed by 9pm IST per Arthneeti (retail 2.56x, NII 1.68x, QIB 1.46x); allotment 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
    "valText": "Rs 20,609–21,653 crore across the price range (ETV Bharat)",
    "raise": "About Rs 3,409 crore: Rs 1,199.8 crore new shares plus Rs 2,209.5 crore sold by existing holders",
    "range": "Rs 93–98 per share",
@@ -2717,7 +2722,7 @@
      "u": "https://www.ipoguru.in/ipo-subscription/sagar-defence-engineering-ipo"
     },
     {
-     "t": "Arthneeti — Sagar Defence subscription, day 1",
+     "t": "Arthneeti — Sagar Defence subscription (24 Dec 2026, 9pm IST)",
      "u": "https://www.arthneeti.com/ipo/sagar-defence-engineering-ipo/subscription-status"
     },
     {
@@ -2749,7 +2754,7 @@
      "u": "https://univest.in/blogs/sagar-defence-ipo-rs-3412-crore-launch-next-week-fresh-issue-ofs-pre-ipo-price-biggest-defence-listing-since-hal"
     }
    ],
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
    "valB": 2.4
@@ -3068,7 +3073,7 @@
    "small": true,
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
-   "when": "Offer open 22–24 Dec; allotment expected 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
+   "when": "Offer closed 24 Dec (4.54x overall by about 11am on the last day per Choice: NII 10.09x, retail 3.64x, QIB 1.92x); allotment expected 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
    "valB": 0.15,
    "valText": "Over Rs 1,400 crore at the top of the range (ETV Bharat); roughly $0.15bn",
    "raise": "Rs 400 crore, all new shares (about 2.82 crore shares)",
@@ -3086,6 +3091,10 @@
    },
    "sources": [
     {
+     "t": "Choice — Supreet Chemicals IPO subscription",
+     "u": "https://choiceindia.com/news/supreet-chemicals-ipo-subscription-status-on-day-2"
+    },
+    {
      "t": "ETV Bharat — six IPOs this week (21 Dec 2026)",
      "u": "https://www.etvbharat.com/en/business/sagar-defense-engineering-ipo-krishna-buildspace-ipo-supreet-chemicals-ipo-ecofuel-systems-ipo-neptune-holidays-ipo-maharaja-polyfab-ipo-enn26122102163"
     },
@@ -3094,7 +3103,7 @@
      "u": "https://www.angelone.in/news/ipos/upcoming-ipos-this-week-december-21-december-25-2026-in-india-krishna-buildspace-sagar-defence-engineering-and-others"
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-25"
   },
   {
    "id": "krishna-buildspace",
@@ -3134,9 +3143,141 @@
     }
    ],
    "updated": "2026-12-23"
+  },
+  {
+   "id": "quest-global",
+   "name": "Quest Global",
+   "ticker": "",
+   "exchange": "India (exchanges not stated in sources read)",
+   "sector": "Engineering services",
+   "country": "India",
+   "region": "other",
+   "stage": "filed",
+   "window": "2027",
+   "when": "Draft papers filed, reported by Reuters on 24 Dec 2026; timing not set (may change)",
+   "valText": "Not disclosed in sources read",
+   "raise": "Up to Rs 10,766 crore (about $1.2bn)",
+   "range": "Not set",
+   "about": "Engineering services company that designs, develops and tests products and systems for large industrial clients such as aerospace, automotive, energy and medical-device makers. It earns fees from long-running outsourced engineering contracts.",
+   "facts": [
+    "Backed by private-equity firm Carlyle; earlier reports said it had hired banks for a Mumbai listing of about $1bn.",
+    "At up to about $1.2bn, it would be among the larger Indian offers filed for 2027.",
+    "Risks: revenue depends on the research and development budgets of a limited group of large clients, competition for engineering talent is intense, and the split between new shares and shares sold by investors was not stated in sources read."
+   ],
+   "fin": {
+    "rev": "Not reported in sources read",
+    "growth": "Not reported",
+    "net": "Not reported"
+   },
+   "sources": [
+    {
+     "t": "Reuters via SquawkNews — Quest Global files for up to $1.2bn India IPO (24 Dec 2026)",
+     "u": "https://squawknews.com/news/1155493-quest-global-files-for-up-to-1-2-billion-india-ipo"
+    },
+    {
+     "t": "Reuters via SquawkNews — Quest Global files for Rs 107.66bn IPO",
+     "u": "https://squawknews.com/news/1155553-brief-quest-global-files-for-107-66-billion-rupees-ipo"
+    },
+    {
+     "t": "Yahoo Finance — Carlyle-backed Quest Global plans India IPO",
+     "u": "https://finance.yahoo.com/news/carlyle-backed-quest-global-plans-183230564.html"
+    }
+   ],
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "straive",
+   "name": "Straive",
+   "ticker": "",
+   "exchange": "India (exchanges not stated in sources read)",
+   "sector": "Data, content and AI services",
+   "country": "Singapore",
+   "region": "other",
+   "stage": "filed",
+   "window": "2027",
+   "when": "Filed for an Indian IPO on 25 Dec 2026, per Reuters; timing not set (may change)",
+   "valText": "Not disclosed; EQT bought control in 2021 at a reported $1bn valuation",
+   "raise": "Up to Rs 3,000 crore (about $323m)",
+   "range": "Not set",
+   "about": "Singapore-based services company that handles data, research content and AI-driven work for publishers, financial firms, insurers and healthcare companies, with most of its staff in Asia. It earns fees for outsourced data and content processing and analytics.",
+   "facts": [
+    "Controlled by Swedish private-equity firm EQT; formerly known as SPi Technologies and renamed Straive in 2022.",
+    "Earlier media reports put the planned offer at Rs 3,500–4,000 crore, with Axis Capital, JPMorgan and Morgan Stanley advising.",
+    "Risks: a share sale by the private-equity owner may mean less new money for the company, and AI tools could cut demand for outsourced content work."
+   ],
+   "fin": {
+    "rev": "Not reported in sources read",
+    "growth": "Not reported",
+    "net": "Not reported"
+   },
+   "sources": [
+    {
+     "t": "Reuters via MarketScreener — Straive files for IPO in India (25 Dec 2026)",
+     "u": "https://www.marketscreener.com/news/singapore-based-straive-files-for-ipo-in-india-ce7959dbda89f221"
+    },
+    {
+     "t": "Economic Times via B2B Local — EQT plans Rs 4,000 crore IPO for Straive",
+     "u": "https://news.b2blocal.com/swedish-pe-firm-eqt-plans-rs-4-000-crore-ipo-for-straive-54028.html"
+    }
+   ],
+   "updated": "2026-12-25"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-25-straive-files",
+   "date": "2026-12-25",
+   "title": "Straive files for Indian IPO",
+   "summary": "The EQT-controlled data and AI services firm filed to raise up to Rs 3,000 crore (about $323m) in India, Reuters reported.",
+   "ipo": "straive",
+   "source": "Reuters via MarketScreener",
+   "url": "https://www.marketscreener.com/news/singapore-based-straive-files-for-ipo-in-india-ce7959dbda89f221"
+  },
+  {
+   "id": "2026-12-24-quest-global-files",
+   "date": "2026-12-24",
+   "title": "Quest Global files for $1.2bn India IPO",
+   "summary": "The Carlyle-backed engineering services firm filed draft papers for an offer of up to Rs 10,766 crore, Reuters reported.",
+   "ipo": "quest-global",
+   "source": "Reuters via SquawkNews",
+   "url": "https://squawknews.com/news/1155493-quest-global-files-for-up-to-1-2-billion-india-ipo"
+  },
+  {
+   "id": "2026-12-24-ant-record-close",
+   "date": "2026-12-24",
+   "title": "Anthropic ends at record $157.05",
+   "summary": "The stock added 2.7% in the shortened Christmas Eve session, topping its 18 Dec record close and standing about 89% above the $83 IPO price.",
+   "ipo": "anthropic",
+   "source": "FinancialContent",
+   "url": "https://www.financialcontent.com/quote/NQ%3AANT/historical"
+  },
+  {
+   "id": "2026-12-24-carlsberg-close",
+   "date": "2026-12-24",
+   "title": "Carlsberg India ends debut up 18.5%",
+   "summary": "After opening about 20% higher and touching ₹526, the brewer closed its first day at ₹503.80 against the ₹425 offer price.",
+   "ipo": "carlsberg-india",
+   "source": "Multibagg",
+   "url": "https://www.multibagg.ai/market-pulse/articles/carlsberg-india-listing-investment-outlook"
+  },
+  {
+   "id": "2026-12-24-sagar-closes",
+   "date": "2026-12-24",
+   "title": "Sagar Defence offer ends about 1.7x covered",
+   "summary": "Late bids lifted the Rs 3,409 crore offer to about 1.72 times by the close, led by retail at 2.56x; listing is set for 30 Dec.",
+   "ipo": "sagar-defence",
+   "source": "Arthneeti",
+   "url": "https://www.arthneeti.com/ipo/sagar-defence-engineering-ipo/subscription-status"
+  },
+  {
+   "id": "2026-12-24-supreet-day3",
+   "date": "2026-12-24",
+   "title": "Supreet Chemicals demand rises on last day",
+   "summary": "The Rs 400 crore offer was 4.54 times subscribed by late morning on its final day, with non-institutional bids at about 10x.",
+   "ipo": "supreet-chemicals",
+   "source": "Choice",
+   "url": "https://choiceindia.com/news/supreet-chemicals-ipo-subscription-status-on-day-2"
+  },
   {
    "id": "2026-12-24-carlsberg-debut",
    "date": "2026-12-24",
