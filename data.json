@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-25",
-  "brief": "Anthropic set a record close of $157.05 on 24 Dec and Carlsberg India ended its debut 18.5% above its ₹425 issue price. Quest Global (up to about $1.2bn) and Straive (up to about $323m) filed for Indian IPOs; Sagar Defence and Supreet Chemicals list on 30 Dec. Markets are closed for Christmas and all dates can change."
+  "updated": "2026-12-26",
+  "brief": "Sagar Defence (1.84x final), Supreet Chemicals and Krishna Buildspace (6.52x) are due to list in India on 30 Dec, and four Chinese tech firms target Hong Kong debuts the same day. Oswal Cables, Transline Technologies and Shriram Food Industry open bids 28–30 Dec with listings planned for 4 Jan. US markets are in a holiday lull with no IPOs scheduled; all dates can change."
  },
  "ipos": [
   {
@@ -2700,7 +2700,7 @@
    "region": "other",
    "stage": "pricing",
    "window": "now",
-   "when": "Offer closed 24 Dec, about 1.72x subscribed by 9pm IST per Arthneeti (retail 2.56x, NII 1.68x, QIB 1.46x); allotment 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
+   "when": "Offer closed 24 Dec about 1.84x subscribed overall per Arthneeti's final figures (retail 2.98x, NII 1.82x, QIB 1.47x); allotment 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
    "valText": "Rs 20,609–21,653 crore across the price range (ETV Bharat)",
    "raise": "About Rs 3,409 crore: Rs 1,199.8 crore new shares plus Rs 2,209.5 crore sold by existing holders",
    "range": "Rs 93–98 per share",
@@ -2752,9 +2752,13 @@
     {
      "t": "Univest — Sagar Defence IPO details, 14 Dec 2026",
      "u": "https://univest.in/blogs/sagar-defence-ipo-rs-3412-crore-launch-next-week-fresh-issue-ofs-pre-ipo-price-biggest-defence-listing-since-hal"
+    },
+    {
+     "t": "Arthneeti — Sagar Defence IPO (final subscription, 26 Dec 2026)",
+     "u": "https://www.arthneeti.com/ipo/sagar-defence-engineering-ipo"
     }
    ],
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
    "valB": 2.4
@@ -3118,7 +3122,7 @@
    "small": true,
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
-   "when": "Offer open 22–24 Dec; allotment expected 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
+   "when": "Offer closed 24 Dec 6.52x subscribed (NII 10.03x, retail 7.65x, QIB 1.90x, per PTI); allotment expected 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
    "valText": "Not reported in sources read",
    "raise": "About Rs 134.6 crore: Rs 122.4 crore new shares plus Rs 12.2 crore sold by existing holders",
    "range": "Rs 129–136 per share",
@@ -3140,9 +3144,13 @@
     {
      "t": "ETV Bharat — six IPOs this week (21 Dec 2026)",
      "u": "https://www.etvbharat.com/en/business/sagar-defense-engineering-ipo-krishna-buildspace-ipo-supreet-chemicals-ipo-ecofuel-systems-ipo-neptune-holidays-ipo-maharaja-polyfab-ipo-enn26122102163"
+    },
+    {
+     "t": "The Week (PTI) — Krishna Buildspace subscribed 6.52 times (24 Dec 2026)",
+     "u": "https://www.theweek.in/wire-updates/business/2026/12/24/krishna-buildspace-ipo-subscribed-6-52-times-on-final-day.html"
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-26"
   },
   {
    "id": "quest-global",
@@ -3221,9 +3229,136 @@
     }
    ],
    "updated": "2026-12-25"
+  },
+  {
+   "id": "oswal-cables",
+   "name": "Oswal Cables",
+   "ticker": "",
+   "exchange": "BSE and NSE (expected)",
+   "sector": "Electrical cables / conductors",
+   "country": "India",
+   "region": "other",
+   "stage": "pricing",
+   "window": "now",
+   "small": true,
+   "priceDate": "2026-12-30",
+   "date": "2027-01-04",
+   "when": "Offer open 28–30 Dec; allotment 31 Dec; listing planned 4 Jan 2027 (may change)",
+   "valB": 0.26,
+   "valText": "About Rs 2,303 crore at the top of the range (Business Today)",
+   "raise": "About Rs 435 crore: Rs 300 crore new shares plus about Rs 135 crore sold by the Talera family",
+   "range": "Rs 100–106 per share",
+   "about": "Jaipur-based maker of overhead power-line conductors and cables used by power grids, renewable projects, railways and industry; it earns money selling these products, mostly to export customers.",
+   "facts": [
+    "Most of the new money is earmarked for a third factory near Jaipur, with some for paying down debt.",
+    "Exports made up about two-thirds of sales in the six months to September 2026.",
+    "Risks: earnings depend on metal prices and grid spending; as a small listing the shares may trade thinly and swing sharply."
+   ],
+   "fin": {
+    "rev": "Rs 646.8 crore (six months to Sep 2026); Rs 614.8 crore (FY to Mar 2026)",
+    "growth": "FY26 revenue down 2.5%",
+    "net": "Rs 44.2 crore profit (six months to Sep 2026); Rs 28.9 crore (FY26)"
+   },
+   "sources": [
+    {
+     "t": "Business Today — Oswal Cables IPO to open 28 Dec (22 Dec 2026)",
+     "u": "https://www.businesstoday.in/markets/ipo-corner/story/oswal-cables-ipo-to-open-on-december-28-check-price-band-issue-size-more-574907-2026-12-22"
+    }
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "transline-technologies",
+   "name": "Transline Technologies",
+   "ticker": "",
+   "exchange": "BSE and NSE",
+   "sector": "Video surveillance / IT services",
+   "country": "India",
+   "region": "other",
+   "stage": "pricing",
+   "window": "now",
+   "small": true,
+   "priceDate": "2026-12-30",
+   "date": "2027-01-04",
+   "when": "Offer open 28–30 Dec; listing proposed 4 Jan 2027 on BSE and NSE (may change)",
+   "valText": "Not reported in sources read",
+   "raise": "About Rs 429 crore, all sold by existing shareholders (no new shares)",
+   "range": "Rs 252–265 per share",
+   "about": "Indian provider of video-surveillance and biometric systems plus IT infrastructure services; it sells and installs these for government bodies, state companies and private firms.",
+   "facts": [
+    "The offer is entirely a sale by existing shareholders, so the company receives none of the money.",
+    "Customers include government agencies, railways and oil and gas companies.",
+    "Risks: reliance on public-sector contracts; as a small listing the shares may trade thinly and swing sharply."
+   ],
+   "fin": {
+    "rev": "Not reported in sources read",
+    "growth": "Not reported",
+    "net": "Not reported"
+   },
+   "sources": [
+    {
+     "t": "Free Press Journal — Transline Technologies Rs 429 crore IPO (21 Dec 2026)",
+     "u": "https://freepressjournal.in/business/transline-technologies-eyes-stock-market-debut-429-crore-ipo-opens-on-december-28-at-252-265-per-share"
+    }
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "shriram-food",
+   "name": "Shriram Food Industry",
+   "ticker": "",
+   "exchange": "India (mainboard)",
+   "sector": "Food / rice exports",
+   "country": "India",
+   "region": "other",
+   "stage": "pricing",
+   "window": "now",
+   "small": true,
+   "priceDate": "2026-12-30",
+   "date": "2027-01-04",
+   "when": "Offer open 28–30 Dec; listing expected 4 Jan 2027 (may change)",
+   "valText": "Not reported in sources read",
+   "raise": "About Rs 150.5 crore at the top of the range: 2.12 crore new shares plus 52 lakh shares sold by existing holders",
+   "range": "Rs 52–57 per share",
+   "about": "Indian rice exporter that mills rice in Nagpur and processes it in Gujarat; most of its revenue comes from buying processed rice from other suppliers and selling it to overseas business buyers.",
+   "facts": [
+    "New-share money is mainly for repaying debt and general purposes.",
+    "Export trading of rice bought from third parties is its main revenue line, which tends to carry thin margins.",
+    "Risks: exposure to rice export rules and prices; as a very small listing the shares may trade thinly and swing sharply."
+   ],
+   "fin": {
+    "rev": "Not reported in sources read",
+    "growth": "Not reported",
+    "net": "Not reported"
+   },
+   "sources": [
+    {
+     "t": "Free Press Journal — Shriram Food Industry Rs 150.5 crore IPO (23 Dec 2026)",
+     "u": "https://freepressjournal.in/business/rice-exporter-shriram-food-industry-gears-up-for-1505-crore-ipo-price-band-set-at-52-57"
+    }
+   ],
+   "updated": "2026-12-26"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-26-sagar-final-tally",
+   "date": "2026-12-26",
+   "title": "Sagar Defence final tally: 1.84x",
+   "summary": "Final figures put the Rs 3,409 crore defence offer at 1.84 times subscribed, with retail at 2.98x; allotment is due 28 Dec.",
+   "ipo": "sagar-defence",
+   "source": "Arthneeti",
+   "url": "https://www.arthneeti.com/ipo/sagar-defence-engineering-ipo"
+  },
+  {
+   "id": "2026-12-26-vertis-invit-files",
+   "date": "2026-12-26",
+   "title": "Vertis Infrastructure Trust files draft papers",
+   "summary": "The infrastructure trust filed for an IPO in which existing unitholders would sell up to 214.8 million units.",
+   "ipo": "",
+   "source": "India IPO",
+   "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-26th-december-2026"
+  },
   {
    "id": "2026-12-25-straive-files",
    "date": "2026-12-25",
@@ -3232,6 +3367,15 @@
    "ipo": "straive",
    "source": "Reuters via MarketScreener",
    "url": "https://www.marketscreener.com/news/singapore-based-straive-files-for-ipo-in-india-ce7959dbda89f221"
+  },
+  {
+   "id": "2026-12-24-krishna-closes",
+   "date": "2026-12-24",
+   "title": "Krishna Buildspace offer ends 6.5x covered",
+   "summary": "The Rs 135 crore construction IPO drew bids for 6.52 times the shares on offer, led by non-institutional investors at about 10x; listing is set for 30 Dec.",
+   "ipo": "krishna-buildspace",
+   "source": "The Week (PTI)",
+   "url": "https://www.theweek.in/wire-updates/business/2026/12/24/krishna-buildspace-ipo-subscribed-6-52-times-on-final-day.html"
   },
   {
    "id": "2026-12-24-quest-global-files",
@@ -3297,6 +3441,15 @@
    "url": "https://www.ipoguru.in/ipo-subscription/sagar-defence-engineering-ipo"
   },
   {
+   "id": "2026-12-23-shriram-food-terms",
+   "date": "2026-12-23",
+   "title": "Rice exporter Shriram Food sets IPO terms",
+   "summary": "Shriram Food Industry seeks about Rs 150.5 crore at Rs 52–57 per share in an offer open 28–30 Dec.",
+   "ipo": "shriram-food",
+   "source": "Free Press Journal",
+   "url": "https://freepressjournal.in/business/rice-exporter-shriram-food-industry-gears-up-for-1505-crore-ipo-price-band-set-at-52-57"
+  },
+  {
    "id": "2026-12-23-ant-rebounds-11pct",
    "date": "2026-12-23",
    "title": "Anthropic rebounds about 11% to $152.91",
@@ -3322,6 +3475,15 @@
    "ipo": "svatantra-microfin",
    "source": "Arthneeti",
    "url": "https://www.arthneeti.com/ipo/svatantra-microfin-ipo/listing"
+  },
+  {
+   "id": "2026-12-22-oswal-cables-terms",
+   "date": "2026-12-22",
+   "title": "Oswal Cables sets Rs 100–106 range",
+   "summary": "The power-cable maker aims to raise about Rs 435 crore in an offer running 28–30 Dec, with listing planned for 4 Jan.",
+   "ipo": "oswal-cables",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/ipo-corner/story/oswal-cables-ipo-to-open-on-december-28-check-price-band-issue-size-more-574907-2026-12-22"
   },
   {
    "id": "2026-12-22-ant-falls-7pct",
@@ -3394,6 +3556,24 @@
    "ipo": "sagar-defence",
    "source": "Chittorgarh",
    "url": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/"
+  },
+  {
+   "id": "2026-12-21-transline-terms",
+   "date": "2026-12-21",
+   "title": "Transline Technologies plans Rs 429 crore sale",
+   "summary": "The surveillance and IT services firm's offer, all from existing holders, runs 28–30 Dec at Rs 252–265 per share.",
+   "ipo": "transline-technologies",
+   "source": "Free Press Journal",
+   "url": "https://freepressjournal.in/business/transline-technologies-eyes-stock-market-debut-429-crore-ipo-opens-on-december-28-at-252-265-per-share"
+  },
+  {
+   "id": "2026-12-21-hk-chip-robot-ipos",
+   "date": "2026-12-21",
+   "title": "Four Chinese tech firms line up Hong Kong debuts",
+   "summary": "PRM Technology, Hefei Youibot Robotics, XTX Technology and Shenzhen CVA Innovation seek up to about $275m combined, with listings expected 30 Dec.",
+   "ipo": "",
+   "source": "Reuters via Khaleej Times",
+   "url": "https://www.khaleejtimes.com/business/four-chinese-tech-firms-seek-up-to-275-million-in-hong-kong-ipos"
   },
   {
    "id": "2026-12-21-bluglass-us-ipo",
@@ -5392,24 +5572,6 @@
    "summary": "The Amsterdam-listed defence group hit its lowest price since listing at €25 in January.",
    "title": "CSG drops about 20% after cutting its margin outlook",
    "url": "https://www.expats.cz/czech-news/article/csg-shares-plunge-more-than-20-percent-as-czech-arms-giant-cuts-margin-outlook"
-  },
-  {
-   "id": "2026-11-10-ant-range",
-   "date": "2026-11-10",
-   "ipo": "anthropic",
-   "source": "CNBC",
-   "summary": "An updated filing put 825 million shares on offer, with trading targeted for 19 Nov.",
-   "title": "Anthropic sets its range at $70 to $78",
-   "url": "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html"
-  },
-  {
-   "id": "2026-11-10-american-barrick-files",
-   "date": "2026-11-10",
-   "ipo": "american-barrick",
-   "source": "Renaissance Capital",
-   "summary": "American Barrick Gold plans an NYSE listing as ABGC in a deal Renaissance Capital estimates could raise up to $6bn.",
-   "title": "Barrick files to float its North American gold mines",
-   "url": "https://www.renaissancecapital.com/IPO-Center/News/122666/gold-mining-carve-out-american-barrick-gold-files-for-an-estimated-6"
   }
  ]
 }
