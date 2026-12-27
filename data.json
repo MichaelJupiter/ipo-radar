@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-26",
-  "brief": "Sagar Defence (1.84x final), Supreet Chemicals and Krishna Buildspace (6.52x) are due to list in India on 30 Dec, and four Chinese tech firms target Hong Kong debuts the same day. Oswal Cables, Transline Technologies and Shriram Food Industry open bids 28–30 Dec with listings planned for 4 Jan. US markets are in a holiday lull with no IPOs scheduled; all dates can change."
+  "updated": "2026-12-27",
+  "brief": "Asia carries the year-end calendar: Anjali Labtech (about 103x subscribed) lists in India on 28 Dec, Sagar Defence, Supreet Chemicals and Krishna Buildspace on 30 Dec, and Chinese tech firms Alkaidsemi (29 Dec), XTX and Youibot (30 Dec) debut in Hong Kong. Oswal Cables, Transline Technologies and Shriram Food open bids 28–30 Dec for 4 Jan listings; no US IPOs are scheduled. All dates can change."
  },
  "ipos": [
   {
@@ -804,8 +804,8 @@
   },
   {
    "id": "spacex",
-   "asOf": "Close 18 Dec 2026 (Stock Analysis)",
-   "chg": 14.1,
+   "asOf": "Close 24 Dec 2026 (FinanceFeeds, citing Stock Analysis)",
+   "chg": 14.9,
    "country": "US",
    "cur": "$",
    "date": "2026-06-12",
@@ -819,8 +819,8 @@
    ],
    "ipoNum": 135,
    "ipoPrice": "$135.00",
-   "last": "$154.00",
-   "lastNum": 154,
+   "last": "$155.15",
+   "lastNum": 155.15,
    "lockNote": "The standard 180-day lock-up ended after the 8 Dec 2026 close (up to 797.6m shares); Elon Musk's roughly 6.4bn shares stay locked until 12 Jun 2027",
    "lockupDate": "2027-06-12",
    "name": "SpaceX",
@@ -831,6 +831,10 @@
     "lockup": "180-day lock-up ends 8 Dec 2026 (up to 797.6m shares); Elon Musk's shares stay locked to 12 Jun 2027"
    },
    "sources": [
+    {
+     "t": "FinanceFeeds — SPCX closes at $155.15 on 24 Dec",
+     "u": "https://financefeeds.com/spacex-spcx-stock-155-friday-nvidia-gain-holds-bull-250-bear-147/"
+    },
     {
      "t": "Motley Fool: 17 Dec market recap",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-spacex-rises-as-ceo-elon-musk-denies-ai-chip-report/"
@@ -946,7 +950,7 @@
    ],
    "stage": "listed",
    "ticker": "SPCX",
-   "updated": "2026-12-20",
+   "updated": "2026-12-27",
    "about": "US rocket and satellite company. It launches satellites and astronauts with its reusable Falcon rockets and runs Starlink, a satellite internet service with millions of subscribers."
   },
   {
@@ -3338,9 +3342,271 @@
     }
    ],
    "updated": "2026-12-26"
+  },
+  {
+   "id": "anjali-labtech",
+   "name": "Anjali Labtech",
+   "ticker": "",
+   "exchange": "BSE and NSE",
+   "sector": "Lab-grown diamonds",
+   "country": "India",
+   "region": "other",
+   "stage": "pricing",
+   "window": "now",
+   "date": "2026-12-28",
+   "when": "Offer closed 22 Dec; allotment done 23 Dec; due to list on BSE and NSE on Mon 28 Dec (may change)",
+   "valText": "Not reported in sources read",
+   "raise": "Rs 1,100 crore",
+   "range": "Rs 512–539 per share (issue price Rs 539 per Arthneeti)",
+   "about": "Surat-based company that builds the machines used to grow lab-made diamonds, grows and polishes the stones itself, and sets them into jewellery it sells.",
+   "facts": [
+    "Covers the whole lab-grown diamond chain, from growing equipment to finished jewellery.",
+    "IPO Guru reported the offer 103x subscribed (QIB 227x, retail 25x); Arthneeti gives a lower 76x figure, so the final tally is unconfirmed.",
+    "Risks: lab-grown diamond prices have been falling as supply grows, which can squeeze margins; heavy subscription does not guarantee listing gains."
+   ],
+   "fin": {
+    "rev": "Not reported in sources read",
+    "growth": "Not reported",
+    "net": "Not reported"
+   },
+   "sources": [
+    {
+     "t": "IPO Guru — Anjali Labtech final subscription",
+     "u": "https://www.ipoguru.in/news/anjali-labtech-ipo-final-subscription"
+    },
+    {
+     "t": "Arthneeti — Anjali Labtech listing on 28 Dec",
+     "u": "https://www.arthneeti.com/ipo/anjali-labtech-ipo/listing"
+    }
+   ],
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "alkaidsemi",
+   "name": "Alkaidsemi (Shanghai) Technologies",
+   "ticker": "9875",
+   "exchange": "HKEX",
+   "sector": "Semiconductors",
+   "country": "China",
+   "region": "other",
+   "stage": "pricing",
+   "window": "now",
+   "small": true,
+   "priceDate": "2026-12-24",
+   "date": "2026-12-29",
+   "when": "Books closed; final price and allotment results due 28 Dec; listing 29 Dec on HKEX (may change)",
+   "valB": 0.69,
+   "valText": "About HK$5.4bn at the midpoint (IPOX); roughly $0.69bn",
+   "raise": "About HK$540m (~$69m) at the midpoint; 18.9m new H shares",
+   "range": "HK$25.00–32.00",
+   "about": "Chinese chip designer that does not own factories; it sells power chips (silicon and silicon carbide, used in electric cars and data-centre power supplies) and audio chips made for it by outside foundries.",
+   "facts": [
+    "One of six Chinese companies listing in Hong Kong in the last days of 2026.",
+    "IPOX reports H1 2026 revenue up 59% to RMB 377m with an adjusted net loss of RMB 31m.",
+    "Risks: loss-making; power-chip prices are competitive; as a small listing the shares may trade thinly and swing sharply."
+   ],
+   "fin": {
+    "rev": "RMB 377m (H1 2026)",
+    "growth": "+59% (H1 2026)",
+    "net": "Adjusted loss RMB 31m (H1 2026)"
+   },
+   "sources": [
+    {
+     "t": "Tiger Brokers — Alkaidsemi launches HK IPO at HK$25–32",
+     "u": "https://www.itiger.com/news/1115089539"
+    },
+    {
+     "t": "IPOX — Alkaidsemi IPO calendar",
+     "u": "https://www.ipox.com/ipo-calendar/alkaidsemi"
+    }
+   ],
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "xtx-technology",
+   "name": "XTX Technology",
+   "ticker": "6678",
+   "exchange": "HKEX",
+   "sector": "Semiconductors (memory)",
+   "country": "China",
+   "region": "other",
+   "stage": "pricing",
+   "window": "now",
+   "small": true,
+   "priceDate": "2026-12-28",
+   "date": "2026-12-30",
+   "when": "Offer ran 21–24 Dec; final price due 28 Dec; listing 30 Dec on HKEX (may change)",
+   "valText": "Not reported in sources read",
+   "raise": "Up to about HK$708m (~$90m) at the top of the range; 13.8m H shares plus over-allotment",
+   "range": "HK$34.40–51.40",
+   "about": "Chinese designer of flash memory chips that store the code inside devices, plus simple controller and analog chips, sold mainly to makers of home appliances; outside foundries make the chips.",
+   "facts": [
+    "Swung to profit as memory prices jumped: H1 2026 net profit RMB 198m on RMB 529m revenue, per Longbridge.",
+    "The margin jump came from much higher selling prices while volumes fell by about half, and inventory roughly tripled.",
+    "No cornerstone investors.",
+    "Risks: earnings depend on volatile memory prices; small listing, so thin trading and big swings are possible."
+   ],
+   "fin": {
+    "rev": "RMB 529m (H1 2026); RMB 519m (2025)",
+    "growth": "Not comparable; 2025 revenue +17% on 2024",
+    "net": "Profit RMB 198m (H1 2026); RMB 16m (2025)"
+   },
+   "sheet": {
+    "revenue": [
+     {
+      "p": "2023",
+      "v": "RMB 663m"
+     },
+     {
+      "p": "2024",
+      "v": "RMB 442m"
+     },
+     {
+      "p": "2025",
+      "v": "RMB 519m"
+     },
+     {
+      "p": "H1 2026",
+      "v": "RMB 529m"
+     }
+    ],
+    "underwriters": "GF Financing (HK) and CITIC Securities (HK) as joint sponsors (Longbridge)",
+    "risks": [
+     "Dependence on memory price cycle",
+     "Inventory build-up",
+     "No cornerstone support"
+    ]
+   },
+   "sources": [
+    {
+     "t": "Longbridge — XTX HK$708m offering",
+     "u": "https://longbridge.com/en/news/309349053"
+    },
+    {
+     "t": "IPOX — XTX Technology IPO calendar",
+     "u": "https://www.ipox.com/ipo-calendar/xtx-technology"
+    }
+   ],
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "youibot",
+   "name": "Youibot Robotics",
+   "ticker": "3671",
+   "exchange": "HKEX",
+   "sector": "Industrial robotics",
+   "country": "China",
+   "region": "other",
+   "stage": "pricing",
+   "window": "now",
+   "small": true,
+   "priceDate": "2026-12-24",
+   "date": "2026-12-30",
+   "when": "Priced at HK$16.20; allotment results due 29 Dec; listing 30 Dec on HKEX under Chapter 18C (may change)",
+   "valText": "Not reported in sources read",
+   "raise": "About HK$563m (~$72m); 34.7m H shares",
+   "range": "Priced at HK$16.20",
+   "about": "Hefei company that builds mobile robots with arms, and the software to run them, for factories making chips, batteries and electronics; it also works on humanoid robots.",
+   "facts": [
+    "Revenue grew from RMB 108m in 2023 to RMB 340m in 2025, but losses widened to RMB 384m in 2025.",
+    "A cornerstone investor took about 19.6% of the offering; CICC is sole sponsor.",
+    "Risks: heavy ongoing losses; small listing, so thin trading and big swings are possible."
+   ],
+   "fin": {
+    "rev": "RMB 340m (2025); RMB 168m (H1 2026)",
+    "growth": "+33% (2025); +32% (H1 2026)",
+    "net": "Loss RMB 384m (2025)"
+   },
+   "sheet": {
+    "revenue": [
+     {
+      "p": "2023",
+      "v": "RMB 108m"
+     },
+     {
+      "p": "2024",
+      "v": "RMB 255m"
+     },
+     {
+      "p": "2025",
+      "v": "RMB 340m"
+     }
+    ],
+    "underwriters": "CICC (sole sponsor)",
+    "offer": "34,733,600 H shares at HK$16.20; 5% public, 95% international",
+    "risks": [
+     "Widening losses",
+     "Competition in industrial robotics"
+    ]
+   },
+   "sources": [
+    {
+     "t": "Longbridge — Youibot HK$560m listing",
+     "u": "https://longbridge.com/en/news/309348971"
+    },
+    {
+     "t": "IPOX — Youibot Robotics IPO calendar",
+     "u": "https://www.ipox.com/ipo-calendar/youibot-robotics"
+    }
+   ],
+   "updated": "2026-12-27"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-27-kalshi-2027-2028",
+   "date": "2026-12-27",
+   "title": "Kalshi listing seen late 2027 at earliest",
+   "summary": "Fast Company reports the prediction market has not filed and its leaders have floated a listing in late 2027 or 2028 amid state lawsuits.",
+   "ipo": "",
+   "source": "Fast Company",
+   "url": "https://www.fastcompany.com/91663110/openai-kalshi-stripe-stock-listings-could-top-2027-ipo-news"
+  },
+  {
+   "id": "2026-12-27-spacex-xmas-close",
+   "date": "2026-12-27",
+   "title": "SpaceX ends holiday week at $155.15",
+   "summary": "SPCX closed the shortened 24 Dec session up 0.15%, about 15% above its $135 IPO price.",
+   "ipo": "spacex",
+   "source": "FinanceFeeds",
+   "url": "https://financefeeds.com/spacex-spcx-stock-155-friday-nvidia-gain-holds-bull-250-bear-147/"
+  },
+  {
+   "id": "2026-12-27-xtx-30-dec",
+   "date": "2026-12-27",
+   "title": "Memory chipmaker XTX lists 30 Dec",
+   "summary": "XTX Technology seeks up to about HK$708m with no cornerstone investors after a memory-price-driven profit swing.",
+   "ipo": "xtx-technology",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/309349053"
+  },
+  {
+   "id": "2026-12-27-alkaidsemi-29-dec",
+   "date": "2026-12-27",
+   "title": "Alkaidsemi set for 29 Dec Hong Kong debut",
+   "summary": "The power-chip designer offered 18.9m shares at HK$25–32, with the final price due 28 Dec.",
+   "ipo": "alkaidsemi",
+   "source": "Tiger Brokers",
+   "url": "https://www.itiger.com/news/1115089539"
+  },
+  {
+   "id": "2026-12-27-youibot-priced",
+   "date": "2026-12-27",
+   "title": "Youibot prices Hong Kong IPO at HK$16.20",
+   "summary": "The industrial robot maker is raising about HK$563m and plans to start trading on 30 Dec.",
+   "ipo": "youibot",
+   "source": "IPOX",
+   "url": "https://www.ipox.com/ipo-calendar/youibot-robotics"
+  },
+  {
+   "id": "2026-12-27-anjali-lists-monday",
+   "date": "2026-12-27",
+   "title": "Anjali Labtech lists Monday",
+   "summary": "The Rs 1,100 crore lab-grown diamond offer, reported as about 103 times subscribed, is due to debut on BSE and NSE on 28 Dec.",
+   "ipo": "anjali-labtech",
+   "source": "IPO Guru",
+   "url": "https://www.ipoguru.in/news/anjali-labtech-ipo-final-subscription"
+  },
   {
    "id": "2026-12-26-sagar-final-tally",
    "date": "2026-12-26",
@@ -5554,24 +5820,6 @@
    "summary": "The amended prospectus says the company will need more capital and still gives no price range.",
    "title": "Nscale's debt reaches $5.5bn ahead of its IPO",
    "url": "https://thenextweb.com/news/nscale-ipo-filing-debt-nvidia-anthropic"
-  },
-  {
-   "id": "2026-11-11-nscale-doubts",
-   "date": "2026-11-11",
-   "ipo": "nscale",
-   "source": "City AM",
-   "summary": "An analyst quoted by City AM said a postponement looks more plausible unless Anthropic's early trading lifts confidence, after Microsoft scaled back at two Nscale sites.",
-   "title": "Nscale's listing seen as leaning on Anthropic's debut",
-   "url": "https://www.cityam.com/?p=2476700"
-  },
-  {
-   "id": "2026-11-11-csg-plunge",
-   "date": "2026-11-11",
-   "ipo": "csg",
-   "source": "Expats.cz",
-   "summary": "The Amsterdam-listed defence group hit its lowest price since listing at €25 in January.",
-   "title": "CSG drops about 20% after cutting its margin outlook",
-   "url": "https://www.expats.cz/czech-news/article/csg-shares-plunge-more-than-20-percent-as-czech-arms-giant-cuts-margin-outlook"
   }
  ]
 }
