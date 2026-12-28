@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-27",
-  "brief": "Asia carries the year-end calendar: Anjali Labtech (about 103x subscribed) lists in India on 28 Dec, Sagar Defence, Supreet Chemicals and Krishna Buildspace on 30 Dec, and Chinese tech firms Alkaidsemi (29 Dec), XTX and Youibot (30 Dec) debut in Hong Kong. Oswal Cables, Transline Technologies and Shriram Food open bids 28–30 Dec for 4 Jan listings; no US IPOs are scheduled. All dates can change."
+  "updated": "2026-12-28",
+  "brief": "Anjali Labtech opened about 50% above its ₹539 issue price in India today, and Oswal Cables, Transline and Shriram Food take bids until 30 Dec. Hong Kong ends the year with six listings on 29–30 Dec, including Alkaidsemi and XTX, while Sagar Defence, Supreet Chemicals and Krishna Buildspace are due in India on 30 Dec. Anthropic's next lock-up release (up to 303m shares) falls on 5 Jan; all dates can change."
  },
  "ipos": [
   {
@@ -1012,8 +1012,8 @@
   },
   {
    "id": "cerebras",
-   "asOf": "Close 18 Dec 2026 (MarketScreener)",
-   "chg": -23.0,
+   "asOf": "Close 22 Dec 2026 (FourWeekMBA)",
+   "chg": -30.9,
    "country": "US",
    "cur": "$",
    "date": "2026-05-14",
@@ -1031,13 +1031,17 @@
    },
    "ipoNum": 185,
    "ipoPrice": "$185.00",
-   "last": "$142.52",
-   "lastNum": 142.52,
+   "last": "$127.89",
+   "lastNum": 127.89,
    "name": "Cerebras Systems",
    "raise": "$5.55bn",
    "region": "us",
    "sector": "AI chips",
    "sources": [
+    {
+     "t": "FourWeekMBA — CBRS falls 9.5% to $127.89 on 22 Dec",
+     "u": "https://fourweekmba.com/ai-cerebras-stock-cbrs-falls-9-5-percent-3-buyers-79-of-sales/"
+    },
     {
      "t": "Tickeron: Cerebras move",
      "u": "https://tickeron.com/blogs/why-is-cerebras-systems-cbrs-stock-up-7-36-today-66913/"
@@ -1081,7 +1085,7 @@
    ],
    "stage": "listed",
    "ticker": "CBRS",
-   "updated": "2026-12-19",
+   "updated": "2026-12-28",
    "about": "US chipmaker that builds very large, wafer-sized processors designed to train and run AI models, and sells AI computing as a cloud service."
   },
   {
@@ -3346,30 +3350,38 @@
   {
    "id": "anjali-labtech",
    "name": "Anjali Labtech",
-   "ticker": "",
+   "ticker": "ANJALILAB",
    "exchange": "BSE and NSE",
    "sector": "Lab-grown diamonds",
    "country": "India",
    "region": "other",
-   "stage": "pricing",
-   "window": "now",
+   "stage": "listed",
    "date": "2026-12-28",
-   "when": "Offer closed 22 Dec; allotment done 23 Dec; due to list on BSE and NSE on Mon 28 Dec (may change)",
+   "when": "Listed on BSE and NSE on 28 Dec 2026",
    "valText": "Not reported in sources read",
    "raise": "Rs 1,100 crore",
-   "range": "Rs 512–539 per share (issue price Rs 539 per Arthneeti)",
+   "range": "Priced at ₹539 (range was ₹512–539)",
    "about": "Surat-based company that builds the machines used to grow lab-made diamonds, grows and polishes the stones itself, and sets them into jewellery it sells.",
    "facts": [
-    "Covers the whole lab-grown diamond chain, from growing equipment to finished jewellery.",
-    "IPO Guru reported the offer 103x subscribed (QIB 227x, retail 25x); Arthneeti gives a lower 76x figure, so the final tally is unconfirmed.",
-    "Risks: lab-grown diamond prices have been falling as supply grows, which can squeeze margins; heavy subscription does not guarantee listing gains."
+    "Covers the whole lab-grown diamond chain, from growing equipment to finished jewellery, plus diamond wafers for chips and optics.",
+    "Shares opened at ₹807.40 on NSE (₹805.40 on BSE), about 50% above the ₹539 issue price, after the offer drew about 109x subscription per Angel One.",
+    "Most of the fresh money is earmarked for capital spending on new capacity.",
+    "Risks: lab-grown diamond prices have been falling as supply grows, which can squeeze margins; shares that jump on debut can swing sharply afterwards."
    ],
    "fin": {
-    "rev": "Not reported in sources read",
-    "growth": "Not reported",
-    "net": "Not reported"
+    "rev": "Total income ₹624.39 crore (FY2026)",
+    "growth": "Not reported in sources read",
+    "net": "Profit ₹200.92 crore (FY2026)"
    },
    "sources": [
+    {
+     "t": "Angel One — lists at ₹807.40, 49.8% premium on NSE",
+     "u": "https://www.angelone.in/news/ipos/anjali-labtech-share-price-stock-lists-at-807-40-with-a-49-80-premium-on-nse"
+    },
+    {
+     "t": "Business Today — solid debut at 50% premium",
+     "u": "https://www.businesstoday.in/markets/trending-stocks/story/anjali-labtech-shares-make-a-solid-stock-market-debut-list-at-50-premium-575841-2026-12-28"
+    },
     {
      "t": "IPO Guru — Anjali Labtech final subscription",
      "u": "https://www.ipoguru.in/news/anjali-labtech-ipo-final-subscription"
@@ -3379,7 +3391,14 @@
      "u": "https://www.arthneeti.com/ipo/anjali-labtech-ipo/listing"
     }
    ],
-   "updated": "2026-12-27"
+   "updated": "2026-12-28",
+   "cur": "₹",
+   "ipoNum": 539,
+   "ipoPrice": "₹539",
+   "lastNum": 807.4,
+   "last": "₹807.40",
+   "chg": 49.8,
+   "asOf": "NSE listing price 28 Dec 2026, not a close (Angel One)"
   },
   {
    "id": "alkaidsemi",
@@ -3550,9 +3569,74 @@
     }
    ],
    "updated": "2026-12-27"
+  },
+  {
+   "id": "authentic-brands",
+   "name": "Authentic Brands Group",
+   "ticker": "",
+   "exchange": "New York (exchange not set)",
+   "sector": "Brand licensing",
+   "country": "US",
+   "region": "us",
+   "stage": "prep",
+   "window": "2027",
+   "when": "Reportedly lining up banks for a New York listing, likely in the first half of 2027; nothing filed publicly",
+   "valB": 30,
+   "valText": "Reported $25–30bn, possibly more (Reuters, citing Sky News)",
+   "raise": "Not reported",
+   "range": "Not set",
+   "about": "Owns more than 50 consumer brands, such as Reebok, Champion and Guess, and licenses them to manufacturers and retailers that make and sell the products, earning royalties rather than running stores itself.",
+   "facts": [
+    "Goldman Sachs and JPMorgan were reported as frontrunners to lead the listing.",
+    "The company filed for a US IPO in 2021 and withdrew in early 2022.",
+    "Risks: income depends on partners selling enough branded goods, and the group carries debt from years of acquisitions."
+   ],
+   "fin": {
+    "rev": "About $2.2bn a year (CEO, per Puck)",
+    "growth": "Not reported",
+    "net": "EBITDA about $1.8bn a year (CEO, per Puck)"
+   },
+   "sources": [
+    {
+     "t": "IPOX — Authentic Brands lines up banks for New York IPO (Reuters/Sky News, 6 Dec)",
+     "u": "https://www.ipox.com/news/ipo-news-authentic-brands-lines-up-banks-for-new-york-ipo"
+    },
+    {
+     "t": "Puck — ABG's $30 billion IPO",
+     "u": "https://puck.news/fashion/2026/12/abgs-30-billion-ipo-and-frasers-next-target"
+    }
+   ],
+   "updated": "2026-12-28"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-28-hk-six-listings",
+   "date": "2026-12-28",
+   "title": "Six Hong Kong IPOs close out the year",
+   "summary": "Kunlun, Alkaidsemi, XTX, PRM, CVA and Youibot are set to raise about US$268m combined, leaving December with 13 listings versus 25 a year earlier.",
+   "ipo": "alkaidsemi",
+   "source": "SCMP",
+   "url": "https://scmp.com/business/banking-finance/article/3378828/hong-kong-ipo-market-set-quiet-year-end-finish-still-ranks-no-2-globally-2026"
+  },
+  {
+   "id": "2026-12-28-india-bids-open",
+   "date": "2026-12-28",
+   "title": "Oswal Cables, Transline, Shriram Food open bids",
+   "summary": "Three Indian mainboard IPOs worth about ₹1,015 crore take bids 28–30 Dec, with listings pencilled in for 4 Jan.",
+   "ipo": "oswal-cables",
+   "source": "NiftyTrader",
+   "url": "https://www.niftytrader.in/markets/upcoming-ipos-next-week-dec-28-2026/"
+  },
+  {
+   "id": "2026-12-28-anjali-debut",
+   "date": "2026-12-28",
+   "title": "Anjali Labtech opens about 50% above offer",
+   "summary": "The lab-grown diamond maker listed at ₹807.40 on NSE versus its ₹539 issue price after heavy demand for its ₹1,100 crore IPO.",
+   "ipo": "anjali-labtech",
+   "source": "Angel One",
+   "url": "https://www.angelone.in/news/ipos/anjali-labtech-share-price-stock-lists-at-807-40-with-a-49-80-premium-on-nse"
+  },
   {
    "id": "2026-12-27-kalshi-2027-2028",
    "date": "2026-12-27",
@@ -3741,6 +3825,15 @@
    "ipo": "svatantra-microfin",
    "source": "Arthneeti",
    "url": "https://www.arthneeti.com/ipo/svatantra-microfin-ipo/listing"
+  },
+  {
+   "id": "2026-12-22-cerebras-slides",
+   "date": "2026-12-22",
+   "title": "Cerebras drops 9.5% amid AI chip selloff",
+   "summary": "Cerebras closed at $127.89 on 22 Dec, about 31% below its $185 IPO price, as AI stocks fell on chip-export votes in Congress.",
+   "ipo": "cerebras",
+   "source": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-cerebras-stock-cbrs-falls-9-5-percent-3-buyers-79-of-sales/"
   },
   {
    "id": "2026-12-22-oswal-cables-terms",
@@ -4211,6 +4304,15 @@
    "url": "https://www.companieshistory.com/lis-technologies-prices-18-6m-ipo-at-6-a-share-set-for-nasdaq-debut-as-lis/"
   },
   {
+   "id": "2026-12-15-euronext-2026-tally",
+   "date": "2026-12-15",
+   "title": "Euronext counts 58 new listings in 2026",
+   "summary": "Euronext says equity offerings raised €43.8bn this year, its best since 2021, with new listings bringing in €6.5bn.",
+   "ipo": "",
+   "source": "FinanceX Magazine",
+   "url": "https://www.financexmagazine.com/post/euronext-raised-43-8bn-in-2026-as-european-listings-rebound"
+  },
+  {
    "id": "2026-12-15-ant-lockup-today",
    "date": "2026-12-15",
    "title": "Anthropic's 303m-share lock-up release arrives",
@@ -4425,6 +4527,15 @@
    "ipo": "rayson",
    "source": "Bamboo Works",
    "url": "https://thebambooworks.com/rayson-launches-hong-kong-ipo-into-memory-maelstrom/"
+  },
+  {
+   "id": "2026-12-10-germany-ipo-review",
+   "date": "2026-12-10",
+   "title": "Germany had five IPOs in 2026, lowest volume in 17 years",
+   "summary": "Kirchhoff Consult counts €0.82bn raised in Frankfurt, led by Vincorion, and expects up to ten IPOs in 2027 including BASF's farm unit and SGB-Smit.",
+   "ipo": "basf-agri",
+   "source": "Kirchhoff Consult via MENAFN",
+   "url": "https://menafn.com/1112093941/The-2026-IPO-Review-Number-Of-Ipos-Rises-To-Five-But-Total-Issue-Volume-Hits-A-17-Year-Low"
   },
   {
    "id": "2026-12-10-phonepe-addendum",
@@ -4704,6 +4815,15 @@
    "ipo": "whi",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack"
+  },
+  {
+   "id": "2026-12-06-authentic-brands-banks",
+   "date": "2026-12-06",
+   "title": "Authentic Brands lines up banks for New York IPO",
+   "summary": "The owner of Reebok and Guess is reported to be eyeing a 2027 listing at $25–30bn or more, with Goldman Sachs and JPMorgan in front.",
+   "ipo": "authentic-brands",
+   "source": "Reuters via IPOX",
+   "url": "https://www.ipox.com/news/ipo-news-authentic-brands-lines-up-banks-for-new-york-ipo"
   },
   {
    "id": "2026-12-06-minimax-weekly-gain",
