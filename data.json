@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-28",
-  "brief": "Anjali Labtech opened about 50% above its ₹539 issue price in India today, and Oswal Cables, Transline and Shriram Food take bids until 30 Dec. Hong Kong ends the year with six listings on 29–30 Dec, including Alkaidsemi and XTX, while Sagar Defence, Supreet Chemicals and Krishna Buildspace are due in India on 30 Dec. Anthropic's next lock-up release (up to 303m shares) falls on 5 Jan; all dates can change."
+  "updated": "2026-12-29",
+  "brief": "Alkaidsemi roughly doubled on its Hong Kong debut from a HK$26.40 offer price, while PRM Technology pulled its deal at the last minute. XTX, Youibot and Sagar Defence are due to start trading on 30 Dec, and Anthropic's next lock-up release falls on 5 Jan; the US calendar is empty this week. All dates can change."
  },
  "ipos": [
   {
@@ -2708,7 +2708,7 @@
    "region": "other",
    "stage": "pricing",
    "window": "now",
-   "when": "Offer closed 24 Dec about 1.84x subscribed overall per Arthneeti's final figures (retail 2.98x, NII 1.82x, QIB 1.47x); allotment 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
+   "when": "Offer closed 24 Dec about 1.8x subscribed; allotment finalised 28 Dec (tentative per Alphave); listing on NSE expected 30 Dec, trading from 10:00 IST (may change)",
    "valText": "Rs 20,609–21,653 crore across the price range (ETV Bharat)",
    "raise": "About Rs 3,409 crore: Rs 1,199.8 crore new shares plus Rs 2,209.5 crore sold by existing holders",
    "range": "Rs 93–98 per share",
@@ -2725,6 +2725,10 @@
     "net": "Rs 87.9 crore (FY26); Rs 101.6 crore (6 months to Sep 2026)"
    },
    "sources": [
+    {
+     "t": "Alphave — Sagar Defence listing date",
+     "u": "https://www.alphave.in/ipo/sagar-defence-engineering/listing"
+    },
     {
      "t": "IPO Guru — Sagar Defence subscription (24 Dec 2026, midday)",
      "u": "https://www.ipoguru.in/ipo-subscription/sagar-defence-engineering-ipo"
@@ -2766,7 +2770,7 @@
      "u": "https://www.arthneeti.com/ipo/sagar-defence-engineering-ipo"
     }
    ],
-   "updated": "2026-12-26",
+   "updated": "2026-12-29",
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
    "valB": 2.4
@@ -3364,7 +3368,7 @@
    "about": "Surat-based company that builds the machines used to grow lab-made diamonds, grows and polishes the stones itself, and sets them into jewellery it sells.",
    "facts": [
     "Covers the whole lab-grown diamond chain, from growing equipment to finished jewellery, plus diamond wafers for chips and optics.",
-    "Shares opened at ₹807.40 on NSE (₹805.40 on BSE), about 50% above the ₹539 issue price, after the offer drew about 109x subscription per Angel One.",
+    "Shares opened at ₹807.40 on NSE (₹805.40 on BSE) and closed the first day at ₹837.35 on NSE (₹835.45 on BSE), about 55% above the ₹539 issue price.",
     "Most of the fresh money is earmarked for capital spending on new capacity.",
     "Risks: lab-grown diamond prices have been falling as supply grows, which can squeeze margins; shares that jump on debut can swing sharply afterwards."
    ],
@@ -3374,6 +3378,10 @@
     "net": "Profit ₹200.92 crore (FY2026)"
    },
    "sources": [
+    {
+     "t": "TheReader.AI (Business Line) — Anjali LabTech closes day one up about 55%",
+     "u": "https://thereader.ai/news/market/anjali-labtech-gives-55-return-on-day-1-of-listing-itself-6b325f08af103da875ee8c6b"
+    },
     {
      "t": "Angel One — lists at ₹807.40, 49.8% premium on NSE",
      "u": "https://www.angelone.in/news/ipos/anjali-labtech-share-price-stock-lists-at-807-40-with-a-49-80-premium-on-nse"
@@ -3391,14 +3399,15 @@
      "u": "https://www.arthneeti.com/ipo/anjali-labtech-ipo/listing"
     }
    ],
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "cur": "₹",
    "ipoNum": 539,
    "ipoPrice": "₹539",
-   "lastNum": 807.4,
-   "last": "₹807.40",
-   "chg": 49.8,
-   "asOf": "NSE listing price 28 Dec 2026, not a close (Angel One)"
+   "lastNum": 837.35,
+   "last": "₹837.35",
+   "chg": 55.4,
+   "asOf": "NSE close 28 Dec 2026 (TheReader.AI summary of Business Line)",
+   "day1Num": 837.35
   },
   {
    "id": "alkaidsemi",
@@ -3408,21 +3417,21 @@
    "sector": "Semiconductors",
    "country": "China",
    "region": "other",
-   "stage": "pricing",
-   "window": "now",
+   "stage": "listed",
    "small": true,
    "priceDate": "2026-12-24",
    "date": "2026-12-29",
-   "when": "Books closed; final price and allotment results due 28 Dec; listing 29 Dec on HKEX (may change)",
+   "when": "Listed on HKEX on 29 Dec 2026",
    "valB": 0.69,
-   "valText": "About HK$5.4bn at the midpoint (IPOX); roughly $0.69bn",
-   "raise": "About HK$540m (~$69m) at the midpoint; 18.9m new H shares",
-   "range": "HK$25.00–32.00",
+   "valText": "About HK$5.4bn at the range midpoint before pricing (IPOX); not updated for the final price",
+   "raise": "About HK$458m net (~$58.7m); 18.94m new H shares at HK$26.40",
+   "range": "Priced at HK$26.40 (range was HK$25.00–32.00)",
    "about": "Chinese chip designer that does not own factories; it sells power chips (silicon and silicon carbide, used in electric cars and data-centre power supplies) and audio chips made for it by outside foundries.",
    "facts": [
-    "One of six Chinese companies listing in Hong Kong in the last days of 2026.",
+    "Priced near the bottom of its HK$25–32 range, then roughly doubled in early trading on its first day.",
+    "The Hong Kong retail tranche was more than 3,300 times oversubscribed, while the international tranche was about 2.55 times covered (Bamboo Works).",
     "IPOX reports H1 2026 revenue up 59% to RMB 377m with an adjusted net loss of RMB 31m.",
-    "Risks: loss-making; power-chip prices are competitive; as a small listing the shares may trade thinly and swing sharply."
+    "Risks: loss-making; power-chip prices are competitive; as a small listing with a tiny retail float, the shares may trade thinly and swing sharply."
    ],
    "fin": {
     "rev": "RMB 377m (H1 2026)",
@@ -3430,6 +3439,10 @@
     "net": "Adjusted loss RMB 31m (H1 2026)"
    },
    "sources": [
+    {
+     "t": "Bamboo Works — Alkaidsemi doubles in Hong Kong debut",
+     "u": "https://thebambooworks.com/alkaidsemi-doubles-in-hong-kong-trading-debut/"
+    },
     {
      "t": "Tiger Brokers — Alkaidsemi launches HK IPO at HK$25–32",
      "u": "https://www.itiger.com/news/1115089539"
@@ -3439,7 +3452,14 @@
      "u": "https://www.ipox.com/ipo-calendar/alkaidsemi"
     }
    ],
-   "updated": "2026-12-27"
+   "updated": "2026-12-29",
+   "cur": "HK$",
+   "ipoNum": 26.4,
+   "ipoPrice": "HK$26.40",
+   "lastNum": 52.4,
+   "last": "HK$52.40",
+   "chg": 98.5,
+   "asOf": "Morning session 29 Dec 2026, not a close (Bamboo Works)"
   },
   {
    "id": "xtx-technology",
@@ -3454,7 +3474,7 @@
    "small": true,
    "priceDate": "2026-12-28",
    "date": "2026-12-30",
-   "when": "Offer ran 21–24 Dec; final price due 28 Dec; listing 30 Dec on HKEX (may change)",
+   "when": "Offer up to HK$51.40; first trading expected 30 Dec on HKEX (may change)",
    "valText": "Not reported in sources read",
    "raise": "Up to about HK$708m (~$90m) at the top of the range; 13.8m H shares plus over-allotment",
    "range": "HK$34.40–51.40",
@@ -3498,6 +3518,10 @@
    },
    "sources": [
     {
+     "t": "HeyGoTrade — Hong Kong year-end IPO rush (28 Dec 2026)",
+     "u": "https://www.heygotrade.com/en/news/hong-kong-ipo-rush-chip-firms/"
+    },
+    {
      "t": "Longbridge — XTX HK$708m offering",
      "u": "https://longbridge.com/en/news/309349053"
     },
@@ -3506,7 +3530,7 @@
      "u": "https://www.ipox.com/ipo-calendar/xtx-technology"
     }
    ],
-   "updated": "2026-12-27"
+   "updated": "2026-12-29"
   },
   {
    "id": "youibot",
@@ -3607,9 +3631,100 @@
     }
    ],
    "updated": "2026-12-28"
+  },
+  {
+   "id": "forest-one-network",
+   "name": "Forest One Network",
+   "ticker": "FORP",
+   "exchange": "US (exchange not stated)",
+   "sector": "Fintech / payments",
+   "country": "Malaysia",
+   "region": "us",
+   "stage": "filed",
+   "window": "2027",
+   "when": "Filed with the SEC on 23 Dec 2026; no date set",
+   "valText": "Not reported in sources read",
+   "raise": "About $30m (Renaissance Capital)",
+   "range": "Not set",
+   "about": "Malaysian company running a mobile payment app with a loyalty-rewards programme; it earns money from transaction fees and from merchants who use its rewards platform.",
+   "facts": [
+    "Filed for a US IPO of about $30m, with Kingswood as underwriter (Renaissance Capital).",
+    "Risks: very small offering; early-stage payments businesses face heavy competition; such micro-cap listings often trade thinly and swing sharply."
+   ],
+   "sources": [
+    {
+     "t": "Renaissance Capital — US IPO calendar and pipeline",
+     "u": "https://www.renaissancecapital.com/IPO-Center/Calendar"
+    }
+   ],
+   "small": true,
+   "updated": "2026-12-29"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-29-alkaidsemi-doubles",
+   "date": "2026-12-29",
+   "title": "Alkaidsemi roughly doubles in Hong Kong debut",
+   "summary": "Priced at HK$26.40, near the bottom of its range, the chip designer stood at HK$52.40 at the midday break after a 3,300x oversubscribed retail tranche.",
+   "ipo": "alkaidsemi",
+   "source": "Bamboo Works",
+   "url": "https://thebambooworks.com/alkaidsemi-doubles-in-hong-kong-trading-debut/"
+  },
+  {
+   "id": "2026-12-29-prm-postpones",
+   "date": "2026-12-29",
+   "title": "PRM Technology pulls Hong Kong IPO at the last minute",
+   "summary": "The factory-testing equipment maker postponed its listing of up to HK$420m on 28 Dec, citing market conditions, and will refund subscriptions.",
+   "ipo": "",
+   "source": "Bamboo Works",
+   "url": "https://thebambooworks.com/prm-technology-suspends-hong-kong-ipo-at-11th-hour/"
+  },
+  {
+   "id": "2026-12-29-anjali-day-one-close",
+   "date": "2026-12-29",
+   "title": "Anjali LabTech ends day one about 55% up",
+   "summary": "The lab-grown diamond firm closed at ₹837.35 on NSE after touching ₹853.80, against a ₹539 issue price.",
+   "ipo": "anjali-labtech",
+   "source": "TheReader.AI (Business Line)",
+   "url": "https://thereader.ai/news/market/anjali-labtech-gives-55-return-on-day-1-of-listing-itself-6b325f08af103da875ee8c6b"
+  },
+  {
+   "id": "2026-12-29-us-quiet-week",
+   "date": "2026-12-29",
+   "title": "No US IPOs set to price in the holiday week",
+   "summary": "IPOScoop counts 144 US IPOs priced in 2026, with markets shut on 1 Jan.",
+   "ipo": "",
+   "source": "IPOScoop",
+   "url": "https://www.iposcoop.com/"
+  },
+  {
+   "id": "2026-12-29-us-small-filings",
+   "date": "2026-12-29",
+   "title": "Two small US IPO filings before year-end",
+   "summary": "Malaysian payments app Forest One Network (about $30m) and warehouse provider ReadySpaces (about $100m) filed on 23 Dec.",
+   "ipo": "forest-one-network",
+   "source": "Renaissance Capital",
+   "url": "https://www.renaissancecapital.com/IPO-Center/Calendar"
+  },
+  {
+   "id": "2026-12-29-sagar-lists-wednesday",
+   "date": "2026-12-29",
+   "title": "Sagar Defence due to list on 30 Dec",
+   "summary": "The defence drone maker's shares are expected to start trading on NSE on Wednesday after its Rs 93–98 offer.",
+   "ipo": "sagar-defence",
+   "source": "Alphave",
+   "url": "https://www.alphave.in/ipo/sagar-defence-engineering/listing"
+  },
+  {
+   "id": "2026-12-29-hk-30-dec-trio",
+   "date": "2026-12-29",
+   "title": "XTX, Youibot and CVA set for 30 Dec Hong Kong debuts",
+   "summary": "XTX offers up to HK$51.40 a share, Youibot priced at HK$16.20 and CVA at HK$38.88.",
+   "ipo": "xtx-technology",
+   "source": "HeyGoTrade",
+   "url": "https://www.heygotrade.com/en/news/hong-kong-ipo-rush-chip-firms/"
+  },
   {
    "id": "2026-12-28-hk-six-listings",
    "date": "2026-12-28",
@@ -5922,24 +6037,6 @@
    "summary": "CNBC's overview of the date, range and structure of the offering.",
    "title": "Anthropic IPO guide: price Wednesday, trade Thursday",
    "url": "https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html"
-  },
-  {
-   "id": "2026-11-13-us-recap",
-   "date": "2026-11-13",
-   "ipo": "",
-   "source": "Renaissance Capital",
-   "summary": "Windward Bio rose about 68% on its first day and vVardis fell about 8% after pricing below its range, while biotech Rezera postponed its deal.",
-   "title": "Two Swiss health IPOs split on debut; Rezera postpones",
-   "url": "https://www.renaissancecapital.com/IPO-Center/News/122727/us-ipo-weekly-recap-two-sizable-ipos-price-a-multibillion-dollar-deal"
-  },
-  {
-   "id": "2026-11-13-nscale-debt",
-   "date": "2026-11-13",
-   "ipo": "nscale",
-   "source": "TNW",
-   "summary": "The amended prospectus says the company will need more capital and still gives no price range.",
-   "title": "Nscale's debt reaches $5.5bn ahead of its IPO",
-   "url": "https://thenextweb.com/news/nscale-ipo-filing-debt-nvidia-anthropic"
   }
  ]
 }
