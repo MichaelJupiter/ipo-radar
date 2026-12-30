@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-29",
-  "brief": "Alkaidsemi roughly doubled on its Hong Kong debut from a HK$26.40 offer price, while PRM Technology pulled its deal at the last minute. XTX, Youibot and Sagar Defence are due to start trading on 30 Dec, and Anthropic's next lock-up release falls on 5 Jan; the US calendar is empty this week. All dates can change."
+  "updated": "2026-12-30",
+  "brief": "XTX Technology jumped as much as about 90% and CVA Innovation more than doubled in early trading on their Hong Kong debuts, while Youibot postponed its listing citing market conditions. Sagar Defence, Supreet Chemicals and Krishna Buildspace list in India today, and Anthropic's next lock-up release of up to 303m shares falls on 5 Jan. Dates can change."
  },
  "ipos": [
   {
@@ -2708,7 +2708,7 @@
    "region": "other",
    "stage": "pricing",
    "window": "now",
-   "when": "Offer closed 24 Dec about 1.8x subscribed; allotment finalised 28 Dec (tentative per Alphave); listing on NSE expected 30 Dec, trading from 10:00 IST (may change)",
+   "when": "Issue price ₹98; due to list on NSE and BSE on 30 Dec 2026 (listing price not yet confirmed)",
    "valText": "Rs 20,609–21,653 crore across the price range (ETV Bharat)",
    "raise": "About Rs 3,409 crore: Rs 1,199.8 crore new shares plus Rs 2,209.5 crore sold by existing holders",
    "range": "Rs 93–98 per share",
@@ -2770,7 +2770,7 @@
      "u": "https://www.arthneeti.com/ipo/sagar-defence-engineering-ipo"
     }
    ],
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
    "valB": 2.4
@@ -3089,7 +3089,7 @@
    "small": true,
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
-   "when": "Offer closed 24 Dec (4.54x overall by about 11am on the last day per Choice: NII 10.09x, retail 3.64x, QIB 1.92x); allotment expected 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
+   "when": "Subscribed about 45x; due to list on NSE and BSE on 30 Dec 2026 (listing price not yet confirmed)",
    "valB": 0.15,
    "valText": "Over Rs 1,400 crore at the top of the range (ETV Bharat); roughly $0.15bn",
    "raise": "Rs 400 crore, all new shares (about 2.82 crore shares)",
@@ -3117,9 +3117,13 @@
     {
      "t": "Angel One — upcoming IPOs 21–25 Dec 2026",
      "u": "https://www.angelone.in/news/ipos/upcoming-ipos-this-week-december-21-december-25-2026-in-india-krishna-buildspace-sagar-defence-engineering-and-others"
+    },
+    {
+     "t": "IPOTrack — India IPO week of 28 Dec 2026",
+     "u": "https://ipotrack.in/blog/ipo-weekly-rundown-28-dec-2026"
     }
    ],
-   "updated": "2026-12-25"
+   "updated": "2026-12-30"
   },
   {
    "id": "krishna-buildspace",
@@ -3134,7 +3138,7 @@
    "small": true,
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
-   "when": "Offer closed 24 Dec 6.52x subscribed (NII 10.03x, retail 7.65x, QIB 1.90x, per PTI); allotment expected 28 Dec; tentative listing 30 Dec on BSE and NSE (may change)",
+   "when": "Subscribed about 6.5x; due to list on NSE and BSE on 30 Dec 2026 (listing price not yet confirmed)",
    "valText": "Not reported in sources read",
    "raise": "About Rs 134.6 crore: Rs 122.4 crore new shares plus Rs 12.2 crore sold by existing holders",
    "range": "Rs 129–136 per share",
@@ -3160,9 +3164,13 @@
     {
      "t": "The Week (PTI) — Krishna Buildspace subscribed 6.52 times (24 Dec 2026)",
      "u": "https://www.theweek.in/wire-updates/business/2026/12/24/krishna-buildspace-ipo-subscribed-6-52-times-on-final-day.html"
+    },
+    {
+     "t": "IPOTrack — India IPO week of 28 Dec 2026",
+     "u": "https://ipotrack.in/blog/ipo-weekly-rundown-28-dec-2026"
     }
    ],
-   "updated": "2026-12-26"
+   "updated": "2026-12-30"
   },
   {
    "id": "quest-global",
@@ -3469,20 +3477,19 @@
    "sector": "Semiconductors (memory)",
    "country": "China",
    "region": "other",
-   "stage": "pricing",
-   "window": "now",
+   "stage": "listed",
    "small": true,
    "priceDate": "2026-12-28",
    "date": "2026-12-30",
-   "when": "Offer up to HK$51.40; first trading expected 30 Dec on HKEX (may change)",
+   "when": "Listed on HKEX on 30 Dec 2026",
    "valText": "Not reported in sources read",
-   "raise": "Up to about HK$708m (~$90m) at the top of the range; 13.8m H shares plus over-allotment",
-   "range": "HK$34.40–51.40",
+   "raise": "HK$522m (~$67m); 13.78m H shares at HK$37.88",
+   "range": "Priced at HK$37.88 (range was HK$34.40–51.40)",
    "about": "Chinese designer of flash memory chips that store the code inside devices, plus simple controller and analog chips, sold mainly to makers of home appliances; outside foundries make the chips.",
    "facts": [
-    "Swung to profit as memory prices jumped: H1 2026 net profit RMB 198m on RMB 529m revenue, per Longbridge.",
-    "The margin jump came from much higher selling prices while volumes fell by about half, and inventory roughly tripled.",
-    "No cornerstone investors.",
+    "Priced near the bottom of its HK$34.40–51.40 range, then jumped about 60–90% in early trading on its first day.",
+    "The Hong Kong retail tranche was about 403 times oversubscribed; the international tranche was about 1.38 times covered.",
+    "Swung to profit as memory prices jumped: H1 2026 net profit about RMB 198m on RMB 529m revenue, while volumes fell by about half and inventory roughly tripled; no cornerstone investors.",
     "Risks: earnings depend on volatile memory prices; small listing, so thin trading and big swings are possible."
    ],
    "fin": {
@@ -3518,6 +3525,14 @@
    },
    "sources": [
     {
+     "t": "Dimsum Daily — XTX Technology soars 90% on its first day",
+     "u": "https://www.dimsumdaily.hk/xtx-technology-soars-90-on-its-first-day/"
+    },
+    {
+     "t": "Yahoo Finance (Investing.com) — CVA, XTX jump in Hong Kong debuts",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/chinese-chip-designers-cva-xtx-031228546.html"
+    },
+    {
      "t": "HeyGoTrade — Hong Kong year-end IPO rush (28 Dec 2026)",
      "u": "https://www.heygotrade.com/en/news/hong-kong-ipo-rush-chip-firms/"
     },
@@ -3530,7 +3545,14 @@
      "u": "https://www.ipox.com/ipo-calendar/xtx-technology"
     }
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-30",
+   "cur": "HK$",
+   "ipoNum": 37.88,
+   "ipoPrice": "HK$37.88",
+   "lastNum": 72.0,
+   "last": "HK$72.00",
+   "chg": 90.1,
+   "asOf": "Early trading 30 Dec 2026, not a close (Dimsum Daily)"
   },
   {
    "id": "youibot",
@@ -3540,17 +3562,18 @@
    "sector": "Industrial robotics",
    "country": "China",
    "region": "other",
-   "stage": "pricing",
-   "window": "now",
+   "stage": "paused",
+   "window": "paused",
    "small": true,
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
-   "when": "Priced at HK$16.20; allotment results due 29 Dec; listing 30 Dec on HKEX under Chapter 18C (may change)",
+   "when": "Listing planned for 30 Dec 2026 was postponed that day, citing market conditions",
    "valText": "Not reported in sources read",
    "raise": "About HK$563m (~$72m); 34.7m H shares",
    "range": "Priced at HK$16.20",
    "about": "Hefei company that builds mobile robots with arms, and the software to run them, for factories making chips, batteries and electronics; it also works on humanoid robots.",
    "facts": [
+    "Postponed its Hong Kong listing on the planned first trading day, 30 Dec 2026, citing market conditions; no new date given.",
     "Revenue grew from RMB 108m in 2023 to RMB 340m in 2025, but losses widened to RMB 384m in 2025.",
     "A cornerstone investor took about 19.6% of the offering; CICC is sole sponsor.",
     "Risks: heavy ongoing losses; small listing, so thin trading and big swings are possible."
@@ -3584,6 +3607,10 @@
    },
    "sources": [
     {
+     "t": "Yahoo Finance (Investing.com) — CVA, XTX jump in Hong Kong debuts",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/chinese-chip-designers-cva-xtx-031228546.html"
+    },
+    {
      "t": "Longbridge — Youibot HK$560m listing",
      "u": "https://longbridge.com/en/news/309348971"
     },
@@ -3592,7 +3619,7 @@
      "u": "https://www.ipox.com/ipo-calendar/youibot-robotics"
     }
    ],
-   "updated": "2026-12-27"
+   "updated": "2026-12-30"
   },
   {
    "id": "authentic-brands",
@@ -3659,9 +3686,85 @@
    ],
    "small": true,
    "updated": "2026-12-29"
+  },
+  {
+   "id": "cva-innovation",
+   "name": "CVA Innovation",
+   "ticker": "Not confirmed",
+   "exchange": "HKEX",
+   "sector": "Semiconductors",
+   "country": "China",
+   "region": "other",
+   "stage": "listed",
+   "small": true,
+   "date": "2026-12-30",
+   "when": "Listed on HKEX on 30 Dec 2026",
+   "raise": "About HK$450m (~$57m) at HK$38.88",
+   "range": "Priced at HK$38.88",
+   "valText": "Not reported in sources read",
+   "about": "Chinese chip designer whose chips handle image processing, displays and on-device AI in car cockpits and consumer electronics; it earns money selling these chips to device and car-parts makers.",
+   "facts": [
+    "Opened at HK$80.80 on its first day, about 108% above the HK$38.88 offer price.",
+    "The Hong Kong retail tranche was about 6,378 times oversubscribed; reports differ on international demand (1.76x per Investing.com, 0.76x per SCMP).",
+    "Risks: chip demand from carmakers and consumer electronics is cyclical; small listing with a tiny retail float, so thin trading and big swings are likely."
+   ],
+   "sources": [
+    {
+     "t": "SCMP — CVA and XTX surge on debut",
+     "u": "https://scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar"
+    },
+    {
+     "t": "Yahoo Finance (Investing.com) — CVA, XTX jump in Hong Kong debuts",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/chinese-chip-designers-cva-xtx-031228546.html"
+    }
+   ],
+   "updated": "2026-12-30",
+   "cur": "HK$",
+   "ipoNum": 38.88,
+   "ipoPrice": "HK$38.88",
+   "lastNum": 81.3,
+   "last": "HK$81.30",
+   "chg": 109.1,
+   "asOf": "Early trading 30 Dec 2026, not a close (SCMP)"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-30-xtx-debut-jumps",
+   "date": "2026-12-30",
+   "title": "XTX Technology surges in Hong Kong debut",
+   "summary": "The memory-chip designer, priced at HK$37.88 after a 403x retail oversubscription, traded up as much as about 90% at HK$72 in early dealing.",
+   "ipo": "xtx-technology",
+   "source": "Dimsum Daily",
+   "url": "https://www.dimsumdaily.hk/xtx-technology-soars-90-on-its-first-day/"
+  },
+  {
+   "id": "2026-12-30-cva-doubles",
+   "date": "2026-12-30",
+   "title": "CVA Innovation more than doubles on first day",
+   "summary": "The car and consumer AI chip designer opened at HK$80.80 against a HK$38.88 offer price after raising about HK$450m.",
+   "ipo": "cva-innovation",
+   "source": "SCMP",
+   "url": "https://scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar"
+  },
+  {
+   "id": "2026-12-30-youibot-postpones",
+   "date": "2026-12-30",
+   "title": "Youibot postpones Hong Kong listing",
+   "summary": "The industrial robot maker put off its planned 30 Dec debut citing market conditions, a day after PRM Technology also pulled back.",
+   "ipo": "youibot",
+   "source": "Investing.com via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/chinese-chip-designers-cva-xtx-031228546.html"
+  },
+  {
+   "id": "2026-12-30-india-three-list",
+   "date": "2026-12-30",
+   "title": "Sagar Defence, Supreet and Krishna list in India",
+   "summary": "Three mainboard issues are due to start trading on NSE and BSE today; Supreet Chemicals drew about 45x demand and Krishna Buildspace about 6.5x.",
+   "ipo": "sagar-defence",
+   "source": "IPOTrack",
+   "url": "https://ipotrack.in/blog/ipo-weekly-rundown-28-dec-2026"
+  },
   {
    "id": "2026-12-29-alkaidsemi-doubles",
    "date": "2026-12-29",
