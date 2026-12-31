@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-30",
-  "brief": "XTX Technology jumped as much as about 90% and CVA Innovation more than doubled in early trading on their Hong Kong debuts, while Youibot postponed its listing citing market conditions. Sagar Defence, Supreet Chemicals and Krishna Buildspace list in India today, and Anthropic's next lock-up release of up to 303m shares falls on 5 Jan. Dates can change."
+  "updated": "2026-12-31",
+  "brief": "Sagar Defence (+7%), Supreet Chemicals (+7.7%) and Krishna Buildspace (+2%) opened above their issue prices in India on 30 Dec. Transline Technologies (11.85x subscribed) and Oswal Cables (5.38x) are due to list on 4 Jan, and Anthropic's next lock-up release of up to 303m shares falls on 5 Jan. Dates can change."
  },
  "ipos": [
   {
@@ -2706,12 +2706,11 @@
    "sector": "Defence / unmanned systems",
    "country": "India",
    "region": "other",
-   "stage": "pricing",
-   "window": "now",
-   "when": "Issue price ₹98; due to list on NSE and BSE on 30 Dec 2026 (listing price not yet confirmed)",
+   "stage": "listed",
+   "when": "Listed on BSE and NSE on 30 Dec 2026; subscribed about 1.84x",
    "valText": "Rs 20,609–21,653 crore across the price range (ETV Bharat)",
    "raise": "About Rs 3,409 crore: Rs 1,199.8 crore new shares plus Rs 2,209.5 crore sold by existing holders",
-   "range": "Rs 93–98 per share",
+   "range": "Priced at ₹98 (range was ₹93–98)",
    "about": "Indian maker of unmanned and autonomous vehicles for use at sea, in the air and underwater. It sells these systems mainly to defence forces and also to commercial customers for maritime security and surveillance.",
    "facts": [
     "Media reports describe it as one of the largest Indian defence-sector IPOs in years.",
@@ -2725,6 +2724,10 @@
     "net": "Rs 87.9 crore (FY26); Rs 101.6 crore (6 months to Sep 2026)"
    },
    "sources": [
+    {
+     "t": "Arthneeti — listing on 30 Dec 2026",
+     "u": "https://www.arthneeti.com/ipo/sagar-defence-engineering-ipo/listing"
+    },
     {
      "t": "Alphave — Sagar Defence listing date",
      "u": "https://www.alphave.in/ipo/sagar-defence-engineering/listing"
@@ -2770,10 +2773,17 @@
      "u": "https://www.arthneeti.com/ipo/sagar-defence-engineering-ipo"
     }
    ],
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
-   "valB": 2.4
+   "valB": 2.4,
+   "cur": "₹",
+   "ipoNum": 98,
+   "ipoPrice": "₹98",
+   "lastNum": 105,
+   "last": "₹105",
+   "chg": 7.1,
+   "asOf": "Listing price 30 Dec 2026 — not a close (Arthneeti)"
   },
   {
    "id": "grafana",
@@ -3084,16 +3094,15 @@
    "sector": "Speciality chemicals",
    "country": "India",
    "region": "other",
-   "stage": "pricing",
-   "window": "now",
+   "stage": "listed",
    "small": true,
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
-   "when": "Subscribed about 45x; due to list on NSE and BSE on 30 Dec 2026 (listing price not yet confirmed)",
+   "when": "Listed on BSE and NSE on 30 Dec 2026; subscribed about 45.24x",
    "valB": 0.15,
    "valText": "Over Rs 1,400 crore at the top of the range (ETV Bharat); roughly $0.15bn",
    "raise": "Rs 400 crore, all new shares (about 2.82 crore shares)",
-   "range": "Rs 134–142 per share",
+   "range": "Priced at ₹142 (range was ₹134–142)",
    "about": "Indian manufacturer of speciality chemicals, which it sells to industrial customers that use them as ingredients in their own products.",
    "facts": [
     "A mainboard offer made up entirely of new shares, so the money goes to the company.",
@@ -3106,6 +3115,10 @@
     "net": "Not reported"
    },
    "sources": [
+    {
+     "t": "Arthneeti — listing on 30 Dec 2026",
+     "u": "https://www.arthneeti.com/ipo/supreet-chemicals-ipo/listing"
+    },
     {
      "t": "Choice — Supreet Chemicals IPO subscription",
      "u": "https://choiceindia.com/news/supreet-chemicals-ipo-subscription-status-on-day-2"
@@ -3123,7 +3136,14 @@
      "u": "https://ipotrack.in/blog/ipo-weekly-rundown-28-dec-2026"
     }
    ],
-   "updated": "2026-12-30"
+   "updated": "2026-12-31",
+   "cur": "₹",
+   "ipoNum": 142,
+   "ipoPrice": "₹142",
+   "lastNum": 153,
+   "last": "₹153",
+   "chg": 7.7,
+   "asOf": "Listing price 30 Dec 2026 — not a close (Arthneeti)"
   },
   {
    "id": "krishna-buildspace",
@@ -3133,15 +3153,14 @@
    "sector": "Construction / infrastructure",
    "country": "India",
    "region": "other",
-   "stage": "pricing",
-   "window": "now",
+   "stage": "listed",
    "small": true,
    "priceDate": "2026-12-24",
    "date": "2026-12-30",
-   "when": "Subscribed about 6.5x; due to list on NSE and BSE on 30 Dec 2026 (listing price not yet confirmed)",
+   "when": "Listed on BSE and NSE on 30 Dec 2026; subscribed about 6.52x",
    "valText": "Not reported in sources read",
    "raise": "About Rs 134.6 crore: Rs 122.4 crore new shares plus Rs 12.2 crore sold by existing holders",
-   "range": "Rs 129–136 per share",
+   "range": "Priced at ₹136 (range was ₹129–136)",
    "about": "Indian construction and infrastructure company that builds projects under contract and earns revenue from the work it completes.",
    "facts": [
     "A small mainboard offer, mostly new shares with a small sale by existing holders.",
@@ -3153,6 +3172,10 @@
     "net": "Not reported"
    },
    "sources": [
+    {
+     "t": "Arthneeti — listing on 30 Dec 2026",
+     "u": "https://www.arthneeti.com/ipo/krishna-buildspace-ipo/listing"
+    },
     {
      "t": "Angel One — upcoming IPOs 21–25 Dec 2026",
      "u": "https://www.angelone.in/news/ipos/upcoming-ipos-this-week-december-21-december-25-2026-in-india-krishna-buildspace-sagar-defence-engineering-and-others"
@@ -3170,7 +3193,14 @@
      "u": "https://ipotrack.in/blog/ipo-weekly-rundown-28-dec-2026"
     }
    ],
-   "updated": "2026-12-30"
+   "updated": "2026-12-31",
+   "cur": "₹",
+   "ipoNum": 136,
+   "ipoPrice": "₹136",
+   "lastNum": 138.99,
+   "last": "₹138.99",
+   "chg": 2.2,
+   "asOf": "Listing price 30 Dec 2026 — not a close (Arthneeti)"
   },
   {
    "id": "quest-global",
@@ -3263,7 +3293,7 @@
    "small": true,
    "priceDate": "2026-12-30",
    "date": "2027-01-04",
-   "when": "Offer open 28–30 Dec; allotment 31 Dec; listing planned 4 Jan 2027 (may change)",
+   "when": "Bidding closed 30 Dec, subscribed 5.38x (NII 13.25x, retail 4.23x, QIB 1.38x); allotment 31 Dec; listing planned 4 Jan 2027 (may change)",
    "valB": 0.26,
    "valText": "About Rs 2,303 crore at the top of the range (Business Today)",
    "raise": "About Rs 435 crore: Rs 300 crore new shares plus about Rs 135 crore sold by the Talera family",
@@ -3281,11 +3311,15 @@
    },
    "sources": [
     {
+     "t": "Arthneeti — Oswal Cables subscription (final)",
+     "u": "https://www.arthneeti.com/ipo/oswal-cables-ipo/subscription-status"
+    },
+    {
      "t": "Business Today — Oswal Cables IPO to open 28 Dec (22 Dec 2026)",
      "u": "https://www.businesstoday.in/markets/ipo-corner/story/oswal-cables-ipo-to-open-on-december-28-check-price-band-issue-size-more-574907-2026-12-22"
     }
    ],
-   "updated": "2026-12-26"
+   "updated": "2026-12-31"
   },
   {
    "id": "transline-technologies",
@@ -3300,7 +3334,7 @@
    "small": true,
    "priceDate": "2026-12-30",
    "date": "2027-01-04",
-   "when": "Offer open 28–30 Dec; listing proposed 4 Jan 2027 on BSE and NSE (may change)",
+   "when": "Bidding closed 30 Dec, subscribed 11.85x (NII 36.28x, retail 7.22x, QIB 1.64x); allotment 31 Dec; listing planned 4 Jan 2027 (may change)",
    "valText": "Not reported in sources read",
    "raise": "About Rs 429 crore, all sold by existing shareholders (no new shares)",
    "range": "Rs 252–265 per share",
@@ -3317,11 +3351,15 @@
    },
    "sources": [
     {
+     "t": "Arthneeti — Transline Technologies subscription (final)",
+     "u": "https://www.arthneeti.com/ipo/transline-technologies-ipo/subscription-status"
+    },
+    {
      "t": "Free Press Journal — Transline Technologies Rs 429 crore IPO (21 Dec 2026)",
      "u": "https://freepressjournal.in/business/transline-technologies-eyes-stock-market-debut-429-crore-ipo-opens-on-december-28-at-252-265-per-share"
     }
    ],
-   "updated": "2026-12-26"
+   "updated": "2026-12-31"
   },
   {
    "id": "shriram-food",
@@ -3730,6 +3768,42 @@
  ],
  "news": [
   {
+   "id": "2026-12-31-transline-oswal-close",
+   "date": "2026-12-31",
+   "title": "Transline and Oswal Cables close books ahead of 4 Jan listings",
+   "summary": "Transline Technologies drew 11.85x demand and Oswal Cables 5.38x, with allotment on 31 Dec and both due to list on 4 January.",
+   "ipo": "transline-technologies",
+   "source": "Arthneeti",
+   "url": "https://www.arthneeti.com/ipo/transline-technologies-ipo/subscription-status"
+  },
+  {
+   "id": "2026-12-30-sagar-lists-premium",
+   "date": "2026-12-30",
+   "title": "Sagar Defence lists at 7% premium",
+   "summary": "The drone and unmanned-systems maker opened at ₹105 on NSE and BSE against its ₹98 issue price after a 1.84x subscription.",
+   "ipo": "sagar-defence",
+   "source": "Arthneeti",
+   "url": "https://www.arthneeti.com/ipo/sagar-defence-engineering-ipo/listing"
+  },
+  {
+   "id": "2026-12-30-supreet-lists",
+   "date": "2026-12-30",
+   "title": "Supreet Chemicals opens 7.7% above issue price",
+   "summary": "After a 45x subscription, the speciality chemicals maker listed at ₹153 versus its ₹142 issue price.",
+   "ipo": "supreet-chemicals",
+   "source": "Arthneeti",
+   "url": "https://www.arthneeti.com/ipo/supreet-chemicals-ipo/listing"
+  },
+  {
+   "id": "2026-12-30-krishna-lists",
+   "date": "2026-12-30",
+   "title": "Krishna Buildspace lists with modest 2% gain",
+   "summary": "Shares opened at ₹138.99 against the ₹136 issue price following a 6.5x subscription.",
+   "ipo": "krishna-buildspace",
+   "source": "Arthneeti",
+   "url": "https://www.arthneeti.com/ipo/krishna-buildspace-ipo/listing"
+  },
+  {
    "id": "2026-12-30-xtx-debut-jumps",
    "date": "2026-12-30",
    "title": "XTX Technology surges in Hong Kong debut",
@@ -3827,6 +3901,24 @@
    "ipo": "xtx-technology",
    "source": "HeyGoTrade",
    "url": "https://www.heygotrade.com/en/news/hong-kong-ipo-rush-chip-firms/"
+  },
+  {
+   "id": "2026-12-28-anthropic-umber-finch",
+   "date": "2026-12-28",
+   "title": "Anthropic shares dip after Claude Desktop device-check backlash",
+   "summary": "The newly listed AI company switched off a hidden device-check test aimed at account resellers, and its stock traded about 1.7% lower intraday on 28 Dec.",
+   "ipo": "anthropic",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/anthropic-claude-desktop-umber-finch-device-check-stock-2026-12-28"
+  },
+  {
+   "id": "2026-12-28-hk-2026-strongest-since-2010",
+   "date": "2026-12-28",
+   "title": "Hong Kong IPOs raised $52.8bn in 2026, best since 2010",
+   "summary": "A Bloomberg tally shows a record-strength year even as fourth-quarter proceeds slowed to just over $3bn and nine of the ten largest listings trade below offer.",
+   "ipo": "",
+   "source": "Business Today (Bloomberg)",
+   "url": "https://businesstoday.com.my/2026/12/28/ai-chipmakers-lead-hong-kongs-year-end-ipo-rush-as-listing-boom-cools/"
   },
   {
    "id": "2026-12-28-hk-six-listings",
