@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-31",
-  "brief": "Sagar Defence (+7%), Supreet Chemicals (+7.7%) and Krishna Buildspace (+2%) opened above their issue prices in India on 30 Dec. Transline Technologies (11.85x subscribed) and Oswal Cables (5.38x) are due to list on 4 Jan, and Anthropic's next lock-up release of up to 303m shares falls on 5 Jan. Dates can change."
+  "updated": "2027-01-01",
+  "brief": "Markets are shut for New Year. Anthropic ended 2026 at $144.70 (+74% vs IPO) after a 5.7% drop on 31 Dec; up to 303m more shares unlock on 5 Jan. Oswal Cables, Transline Technologies and Shriram Food are due to list in India on 4 Jan. Dates can change."
  },
  "ipos": [
   {
    "id": "anthropic",
-   "asOf": "Close 24 Dec 2026",
-   "chg": 89.2,
+   "asOf": "Close 31 Dec 2026 (FinancialContent)",
+   "chg": 74.3,
    "country": "US",
    "cur": "$",
    "date": "2026-11-19",
@@ -26,8 +26,8 @@
    },
    "ipoNum": 83,
    "ipoPrice": "$83.00",
-   "last": "$157.05",
-   "lastNum": 157.05,
+   "last": "$144.70",
+   "lastNum": 144.7,
    "lockNote": "Estimate: 180 days after pricing. Releases are staggered: the first, up to 303m shares, took effect 15 Dec 2026; up to 303m more on 5 Jan 2027 and up to 353m each on 19 Jan and 2 Feb 2027, per the prospectus as reported",
    "lockupDate": "2027-05-17",
    "name": "Anthropic",
@@ -255,7 +255,7 @@
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2026-12-25",
+   "updated": "2027-01-01",
    "valB": 2041,
    "valText": "About $2.04tn at the 23 Dec close (estimated from the $2.07tn value at the 18 Dec close)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
@@ -3163,6 +3163,7 @@
    "range": "Priced at ₹136 (range was ₹129–136)",
    "about": "Indian construction and infrastructure company that builds projects under contract and earns revenue from the work it completes.",
    "facts": [
+    "Opened about 2% above the ₹136 issue price on 30 Dec 2026 but closed the day about 2.2% below it, per IndiaIPO.",
     "A small mainboard offer, mostly new shares with a small sale by existing holders.",
     "Risks: construction firms depend on winning contracts and getting paid on time; as a very small listing the shares may trade thinly and move sharply."
    ],
@@ -3191,16 +3192,20 @@
     {
      "t": "IPOTrack — India IPO week of 28 Dec 2026",
      "u": "https://ipotrack.in/blog/ipo-weekly-rundown-28-dec-2026"
+    },
+    {
+     "t": "IndiaIPO — daily update 31 Dec 2026",
+     "u": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-31th-december-2026"
     }
    ],
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "cur": "₹",
    "ipoNum": 136,
    "ipoPrice": "₹136",
    "lastNum": 138.99,
    "last": "₹138.99",
    "chg": 2.2,
-   "asOf": "Listing price 30 Dec 2026 — not a close (Arthneeti)"
+   "asOf": "Listing price 30 Dec 2026 — not a close; closed about 2.2% below issue price that day (IndiaIPO)"
   },
   {
    "id": "quest-global",
@@ -3742,7 +3747,7 @@
    "valText": "Not reported in sources read",
    "about": "Chinese chip designer whose chips handle image processing, displays and on-device AI in car cockpits and consumer electronics; it earns money selling these chips to device and car-parts makers.",
    "facts": [
-    "Opened at HK$80.80 on its first day, about 108% above the HK$38.88 offer price.",
+    "Opened at HK$80.80 on its first day, 30 Dec 2026, and closed at HK$81.50, up 109.6% on the HK$38.88 offer price.",
     "The Hong Kong retail tranche was about 6,378 times oversubscribed; reports differ on international demand (1.76x per Investing.com, 0.76x per SCMP).",
     "Risks: chip demand from carmakers and consumer electronics is cyclical; small listing with a tiny retail float, so thin trading and big swings are likely."
    ],
@@ -3756,17 +3761,63 @@
      "u": "https://finance.yahoo.com/markets/stocks/articles/chinese-chip-designers-cva-xtx-031228546.html"
     }
    ],
-   "updated": "2026-12-30",
+   "updated": "2027-01-01",
    "cur": "HK$",
    "ipoNum": 38.88,
    "ipoPrice": "HK$38.88",
-   "lastNum": 81.3,
-   "last": "HK$81.30",
-   "chg": 109.1,
-   "asOf": "Early trading 30 Dec 2026, not a close (SCMP)"
+   "lastNum": 81.5,
+   "last": "HK$81.50",
+   "chg": 109.6,
+   "asOf": "First-day close 30 Dec 2026 (SCMP)",
+   "day1Num": 81.5
   }
  ],
  "news": [
+  {
+   "id": "2027-01-01-anthropic-slides-before-unlock",
+   "date": "2027-01-01",
+   "title": "Anthropic ends 2026 down 5.7% before next share unlock",
+   "summary": "Anthropic closed 31 Dec at $144.70, still about 74% above its $83 IPO price, days before up to 303m more shares become free to sell on 5 January.",
+   "ipo": "anthropic",
+   "source": "FinancialContent",
+   "url": "https://www.financialcontent.com/quote/NQ%3AANT/historical"
+  },
+  {
+   "id": "2027-01-01-hk-ipo-year-record",
+   "date": "2027-01-01",
+   "title": "Hong Kong raises $51.8bn from IPOs in 2026",
+   "summary": "LSEG data show 132 main-board listings raised $51.8bn, up 38.5% and the most since 2010, placing Hong Kong second globally.",
+   "ipo": "",
+   "source": "SCMP",
+   "url": "https://scmp.com/business/banking-finance/article/3379556/why-hong-kongs-ipo-market-thrived-2026-even-hang-seng-index-tumbled"
+  },
+  {
+   "id": "2027-01-01-europe-ipos-shrink",
+   "date": "2027-01-01",
+   "title": "European IPO proceeds fall 16% as global total doubles",
+   "summary": "Per LSEG data, European IPOs raised about $14.9bn in 2026 to mid-December while global proceeds more than doubled to $333bn, led by the Americas.",
+   "ipo": "",
+   "source": "Dealroom (LSEG data)",
+   "url": "https://dealroom.co/news/185344-european-ipos-shrink-16-to-14-9b-as-global-listings-double"
+  },
+  {
+   "id": "2027-01-01-cva-closes-up-110",
+   "date": "2027-01-01",
+   "title": "CVA Innovation closes debut up 110%",
+   "summary": "The fabless chipmaker finished its first Hong Kong trading day at HK$81.50 against a HK$38.88 offer price, after retail demand of about 6,378 times.",
+   "ipo": "cva-innovation",
+   "source": "SCMP",
+   "url": "https://scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar"
+  },
+  {
+   "id": "2027-01-01-krishna-closes-below-issue",
+   "date": "2027-01-01",
+   "title": "Krishna Buildspace ends debut below issue price",
+   "summary": "After opening about 2% higher, Krishna Buildspace closed its first day about 2.2% below the ₹136 issue price.",
+   "ipo": "krishna-buildspace",
+   "source": "IndiaIPO",
+   "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-31th-december-2026"
+  },
   {
    "id": "2026-12-31-transline-oswal-close",
    "date": "2026-12-31",
@@ -6214,24 +6265,6 @@
    "summary": "Sources told CNBC the final price is likely to land above the range after order books closed on Tuesday afternoon; nothing is final until pricing on Wednesday.",
    "title": "Anthropic expected to price above its $70–$78 range",
    "url": "https://www.cnbc.com/2026/11/17/anthropic-ipo-price.html"
-  },
-  {
-   "id": "2026-11-16-core-specialty-files",
-   "date": "2026-11-16",
-   "ipo": "core-specialty",
-   "source": "SEC",
-   "summary": "The insurer's S-1 shows $4.02bn of gross premiums written in nine months and an offering made up entirely of shares sold by existing holders.",
-   "title": "Core Specialty Insurance files to list on the NYSE",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001834261/000162828026074231/corespecialtyinsurancehold.htm"
-  },
-  {
-   "id": "2026-11-16-ant-guide",
-   "date": "2026-11-16",
-   "ipo": "anthropic",
-   "source": "CNBC",
-   "summary": "CNBC's overview of the date, range and structure of the offering.",
-   "title": "Anthropic IPO guide: price Wednesday, trade Thursday",
-   "url": "https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html"
   }
  ]
 }
