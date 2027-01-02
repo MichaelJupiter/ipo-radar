@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2027-01-01",
-  "brief": "Markets are shut for New Year. Anthropic ended 2026 at $144.70 (+74% vs IPO) after a 5.7% drop on 31 Dec; up to 303m more shares unlock on 5 Jan. Oswal Cables, Transline Technologies and Shriram Food are due to list in India on 4 Jan. Dates can change."
+  "updated": "2027-01-02",
+  "brief": "Markets reopen Monday: Oswal Cables, Transline Technologies and Shriram Food are due to list in India on 4 Jan, and up to 303m Anthropic shares unlock on 5 Jan (last close $144.70). In Hong Kong, GalaxyCore and Haote Energy Saving are taking orders for listings on 11 and 12 Jan. Dates and ranges can change."
  },
  "ipos": [
   {
@@ -251,11 +251,15 @@
     {
      "t": "Closing Look — 18 Dec market close",
      "u": "https://closinglook.substack.com/p/friday-december-18-2026"
+    },
+    {
+     "t": "FinanceFeeds — 303m shares unlock on 5 Jan (174m Class A, 129m Class N)",
+     "u": "https://financefeeds.com/anthropic-ant-stock-155-tuesday-303-million-shares-unlock-january-5-bull-162-bear-140/"
     }
    ],
    "stage": "listed",
    "ticker": "ANT",
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "valB": 2041,
    "valText": "About $2.04tn at the 23 Dec close (estimated from the $2.07tn value at the 18 Dec close)",
    "about": "AI company that builds the Claude family of large language models. It earns money by selling access to its models to businesses and developers and through paid Claude subscriptions."
@@ -804,8 +808,8 @@
   },
   {
    "id": "spacex",
-   "asOf": "Close 24 Dec 2026 (FinanceFeeds, citing Stock Analysis)",
-   "chg": 14.9,
+   "asOf": "Close 29 Dec 2026 (Gotrade)",
+   "chg": 14.4,
    "country": "US",
    "cur": "$",
    "date": "2026-06-12",
@@ -819,8 +823,8 @@
    ],
    "ipoNum": 135,
    "ipoPrice": "$135.00",
-   "last": "$155.15",
-   "lastNum": 155.15,
+   "last": "$154.50",
+   "lastNum": 154.5,
    "lockNote": "The standard 180-day lock-up ended after the 8 Dec 2026 close (up to 797.6m shares); Elon Musk's roughly 6.4bn shares stay locked until 12 Jun 2027",
    "lockupDate": "2027-06-12",
    "name": "SpaceX",
@@ -946,11 +950,15 @@
     {
      "t": "Stocktwits / Yahoo — SPCX closes at $154",
      "u": "https://finance.yahoo.com/markets/stocks/articles/spcx-stock-clocks-gains-week-010129087.html"
+    },
+    {
+     "t": "Gotrade — SPCX flat at $154.50 (29 Dec)",
+     "u": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-30-2026/"
     }
    ],
    "stage": "listed",
    "ticker": "SPCX",
-   "updated": "2026-12-27",
+   "updated": "2027-01-02",
    "about": "US rocket and satellite company. It launches satellites and astronauts with its reusable Falcon rockets and runs Starlink, a satellite internet service with millions of subscribers."
   },
   {
@@ -1012,8 +1020,8 @@
   },
   {
    "id": "cerebras",
-   "asOf": "Close 22 Dec 2026 (FourWeekMBA)",
-   "chg": -30.9,
+   "asOf": "Close 29 Dec 2026 (24/7 Wall St.)",
+   "chg": -35.7,
    "country": "US",
    "cur": "$",
    "date": "2026-05-14",
@@ -1023,7 +1031,8 @@
     "Closed its first day at $311.07 (+68%), then fell well below the $185 IPO price.",
     "Closed at $97.75 on 12 Nov before rebounding after third-quarter results; Q3 core revenue rose 70% to $230.9m.",
     "Closed at $82.67 on 20 Nov (−4.9% on the day), about 55% below the IPO price, during a broad sell-off in AI and chip shares.",
-    "Rose 17.1% to $127.61 on 16 Dec as chip shares rebounded and Susquehanna began coverage with a positive rating, then about 11% more on 17 Dec; still well below the $185 IPO price."
+    "Rose 17.1% to $127.61 on 16 Dec as chip shares rebounded and Susquehanna began coverage with a positive rating, then about 11% more on 17 Dec; still well below the $185 IPO price.",
+    "On 29 Dec the shares closed at $118.96 after the CTO sold 60,000 shares on 28 Dec; management has said initial tranches of its OpenAI contract, worth more than $20bn, are running behind schedule."
    ],
    "fin": {
     "growth": "+76%",
@@ -1031,8 +1040,8 @@
    },
    "ipoNum": 185,
    "ipoPrice": "$185.00",
-   "last": "$127.89",
-   "lastNum": 127.89,
+   "last": "$118.96",
+   "lastNum": 118.96,
    "name": "Cerebras Systems",
    "raise": "$5.55bn",
    "region": "us",
@@ -1081,11 +1090,15 @@
     {
      "t": "MarketScreener — CBRS quote",
      "u": "https://www.marketscreener.com/quote/stock/CEREBRAS-SYSTEMS-INC-209228463/"
+    },
+    {
+     "t": "24/7 Wall St. — Cerebras running late on OpenAI deal; CTO sale",
+     "u": "https://247wallst.com/investing/2026/12/30/cerebras-is-running-late-on-a-20-billion-openai-deal-and-its-cto-just-sold-again/"
     }
    ],
    "stage": "listed",
    "ticker": "CBRS",
-   "updated": "2026-12-28",
+   "updated": "2027-01-02",
    "about": "US chipmaker that builds very large, wafer-sized processors designed to train and run AI models, and sells AI computing as a cloud service."
   },
   {
@@ -2545,14 +2558,18 @@
     {
      "t": "TickDB — Rayson first-day close",
      "u": "https://tickdb.ai/blog/ipo-news/us-hk-china-ipo-radar-dec-18-rayson-436-debut-ant-140-test-mxt257ri"
+    },
+    {
+     "t": "TickDB — IPO Radar 31 Dec (HK closes, Haote)",
+     "u": "https://tickdb.ai/blog/ipo-news/ipo-radar-dec-31-yulong-331-debut-xtx-leads-etf-audit-mybc5jru"
     }
    ],
-   "updated": "2026-12-19",
+   "updated": "2027-01-02",
    "priceDate": "2026-12-16",
-   "lastNum": 313,
-   "last": "HK$313.00",
-   "asOf": "Close 18 Dec 2026 (TickDB)",
-   "chg": 43.6,
+   "lastNum": 437.6,
+   "last": "HK$437.60",
+   "asOf": "Close 31 Dec 2026, half-day session (TickDB)",
+   "chg": 100.7,
    "cur": "HK$",
    "ipoNum": 218,
    "ipoPrice": "HK$218",
@@ -2929,10 +2946,10 @@
    "ipoNum": 6,
    "ipoPrice": "$6.00",
    "day1Num": 7.03,
-   "lastNum": 11.0,
-   "last": "$11.00",
-   "chg": 83.3,
-   "asOf": "Close 21 Dec 2026 (Wedbush)",
+   "lastNum": 9.48,
+   "last": "$9.48",
+   "chg": 58.0,
+   "asOf": "Close 30 Dec 2026 (TickDB)",
    "lockupDate": "2027-06-13",
    "lockNote": "Estimate: about 180 days after listing",
    "raise": "$18.6m (3.1m shares at $6.00)",
@@ -2967,9 +2984,13 @@
     {
      "t": "Massive — LIS first day and lock-up estimate",
      "u": "https://massive.com/quote/lis/ipo.md"
+    },
+    {
+     "t": "TickDB — IPO Radar 31 Dec (HK closes, Haote)",
+     "u": "https://tickdb.ai/blog/ipo-news/ipo-radar-dec-31-yulong-331-debut-xtx-leads-etf-audit-mybc5jru"
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2027-01-02"
   },
   {
    "id": "kat-construction",
@@ -3289,7 +3310,7 @@
    "id": "oswal-cables",
    "name": "Oswal Cables",
    "ticker": "",
-   "exchange": "BSE and NSE (expected)",
+   "exchange": "BSE and NSE",
    "sector": "Electrical cables / conductors",
    "country": "India",
    "region": "other",
@@ -3298,11 +3319,11 @@
    "small": true,
    "priceDate": "2026-12-30",
    "date": "2027-01-04",
-   "when": "Bidding closed 30 Dec, subscribed 5.38x (NII 13.25x, retail 4.23x, QIB 1.38x); allotment 31 Dec; listing planned 4 Jan 2027 (may change)",
+   "when": "Priced at the top of the range; subscribed 6.09x per Arthneeti's final figure; allotment 31 Dec; listing on NSE and BSE planned 4 Jan 2027 (may change)",
    "valB": 0.26,
    "valText": "About Rs 2,303 crore at the top of the range (Business Today)",
    "raise": "About Rs 435 crore: Rs 300 crore new shares plus about Rs 135 crore sold by the Talera family",
-   "range": "Rs 100–106 per share",
+   "range": "Priced at Rs 106 (range was Rs 100–106)",
    "about": "Jaipur-based maker of overhead power-line conductors and cables used by power grids, renewable projects, railways and industry; it earns money selling these products, mostly to export customers.",
    "facts": [
     "Most of the new money is earmarked for a third factory near Jaipur, with some for paying down debt.",
@@ -3322,9 +3343,13 @@
     {
      "t": "Business Today — Oswal Cables IPO to open 28 Dec (22 Dec 2026)",
      "u": "https://www.businesstoday.in/markets/ipo-corner/story/oswal-cables-ipo-to-open-on-december-28-check-price-band-issue-size-more-574907-2026-12-22"
+    },
+    {
+     "t": "Arthneeti — Oswal Cables listing page",
+     "u": "https://www.arthneeti.com/ipo/oswal-cables-ipo/listing"
     }
    ],
-   "updated": "2026-12-31"
+   "updated": "2027-01-02"
   },
   {
    "id": "transline-technologies",
@@ -3501,16 +3526,20 @@
     {
      "t": "IPOX — Alkaidsemi IPO calendar",
      "u": "https://www.ipox.com/ipo-calendar/alkaidsemi"
+    },
+    {
+     "t": "TickDB — IPO Radar 31 Dec (HK closes, Haote)",
+     "u": "https://tickdb.ai/blog/ipo-news/ipo-radar-dec-31-yulong-331-debut-xtx-leads-etf-audit-mybc5jru"
     }
    ],
-   "updated": "2026-12-29",
+   "updated": "2027-01-02",
    "cur": "HK$",
    "ipoNum": 26.4,
    "ipoPrice": "HK$26.40",
-   "lastNum": 52.4,
-   "last": "HK$52.40",
-   "chg": 98.5,
-   "asOf": "Morning session 29 Dec 2026, not a close (Bamboo Works)"
+   "lastNum": 51.0,
+   "last": "HK$51.00",
+   "chg": 93.2,
+   "asOf": "Close 31 Dec 2026, half-day session (TickDB)"
   },
   {
    "id": "xtx-technology",
@@ -3586,16 +3615,20 @@
     {
      "t": "IPOX — XTX Technology IPO calendar",
      "u": "https://www.ipox.com/ipo-calendar/xtx-technology"
+    },
+    {
+     "t": "TickDB — IPO Radar 31 Dec (HK closes, Haote)",
+     "u": "https://tickdb.ai/blog/ipo-news/ipo-radar-dec-31-yulong-331-debut-xtx-leads-etf-audit-mybc5jru"
     }
    ],
-   "updated": "2026-12-30",
+   "updated": "2027-01-02",
    "cur": "HK$",
    "ipoNum": 37.88,
    "ipoPrice": "HK$37.88",
-   "lastNum": 72.0,
-   "last": "HK$72.00",
-   "chg": 90.1,
-   "asOf": "Early trading 30 Dec 2026, not a close (Dimsum Daily)"
+   "lastNum": 89.1,
+   "last": "HK$89.10",
+   "chg": 135.2,
+   "asOf": "Close 31 Dec 2026, half-day session (TickDB)"
   },
   {
    "id": "youibot",
@@ -3733,7 +3766,7 @@
   {
    "id": "cva-innovation",
    "name": "CVA Innovation",
-   "ticker": "Not confirmed",
+   "ticker": "6155",
    "exchange": "HKEX",
    "sector": "Semiconductors",
    "country": "China",
@@ -3759,20 +3792,191 @@
     {
      "t": "Yahoo Finance (Investing.com) — CVA, XTX jump in Hong Kong debuts",
      "u": "https://finance.yahoo.com/markets/stocks/articles/chinese-chip-designers-cva-xtx-031228546.html"
+    },
+    {
+     "t": "TickDB — IPO Radar 31 Dec (HK closes, Haote)",
+     "u": "https://tickdb.ai/blog/ipo-news/ipo-radar-dec-31-yulong-331-debut-xtx-leads-etf-audit-mybc5jru"
     }
    ],
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "cur": "HK$",
    "ipoNum": 38.88,
    "ipoPrice": "HK$38.88",
-   "lastNum": 81.5,
-   "last": "HK$81.50",
-   "chg": 109.6,
-   "asOf": "First-day close 30 Dec 2026 (SCMP)",
+   "lastNum": 81.9,
+   "last": "HK$81.90",
+   "chg": 110.6,
+   "asOf": "Close 31 Dec 2026, half-day session (TickDB)",
    "day1Num": 81.5
+  },
+  {
+   "id": "haote-energy",
+   "name": "Guangzhou Haote Energy Saving Technology",
+   "ticker": "3921",
+   "exchange": "HKEX",
+   "sector": "Energy management",
+   "country": "China",
+   "region": "other",
+   "stage": "pricing",
+   "window": "now",
+   "small": true,
+   "date": "2027-01-12",
+   "when": "Bookbuilding 30 Dec–7 Jan; trading planned 12 Jan 2027 (may change)",
+   "valText": "Not reported in sources read",
+   "raise": "Up to HK$314m (~$40m); 12.35m shares",
+   "range": "HK$20.24–25.46 per share",
+   "about": "Guangzhou company that designs and runs energy-saving systems, including for data centres, and earns money from the energy-management solutions and services it sells to building and facility owners.",
+   "facts": [
+    "Set to be Hong Kong's first IPO of 2027, according to SCMP.",
+    "No cornerstone investors; GF Securities and Shenwan Hongyuan Capital are joint sponsors.",
+    "Risks: very small deal without anchor investors, so trading may be thin and prices may swing sharply."
+   ],
+   "sources": [
+    {
+     "t": "SCMP — Haote Energy Saving set to launch Hong Kong's first IPO of 2027",
+     "u": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources"
+    },
+    {
+     "t": "TickDB — IPO Radar 31 Dec (HK closes, Haote)",
+     "u": "https://tickdb.ai/blog/ipo-news/ipo-radar-dec-31-yulong-331-debut-xtx-leads-etf-audit-mybc5jru"
+    }
+   ],
+   "updated": "2027-01-02"
+  },
+  {
+   "id": "galaxycore",
+   "name": "GalaxyCore",
+   "ticker": "2887",
+   "exchange": "HKEX",
+   "sector": "Industrial software (semiconductors)",
+   "country": "China",
+   "region": "other",
+   "stage": "pricing",
+   "window": "now",
+   "small": true,
+   "priceDate": "2027-01-07",
+   "date": "2027-01-11",
+   "when": "Subscription 31 Dec–6 Jan; pricing expected 7 Jan; listing expected 11 Jan 2027 (may change)",
+   "valText": "Not reported in sources read",
+   "raise": "About HK$400m net at the midpoint (~$51m); 6.74m H shares",
+   "range": "HK$66.13–77.63 per share",
+   "about": "Chinese maker of software that runs and monitors production lines in chip, display and similar factories; it earns money selling and implementing these manufacturing systems for factory operators.",
+   "facts": [
+    "Ranked third in China's pan-semiconductor manufacturing software market in 2025 with about 12% share, per Frost & Sullivan data cited by BigGo.",
+    "Loss-making in 2023–2025; the H1 2026 loss widened to about RMB 123m from RMB 64m a year earlier.",
+    "Guotai Junan International is sole sponsor; 95% of shares go to the international tranche.",
+    "Risks: widening losses; small listing, so thin trading and big swings are possible."
+   ],
+   "fin": {
+    "rev": "Not verified",
+    "growth": "Not verified",
+    "net": "Loss about RMB 123m (H1 2026)"
+   },
+   "sources": [
+    {
+     "t": "BigGo Finance — GalaxyCore Hong Kong IPO launches",
+     "u": "https://finance.biggo.com/news/db23ea18-9eed-42b8-9da7-dd0cb36f024f"
+    }
+   ],
+   "updated": "2027-01-02"
+  },
+  {
+   "id": "verse-innovation",
+   "name": "VerSe Innovation",
+   "ticker": "",
+   "exchange": "India (not yet chosen)",
+   "sector": "Consumer internet / AI advertising",
+   "country": "India",
+   "region": "other",
+   "stage": "prep",
+   "window": "2027",
+   "when": "CEO says the IPO process will start in early January 2027; no size or date set",
+   "valText": "Not reported in sources read",
+   "raise": "Not set",
+   "range": "Not set",
+   "about": "Bengaluru company behind the Dailyhunt news app and the Josh short-video app; it earns money mainly from advertising, including through its Nexverse.ai ad-technology platform.",
+   "facts": [
+    "CEO Umang Bedi said the company will begin the IPO process early in January 2027, with funds to expand Nexverse.ai and Sparkstation.",
+    "Nexverse.ai, launched about 10 months earlier, contributes about 30% of revenue; Bedi said the company has turned Ebitda-positive.",
+    "Risks: depends on digital advertising spending and competition from larger global platforms."
+   ],
+   "fin": {
+    "rev": "Close to 1,900 crore (financial year, per CEO)",
+    "growth": "Not reported",
+    "net": "Ebitda-positive, per CEO"
+   },
+   "sources": [
+    {
+     "t": "Business Standard — VerSe Innovation to start IPO process in January 2027",
+     "u": "https://www.business-standard.com/companies/news/verse-innovation-to-start-ipo-process-in-january-2027-says-ceo-umang-bedi-126122801215_1.html"
+    }
+   ],
+   "updated": "2027-01-02"
   }
  ],
  "news": [
+  {
+   "id": "2027-01-02-haote-first-hk-ipo",
+   "date": "2027-01-02",
+   "title": "Haote Energy Saving opens Hong Kong's first IPO of 2027",
+   "summary": "The Guangzhou energy-management firm is seeking up to HK$314m at HK$20.24–25.46 a share, with trading planned for 12 January.",
+   "ipo": "haote-energy",
+   "source": "SCMP",
+   "url": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources"
+  },
+  {
+   "id": "2027-01-02-galaxycore-launch",
+   "date": "2027-01-02",
+   "title": "GalaxyCore launches Hong Kong IPO",
+   "summary": "The chip-factory software maker is offering 6.74m shares at HK$66.13–77.63, with pricing expected 7 January and listing on 11 January.",
+   "ipo": "galaxycore",
+   "source": "BigGo Finance",
+   "url": "https://finance.biggo.com/news/db23ea18-9eed-42b8-9da7-dd0cb36f024f"
+  },
+  {
+   "id": "2027-01-02-xtx-extends-gains",
+   "date": "2027-01-02",
+   "title": "XTX extends gains as Hong Kong chip debutants hold up",
+   "summary": "XTX rose another 9.8% to HK$89.10 on 31 December, 135% above its offer price, while CVA, Alkaidsemi and Rayson held gains of roughly 93–111%.",
+   "ipo": "xtx-technology",
+   "source": "TickDB",
+   "url": "https://tickdb.ai/blog/ipo-news/ipo-radar-dec-31-yulong-331-debut-xtx-leads-etf-audit-mybc5jru"
+  },
+  {
+   "id": "2027-01-02-cerebras-cto-sale",
+   "date": "2027-01-02",
+   "title": "Cerebras slides as CTO sells and OpenAI work runs late",
+   "summary": "Cerebras closed at $118.96 on 29 December after its CTO sold 60,000 shares, with management saying early OpenAI contract tranches are behind schedule.",
+   "ipo": "cerebras",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/30/cerebras-is-running-late-on-a-20-billion-openai-deal-and-its-cto-just-sold-again/"
+  },
+  {
+   "id": "2027-01-02-verse-ipo-process",
+   "date": "2027-01-02",
+   "title": "Dailyhunt owner VerSe to start IPO process",
+   "summary": "CEO Umang Bedi said VerSe Innovation will begin its IPO process in early January to fund its Nexverse.ai and Sparkstation businesses.",
+   "ipo": "verse-innovation",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/companies/news/verse-innovation-to-start-ipo-process-in-january-2027-says-ceo-umang-bedi-126122801215_1.html"
+  },
+  {
+   "id": "2027-01-02-renaissance-2027-outlook",
+   "date": "2027-01-02",
+   "title": "Renaissance sees 125–185 US IPOs in 2027",
+   "summary": "After a record year for US IPO proceeds, Renaissance Capital expects $45bn–$125bn raised in 2027, depending largely on whether OpenAI lists.",
+   "ipo": "openai",
+   "source": "Renaissance Capital",
+   "url": "https://www.renaissancecapital.com/review/IPO_Outlook_2027_Public.pdf"
+  },
+  {
+   "id": "2027-01-02-india-trio-monday",
+   "date": "2027-01-02",
+   "title": "Oswal Cables, Transline and Shriram Food list Monday",
+   "summary": "The three Indian IPOs are due to start trading on 4 January, with Oswal Cables priced at Rs 106 after a 6.09x subscription.",
+   "ipo": "oswal-cables",
+   "source": "Arthneeti",
+   "url": "https://www.arthneeti.com/ipo/oswal-cables-ipo/listing"
+  },
   {
    "id": "2027-01-01-anthropic-slides-before-unlock",
    "date": "2027-01-01",
@@ -6202,69 +6406,6 @@
    "summary": "The company priced 980 million Class A shares at $83.00, with Nasdaq trading under ANT expected from 19 Nov and closing on 20 Nov.",
    "title": "Anthropic prices at $83, above its range",
    "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
-  },
-  {
-   "id": "2026-11-17-spcx-cfo",
-   "date": "2026-11-17",
-   "ipo": "spacex",
-   "source": "Gotrade",
-   "summary": "The shares rose after the CFO described plans for AI data centres in space, leaving them about 5% above the $135 IPO price.",
-   "title": "SpaceX gains 3.2% to $141.70 on a down day for the Nasdaq",
-   "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-november-18-2026/"
-  },
-  {
-   "id": "2026-11-17-fool-week",
-   "date": "2026-11-17",
-   "ipo": "anthropic",
-   "source": "The Motley Fool",
-   "summary": "Anthropic's first trading day falls on the same day the Fed publishes its October minutes, with Nvidia's results also due this week.",
-   "title": "A crowded week: Anthropic's debut, Nvidia earnings and Fed minutes",
-   "url": "https://www.fool.com/investing/2026/11/17/4-dates-that-could-move-the-stock-market-in-epic-fashion-this-week-here-s-what-investors-need-to-know/"
-  },
-  {
-   "id": "2026-11-17-first-day-pops",
-   "date": "2026-11-17",
-   "ipo": "spacex",
-   "source": "Asianet Newsable",
-   "summary": "SpaceX closed Monday only 1.7% above its IPO price and 14.7% below its first-day close, with a lock-up expiry due on 8 Dec.",
-   "title": "What happened after this year's big first-day pops",
-   "url": "https://newsable.asianetnews.com/markets/anthropic-ipo-frenzy-spcx-cbrs-arm-and-other-mega-listings-show-what-happens-after-the-first-day-pop-articleshow-6eqnbid"
-  },
-  {
-   "id": "2026-11-17-ant-pricing",
-   "date": "2026-11-17",
-   "ipo": "anthropic",
-   "source": "MLQ",
-   "summary": "The 825m-share deal would raise $57.75bn–$64.35bn, second only to SpaceX's listing in June.",
-   "title": "Anthropic prices on Wednesday: the numbers to know",
-   "url": "https://mlq.ai/news/anthropics-ipo-what-to-know-before-wednesdays-pricing/"
-  },
-  {
-   "id": "2026-11-17-ant-nasdaq",
-   "date": "2026-11-17",
-   "ipo": "anthropic",
-   "source": "CoinGape",
-   "summary": "The $70–$78 range is unchanged in the revised filing.",
-   "title": "Nasdaq approves Anthropic's listing under ANT",
-   "url": "https://coingape.com/anthropic-class-a-shares-approved-for-nasdaq-listing-under-ant-ticker/"
-  },
-  {
-   "id": "2026-11-17-ant-demand",
-   "date": "2026-11-17",
-   "ipo": "anthropic",
-   "source": "PYMNTS",
-   "summary": "Bloomberg reported guidance at or above the top of the range and the WSJ said the price could top $80, with both noting that talks were still ongoing.",
-   "title": "Orders for Anthropic near seven times the shares on offer",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-eyes-higher-ipo-price-as-investors-scramble-for-shares/"
-  },
-  {
-   "id": "2026-11-17-ant-above-range",
-   "date": "2026-11-17",
-   "ipo": "anthropic",
-   "source": "CNBC",
-   "summary": "Sources told CNBC the final price is likely to land above the range after order books closed on Tuesday afternoon; nothing is final until pricing on Wednesday.",
-   "title": "Anthropic expected to price above its $70–$78 range",
-   "url": "https://www.cnbc.com/2026/11/17/anthropic-ipo-price.html"
   }
  ]
 }
